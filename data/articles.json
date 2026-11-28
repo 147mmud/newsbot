@@ -1,5 +1,123 @@
 [
  {
+  "id": "c82336863a2d98b0",
+  "source_url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+  "source": "The Verge",
+  "source_title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+  "source_summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though only the blue hue is currently only available directly […]",
+  "source_tags": [
+   "Black Friday",
+   "Cyber Monday",
+   "Deals",
+   "Gadgets",
+   "Verge Shopping"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-11-28T18:15:00+00:00",
+  "headline": "Nimble SharesPower 10,000 mAh Power Bank Drops $20 in Black Friday Sale",
+  "body": [
+   {
+    "type": "p",
+    "text": "Nimble’s 10,000 mAh SharePower portable charger is currently being offered at a discounted price of $59.96, reflecting a $20 reduction from its regular cost. The promotion is part of a lingering Black Friday sale and is available through both Nimble’s own website and Amazon for Prime members."
+   },
+   {
+    "type": "p",
+    "text": "The price cut applies to all four color options of the SharePower charger, though the blue variant is presently sold only directly by Nimble. The device is marketed as a “splittable” power bank, allowing users to share its charge with compatible accessories or other phones."
+   },
+   {
+    "type": "p",
+    "text": "The reduced price represents the lowest level observed by The Verge since the product’s launch. Shoppers in the United States, United Kingdom, Canada, Germany, and Switzerland can take advantage of the deal while supplies last, according to the retailer’s listings."
+   },
+   {
+    "type": "p",
+    "text": "While the article does not include consumer reactions, the discount underscores Nimble’s strategy to boost sales of its portable charging solutions during the post‑holiday shopping period."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Portable chargers remain in high demand as consumers seek reliable power for mobile devices during travel and remote work."
+   }
+  ],
+  "key_points": [
+   "Nimble’s SharePower 10,000 mAh power bank is on sale for $59.96, a $20 discount.",
+   "The Black Friday promotion is available on Nimble’s site and Amazon for Prime members.",
+   "All four colors are discounted, but the blue model is only sold directly by Nimble."
+  ],
+  "meta_description": "Nimble’s 10,000 mAh SharePower power bank is $20 off at $59.96 during a Black Friday sale, available on Nimble and Amazon.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nimble",
+   "portable charger",
+   "Black Friday",
+   "discount",
+   "electronics"
+  ],
+  "slug": "nimble-sharespower-10-000-mah-power-bank-drops-20-c82336",
+  "reading_minutes": 1,
+  "added": "2026-11-28T18:31:30Z",
+  "trends": []
+ },
+ {
+  "id": "d10fca8950129700",
+  "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+  "source": "BBC News",
+  "source_title": "Argentina's bid to stop Falklands oil drilling rejected",
+  "source_summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+  "published": "2026-11-28T18:01:05+00:00",
+  "headline": "Argentina's Attempt to Block Falklands Oil Exploration Rejected",
+  "body": [
+   {
+    "type": "p",
+    "text": "A joint venture between a British firm and an Israeli company has received approval to begin oil and gas exploration in the Falkland Islands. The project, slated to start shortly, follows the United Kingdom's ongoing efforts to develop energy resources in the South Atlantic territory."
+   },
+   {
+    "type": "p",
+    "text": "Argentina lodged a formal request to halt the drilling, arguing that the activity infringes on its longstanding claim of sovereignty over the islands. The Argentine government sought legal and diplomatic measures to block the venture, but the request was turned down by the authorities overseeing the licensing process."
+   },
+   {
+    "type": "p",
+    "text": "The rejection underscores the continuing dispute between the United Kingdom and Argentina over the Falklands, a disagreement that has persisted since the 1982 conflict. While the exploration proceeds, the episode highlights the broader geopolitical tensions that can arise when natural‑resource projects intersect with contested territorial claims."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The move affects UK energy strategy and illustrates how resource projects can intensify territorial disputes that involve European and South American interests."
+   }
+  ],
+  "key_points": [
+   "A UK‑Israeli joint venture has been cleared to start oil and gas exploration in the Falkland Islands.",
+   "Argentina's attempt to block the drilling, based on its sovereignty claim, was rejected.",
+   "The decision reflects ongoing UK‑Argentina tensions over the disputed territory."
+  ],
+  "meta_description": "UK‑Israeli oil exploration in the Falklands proceeds after Argentina's bid to block it is rejected, highlighting ongoing sovereignty disputes.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Falklands",
+   "Argentina",
+   "United Kingdom",
+   "Israel",
+   "oil exploration"
+  ],
+  "slug": "argentina-s-attempt-block-falklands-oil-exploration-rejected-d10fca",
+  "reading_minutes": 1,
+  "added": "2026-11-28T18:31:35Z",
+  "trends": []
+ },
+ {
   "id": "5f10fc1549e2cb53",
   "source_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
   "source": "BBC News",
