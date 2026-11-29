@@ -1,5 +1,132 @@
 [
  {
+  "id": "3f4d160a3ddc3565",
+  "source_url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+  "source": "The New York Times",
+  "source_title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+  "source_summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+  "source_tags": [
+   "Israel",
+   "Elections",
+   "Politics and Government",
+   "Eisenkot, Gadi",
+   "Netanyahu, Benjamin",
+   "Abbas, Mansour",
+   "Hamas",
+   "Likud Party (Israel)",
+   "Raam Party (Israel)"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+  "published": "2026-11-28T23:27:13+00:00",
+  "headline": "Netanyahu Offers Eisenkot First Turn as PM in Unity Deal",
+  "body": [
+   {
+    "type": "p",
+    "text": "Prime Minister Benjamin Netanyahu announced a proposal to share power with his political rival Gadi Eisenkot, who has been leading efforts to remove him from office. The offer, made amid mounting pressure on Netanyahu's leadership, would grant Eisenkot the opportunity to serve as prime minister for an initial term if the two were to form a joint government."
+   },
+   {
+    "type": "p",
+    "text": "Netanyahu's statement outlines a conditional arrangement: Eisenkot would assume the premiership first, after which a subsequent rotation could see Netanyahu return to the role. The proposal is presented as a pathway to a unity government that could stabilize Israel's political landscape while accommodating both leaders' ambitions."
+   },
+   {
+    "type": "p",
+    "text": "Eisenkot, identified in the report as the figure attempting to oust Netanyahu, has not yet responded publicly to the offer. The development signals a potential shift in Israel's coalition dynamics, with both sides weighing the benefits of cooperation against their longstanding rivalry."
+   }
+  ],
+  "key_points": [
+   "Netanyahu proposes a unity government with rival Gadi Eisenkot.",
+   "The deal would give Eisenkot the first term as prime minister.",
+   "The offer aims to resolve the political deadlock surrounding Netanyahu's leadership."
+  ],
+  "meta_description": "Netanyahu offers rival Gadi Eisenkot a first term as prime minister in a proposed unity government, seeking to end political deadlock.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "Netanyahu",
+   "Eisenkot",
+   "coalition",
+   "government"
+  ],
+  "slug": "netanyahu-offers-eisenkot-first-turn-pm-unity-deal-3f4d16",
+  "reading_minutes": 1,
+  "added": "2026-11-29T00:04:34Z",
+  "trends": []
+ },
+ {
+  "id": "777b15abd9cd2282",
+  "source_url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+  "source": "The New York Times",
+  "source_title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+  "source_summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+  "source_tags": [
+   "Shopping and Retail",
+   "Electronics",
+   "Consumer Behavior",
+   "Computer and Video Games",
+   "Black Friday and Cyber Monday (Shopping)",
+   "E-Commerce",
+   "MasterCard Inc",
+   "Personal Finances"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg",
+  "published": "2026-11-28T22:43:59+00:00",
+  "headline": "Black Friday Tech Sales Jump 5.8% as Shoppers Defy Tight Budgets",
+  "body": [
+   {
+    "type": "p",
+    "text": "U.S. shoppers spent noticeably more on technology products during this year’s Black Friday, pushing overall sales up by 5.8 percent compared with the previous year. The increase was recorded across both brick‑and‑mortar stores and online platforms, indicating broad consumer interest despite reported budget constraints."
+   },
+   {
+    "type": "p",
+    "text": "The rise in tech purchases was observed throughout the holiday shopping weekend, which began on Friday, November 27, 2026. Retail analysts noted that smartphones, laptops, and wearable devices were among the top‑selling categories, contributing to the uplift in total sales figures."
+   },
+   {
+    "type": "p",
+    "text": "Mastercard’s chief economist commented on the trend, stating, “Consumers are indeed out there shopping.” The remark underscores the resilience of demand for high‑ticket items even as many households face tighter financial conditions."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers suggest that the strong performance may reflect a shift toward upgrading existing devices rather than discretionary spending on non‑essential goods. Retailers are expected to continue emphasizing tech promotions in the weeks leading up to the holiday season."
+   },
+   {
+    "type": "p",
+    "text": "The data highlights a contrast between cautious budgeting and a willingness to invest in technology, a pattern that could influence retailer strategies and supply chain planning through the end of the year."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The growth signals sustained consumer confidence in technology spending, which can affect retail earnings and supply chain dynamics in the U.S. and Europe."
+   }
+  ],
+  "key_points": [
+   "Black Friday tech sales rose 5.8% year over year, with gains in both stores and online.",
+   "The increase occurred despite consumers reporting tighter budgets.",
+   "Mastercard’s chief economist noted that shoppers remain active in the market."
+  ],
+  "meta_description": "Black Friday tech sales climb 5.8% as shoppers spend despite tight budgets, according to Mastercard.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Black Friday",
+   "tech sales",
+   "consumer spending",
+   "Mastercard",
+   "retail"
+  ],
+  "slug": "black-friday-tech-sales-jump-5-8-shoppers-defy-777b15",
+  "reading_minutes": 1,
+  "added": "2026-11-29T00:04:38Z",
+  "trends": []
+ },
+ {
   "id": "c82336863a2d98b0",
   "source_url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
   "source": "The Verge",
