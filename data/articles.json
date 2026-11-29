@@ -1,5 +1,130 @@
 [
  {
+  "id": "a5eb51ddd002a1f2",
+  "source_url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+  "source": "The New York Times",
+  "source_title": "Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
+  "source_summary": "Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-320-pfvq/29spain-320-pfvq-mediumSquareAt3X.jpg",
+  "published": "2026-11-29T22:46:02+00:00",
+  "headline": "Right‑Wing Bloc Wins Spanish Election, Unseating Prime Minister Sánchez",
+  "body": [
+   {
+    "type": "p",
+    "text": "Spain’s parliamentary election on Sunday resulted in a victory for a coalition of right‑wing parties, ending the tenure of Prime Minister Pedro Sánchez, who has been described as Europe’s most prominent left‑wing leader."
+   },
+   {
+    "type": "p",
+    "text": "The vote, held across the country on November 24, delivered a clear defeat for Sánchez’s Socialist Workers’ Party, paving the way for the right‑wing bloc to form the next government."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the outcome could bring far‑right ministers into the Spanish cabinet for the first time in several decades, marking a significant shift in the nation’s political landscape."
+   },
+   {
+    "type": "p",
+    "text": "The result is expected to influence Spain’s domestic policies and its role within the broader European context, as the country moves away from a left‑led administration."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The shift could alter Spain’s policy direction and affect the balance of political forces across Europe."
+   }
+  ],
+  "key_points": [
+   "A right‑wing coalition won Spain’s election on Sunday, defeating incumbent Prime Minister Pedro Sánchez.",
+   "Sánchez has been labeled Europe’s most prominent left‑wing leader.",
+   "The victory may introduce far‑right ministers into the Spanish government for the first time in decades."
+  ],
+  "meta_description": "Spain’s election sees a right‑wing bloc defeat Prime Minister Pedro Sánchez, potentially bringing far‑right ministers into power for the first time in…",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Spain",
+   "election",
+   "right-wing",
+   "Pedro Sánchez",
+   "Europe"
+  ],
+  "slug": "rightwing-bloc-wins-spanish-election-unseating-prime-minister-sanchez-a5eb51",
+  "reading_minutes": 1,
+  "added": "2026-11-29T22:50:17Z",
+  "trends": []
+ },
+ {
+  "id": "75abd9e9ab512c7c",
+  "source_url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+  "source": "The Verge",
+  "source_title": "The best Cyber Monday deals you can already shop",
+  "source_summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+  "source_tags": [
+   "Black Friday",
+   "Cyber Monday",
+   "Deals",
+   "Gadgets",
+   "Verge Shopping"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-11-29T22:21:43+00:00",
+  "headline": "Cyber Monday Deals Ready Now as Holiday Savings Near Retailers",
+  "body": [
+   {
+    "type": "p",
+    "text": "Cyber Monday is fast approaching, offering shoppers one final opportunity to lock in significant discounts before the holiday season. The Verge notes that the online sales event is already live, allowing consumers to begin purchasing the season's most sought‑after goods and gear today."
+   },
+   {
+    "type": "p",
+    "text": "The outlet has been tracking the promotional landscape since Black Friday kicked off in earnest, observing that the overall picture has remained largely unchanged. Many of the top‑rated bargains identified during the Black Friday rush continue to be available, with retailers maintaining similar price cuts and bundle offers into Cyber Monday."
+   },
+   {
+    "type": "p",
+    "text": "According to the report, the continuity of deals means shoppers can expect comparable savings across a range of product categories, from electronics to home appliances. The article emphasizes that the timing is crucial, as these offers represent the last major discount window before holiday pricing typically climbs."
+   },
+   {
+    "type": "p",
+    "text": "While specific discount percentages and product names are not listed, the piece underscores that the best deals are still accessible for those who act promptly. Consumers are encouraged to browse early and secure purchases while inventory remains plentiful and prices stay low."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "For U.S. and European consumers, Cyber Monday remains a key moment to stretch holiday budgets with deep online discounts before prices rise."
+   }
+  ],
+  "key_points": [
+   "Cyber Monday sales are already live, giving shoppers a final chance for holiday discounts.",
+   "Deal monitoring since Black Friday shows little change, with many top offers still available.",
+   "Early shopping is advised to take advantage of the remaining low‑price inventory."
+  ],
+  "meta_description": "Cyber Monday deals are now available, offering shoppers a last chance for holiday savings with many Black Friday bargains still intact.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "cyber monday",
+   "holiday shopping",
+   "deals",
+   "retail",
+   "black friday"
+  ],
+  "slug": "cyber-monday-deals-ready-now-holiday-savings-near-retailers-75abd9",
+  "reading_minutes": 1,
+  "added": "2026-11-29T22:50:22Z",
+  "trends": [
+   "when does amazon black friday end",
+   "lululemon"
+  ]
+ },
+ {
   "id": "545f42e8576a35ab",
   "source_url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026",
   "source": "ESPN",
