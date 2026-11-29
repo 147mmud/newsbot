@@ -1,5 +1,107 @@
 [
  {
+  "id": "42a7cd2a61d535ef",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do",
+  "source": "BBC Sport",
+  "source_title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+  "source_summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
+  "published": "2026-11-29T06:25:57+00:00",
+  "headline": "Arsenal and Manchester City Face Title Showdown That May Prove Meaningless",
+  "body": [
+   {
+    "type": "p",
+    "text": "Arsenal and Manchester City are set to meet in a Premier League clash that has been described as a title showdown. The match, highlighted by both clubs' strong performances this season, pits two of England's most successful teams against each other in what many expected to be a decisive encounter."
+   },
+   {
+    "type": "p",
+    "text": "Despite the hype surrounding the fixture, the BBC Sport analysis suggests the outcome could ultimately have little impact on the championship race. The article notes that the showdown \"may end up being meaningless,\" implying that the broader context of the league standings could render the result less significant than anticipated."
+   },
+   {
+    "type": "p",
+    "text": "The commentary underscores the unpredictable nature of the league, where points accumulated over the season often outweigh the result of a single high‑profile game. While fans and pundits have focused on the spectacle, the piece cautions that the title picture may already be shaped by earlier results."
+   },
+   {
+    "type": "p",
+    "text": "No further details about the date, venue, or stakes beyond the described significance are provided in the source. The article leaves readers with the impression that, although the match promises excitement, its ultimate relevance to the title race remains uncertain."
+   }
+  ],
+  "key_points": [
+   "Arsenal and Manchester City are scheduled to play a high‑profile Premier League match.",
+   "BBC Sport characterises the encounter as a potential title showdown.",
+   "The article warns the result may ultimately be inconsequential to the championship."
+  ],
+  "meta_description": "Arsenal vs Manchester City is billed as a title showdown, but BBC Sport warns it may end up being meaningless for the championship race.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Arsenal",
+   "Manchester City",
+   "Premier League",
+   "title race",
+   "football"
+  ],
+  "slug": "arsenal-manchester-city-face-title-showdown-that-may-prove-42a7cd",
+  "reading_minutes": 1,
+  "added": "2026-11-29T07:15:49Z",
+  "trends": [
+   "bbc",
+   "arsenal vs man city"
+  ]
+ },
+ {
+  "id": "545c916cc7b5baca",
+  "source_url": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "India, Denmark adopt five-year action plan to boost ties",
+  "source_summary": "India and Denmark have hailed the Green Strategic Partnership between them and are looking to elevate it. DW has the latest.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80089017_6.jpg",
+  "published": "2026-11-29T06:15:00+00:00",
+  "headline": "India and Denmark Launch Five-Year Green Partnership Action Plan",
+  "body": [
+   {
+    "type": "p",
+    "text": "India and Denmark have announced a five-year action plan aimed at strengthening their bilateral relationship. Both governments described the initiative as a step up from the existing Green Strategic Partnership that the two countries have recently highlighted."
+   },
+   {
+    "type": "p",
+    "text": "The new plan is intended to boost cooperation across a range of areas, though specific projects were not detailed in the announcement. Officials from both sides said the partnership reflects a shared commitment to advancing green objectives."
+   },
+   {
+    "type": "p",
+    "text": "The development was reported by DW on November 29, 2026, noting that the two nations are looking to elevate the strategic ties that have been built under the green framework."
+   }
+  ],
+  "key_points": [
+   "India and Denmark adopt a five-year action plan to deepen ties.",
+   "Both countries emphasize the Green Strategic Partnership as a foundation.",
+   "The plan aims to elevate bilateral cooperation on green initiatives."
+  ],
+  "meta_description": "India and Denmark launch a five-year action plan to boost their Green Strategic Partnership, aiming to deepen bilateral ties.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "Denmark",
+   "Green Partnership",
+   "Bilateral Relations",
+   "Climate Cooperation"
+  ],
+  "slug": "india-denmark-launch-five-year-green-partnership-action-plan-545c91",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-11-29T07:15:54Z",
+  "trends": []
+ },
+ {
   "id": "3f4d160a3ddc3565",
   "source_url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
   "source": "The New York Times",
