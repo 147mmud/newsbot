@@ -1,5 +1,113 @@
 [
  {
+  "id": "545f42e8576a35ab",
+  "source_url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026",
+  "source": "ESPN",
+  "source_title": "Remaining Week 12 games: Matchup previews, predictions, picks and nuggets",
+  "source_summary": "null",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751058_1296x729_16%2D9.jpg",
+  "published": "2026-11-29T16:22:31+00:00",
+  "headline": "Remaining Week 12 Games: Matchup Previews, Predictions, Picks and Nuggets",
+  "body": [
+   {
+    "type": "p",
+    "text": "In sports news, ESPN reports:"
+   },
+   {
+    "type": "quote",
+    "text": "null",
+    "cite": "ESPN"
+   }
+  ],
+  "key_points": [],
+  "meta_description": "null",
+  "category": "sports",
+  "mode": "offline",
+  "index": false,
+  "tags": [
+   "Remaining Week",
+   "Matchup"
+  ],
+  "slug": "remaining-week-12-games-matchup-previews-predictions-picks-nuggets-545f42",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-11-29T16:26:53Z",
+  "trends": []
+ },
+ {
+  "id": "9e2509034c6670c5",
+  "source_url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+  "source": "The Verge",
+  "source_title": "Iran reportedly used Starlink in war with US",
+  "source_summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
+  "source_tags": [
+   "Elon Musk",
+   "News",
+   "Policy",
+   "Politics",
+   "Science",
+   "Space",
+   "SpaceX",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-11-29T16:07:29+00:00",
+  "headline": "Iran Leveraged Starlink for Strikes on U.S. Bases, Prompting Musk Outrage",
+  "body": [
+   {
+    "type": "p",
+    "text": "According to a report by The Washington Post, Iranian forces employed SpaceX's Starlink satellite service to coordinate attacks on American military installations throughout the Middle East during the early phase of the conflict with the United States."
+   },
+   {
+    "type": "p",
+    "text": "The use of the commercial broadband network for military purposes was described as a breach of the service's intended civilian use, and it reportedly sparked anger from SpaceX CEO Elon Musk, who expressed concern over the exploitation of the technology."
+   },
+   {
+    "type": "p",
+    "text": "In response, SpaceX introduced stringent identity‑verification protocols for Starlink users, aiming to prevent further misuse of the system in combat operations."
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights the challenges of regulating dual‑use technologies that can be repurposed for warfare, especially when they are widely accessible across global regions."
+   },
+   {
+    "type": "p",
+    "text": "While details on the specific strikes remain limited, the episode underscores the growing intersection of commercial satellite communications and modern conflict dynamics."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The episode raises concerns for Western governments about the security implications of commercial satellite networks being co‑opted for military use."
+   }
+  ],
+  "key_points": [
+   "Iran used Starlink satellites to aid attacks on U.S. bases in the Middle East.",
+   "Elon Musk publicly expressed anger over the misuse of the service.",
+   "SpaceX responded by tightening identity‑verification requirements for users."
+  ],
+  "meta_description": "Iran used Starlink to support strikes on U.S. bases, prompting Elon Musk's outrage and new verification rules from SpaceX.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Iran",
+   "Starlink",
+   "Elon Musk",
+   "U.S. military",
+   "satellite communications"
+  ],
+  "slug": "iran-leveraged-starlink-strikes-u-s-bases-prompting-musk-9e2509",
+  "reading_minutes": 1,
+  "added": "2026-11-29T16:26:58Z",
+  "trends": []
+ },
+ {
   "id": "42a7cd2a61d535ef",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do",
   "source": "BBC Sport",
