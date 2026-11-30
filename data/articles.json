@@ -1,5 +1,125 @@
 [
  {
+  "id": "3a415a6bb3a91131",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+  "source": "BBC News",
+  "source_title": "Kim Jong Un to visit China, says state media",
+  "source_summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+  "published": "2026-11-30T03:37:32+00:00",
+  "headline": "North Korea's Kim Jong Un Plans Second Meeting with China's Xi",
+  "body": [
+   {
+    "type": "p",
+    "text": "State media in North Korea announced that leader Kim Jong Un will travel to China for a diplomatic visit. The trip is set to bring the two heads of state together again this year."
+   },
+   {
+    "type": "p",
+    "text": "The upcoming meeting will be Kim's second encounter with Chinese President Xi Jinping since the start of 2026. Their first face‑to‑face this year occurred when Xi visited Pyongyang in June."
+   },
+   {
+    "type": "p",
+    "text": "Details about the exact date and agenda of the visit were not provided in the announcement. The visit underscores the ongoing dialogue between the two neighboring regimes."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the timing follows the June summit, suggesting a continued effort to strengthen bilateral ties amid regional security concerns."
+   }
+  ],
+  "key_points": [
+   "North Korean leader Kim Jong Un is scheduled to visit China, according to state media.",
+   "The visit will be his second meeting with Chinese President Xi Jinping in 2026.",
+   "It follows Xi's June trip to Pyongyang, indicating ongoing diplomatic engagement."
+  ],
+  "meta_description": "Kim Jong Un will travel to China for a second meeting with President Xi this year, after Xi's June visit to Pyongyang.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "North Korea",
+   "China",
+   "Kim Jong Un",
+   "Xi Jinping",
+   "diplomacy"
+  ],
+  "slug": "north-korea-s-kim-jong-un-plans-second-meeting-3a415a",
+  "reading_minutes": 1,
+  "added": "2026-11-30T04:09:25Z",
+  "trends": []
+ },
+ {
+  "id": "069d96cc6704c755",
+  "source_url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+  "source": "The New York Times",
+  "source_title": "A.I. Is His Wingman",
+  "source_summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+  "source_tags": [
+   "Artificial Intelligence",
+   "Online Dating",
+   "Anthropic AI LLC",
+   "OpenAI Labs",
+   "Hinge (Mobile App)",
+   "Match Group Inc.",
+   "Manhattan (NYC)"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg",
+  "published": "2026-11-30T02:41:43+00:00",
+  "headline": "Manhattan Man Leverages AI Chatbots to Boost Dating Success",
+  "body": [
+   {
+    "type": "p",
+    "text": "A Manhattan resident recently turned to artificial‑intelligence tools to improve his chances of finding a life partner, according to a New York Times report published on November 30, 2026."
+   },
+   {
+    "type": "p",
+    "text": "He employed chatbots and AI agents to rewrite his online dating profile, craft messages, and even schedule and plan dates, aiming to present a more appealing persona to potential matches."
+   },
+   {
+    "type": "p",
+    "text": "In addition, the man used AI‑driven analysis on conversations he secretly recorded, seeking insights into tone, topics and compatibility cues that could guide his interactions."
+   },
+   {
+    "type": "p",
+    "text": "The article highlights how the individual blended cutting‑edge technology with personal romance, illustrating a growing trend of AI assistants being used for intimate, everyday tasks."
+   },
+   {
+    "type": "p",
+    "text": "While the piece offers a light‑hearted look at the experiment, it underscores the expanding role of AI in shaping social behavior and personal decision‑making."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The use of AI for personal matchmaking signals how emerging technologies are influencing everyday social interactions in the U.S. and Europe."
+   }
+  ],
+  "key_points": [
+   "A Manhattan man used AI chatbots to rewrite his dating profile and plan dates.",
+   "He analyzed secretly recorded conversations with AI to refine his communication.",
+   "The story reflects a broader trend of AI tools being applied to personal relationships."
+  ],
+  "meta_description": "Manhattan man uses AI chatbots to enhance his dating profile, plan dates and analyze conversations, showcasing AI's role in personal life.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "dating",
+   "chatbots",
+   "Manhattan",
+   "personal tech"
+  ],
+  "slug": "manhattan-man-leverages-ai-chatbots-boost-dating-success-069d96",
+  "reading_minutes": 1,
+  "added": "2026-11-30T04:09:29Z",
+  "trends": []
+ },
+ {
   "id": "a5eb51ddd002a1f2",
   "source_url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
   "source": "The New York Times",
