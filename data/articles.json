@@ -1,5 +1,123 @@
 [
  {
+  "id": "b55aab973ae8f77c",
+  "source_url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+  "source": "NPR",
+  "source_title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+  "source_summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg",
+  "published": "2026-11-30T15:52:50+00:00",
+  "headline": "Prabowo Accuses Former Police Chief of Plotting His Murder",
+  "body": [
+   {
+    "type": "p",
+    "text": "In a televised address on November 30, 2026, Indonesian presidential candidate Prabowo Subianto alleged that former police chief Gen. Listyo Sigit Prabowo and other officials conspired to kill him. He described the alleged scheme as a treason plot aimed at protecting corrupt interests and blocking his administration from assuming power."
+   },
+   {
+    "type": "p",
+    "text": "Prabowo said the conspirators sought to preserve the benefits of entrenched networks that would be threatened by his incoming government. He claimed the plot involved senior police figures who used their authority to orchestrate the plan, though he offered no specific evidence in the broadcast."
+   },
+   {
+    "type": "p",
+    "text": "The former police chief, Gen. Listyo Sigit Prabowo, has not publicly responded to the accusations, and no official investigation has been announced. Indonesian authorities have not confirmed the existence of any criminal plot, and the claim remains unverified at this stage."
+   },
+   {
+    "type": "p",
+    "text": "Observers noted that the allegations come as Prabowo prepares to take office, raising concerns about potential instability in Indonesia’s political transition. The speech was aired nationwide, reaching a broad audience and prompting discussion on social media, though reactions from other political leaders were not detailed in the report."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The allegations highlight potential risks to democratic transitions in Indonesia, a key partner in Southeast Asian security and trade."
+   }
+  ],
+  "key_points": [
+   "Prabowo claims former police chief Gen. Listyo Sigit Prabowo plotted to kill him.",
+   "He says the alleged scheme was intended to protect corrupt interests and block his administration.",
+   "No response or official investigation has been reported following the televised accusations."
+  ],
+  "meta_description": "Indonesian candidate Prabowo alleges former police chief plotted his murder to protect corrupt interests and block his administration.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Indonesia",
+   "Prabowo Subianto",
+   "police chief",
+   "treason allegation",
+   "political transition"
+  ],
+  "slug": "prabowo-accuses-former-police-chief-plotting-his-murder-b55aab",
+  "reading_minutes": 1,
+  "added": "2026-11-30T15:57:23Z",
+  "trends": []
+ },
+ {
+  "id": "5ef5a78ad390792b",
+  "source_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  "source": "TechCrunch",
+  "source_title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+  "source_summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+  "source_tags": [
+   "AI",
+   "Government & Policy",
+   "China",
+   "Gigabyte",
+   "malaysia",
+   "nvidia",
+   "Singapore",
+   "taiwan"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/06/tmsc-getty-ransomware-lockbit.jpg?resize=1200,863",
+  "published": "2026-11-30T15:45:19+00:00",
+  "headline": "Gigabyte Says Nvidia AI Server Found in China Was Sent to Malaysia",
+  "body": [
+   {
+    "type": "p",
+    "text": "Taiwanese computer manufacturer Gigabyte has clarified that an Nvidia artificial‑intelligence server discovered in China was not destined for the Chinese market. The company says the hardware was originally shipped to a customer in Malaysia."
+   },
+   {
+    "type": "p",
+    "text": "The report, published by TechCrunch on November 30, 2026, notes that the server was identified in China during an investigation, prompting questions about its intended destination. Gigabyte’s statement emphasizes that the equipment was part of a legitimate export order to Malaysia."
+   },
+   {
+    "type": "p",
+    "text": "No further details about the Malaysian customer or the circumstances of the server’s appearance in China were provided. Nvidia has not commented on the matter, and no allegations of wrongdoing have been made by either party."
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights the complexities of tracking high‑value AI hardware as it moves across borders, especially amid heightened scrutiny of technology exports."
+   }
+  ],
+  "key_points": [
+   "Gigabyte says the Nvidia AI server found in China was originally shipped to a Malaysian customer.",
+   "The server was identified during a Chinese investigation, sparking export‑tracking concerns.",
+   "Neither Nvidia nor the Malaysian buyer have offered additional comments."
+  ],
+  "meta_description": "Gigabyte states the Nvidia AI server found in China was originally exported to Malaysia, underscoring export tracking challenges.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Gigabyte",
+   "AI server",
+   "China",
+   "Malaysia"
+  ],
+  "slug": "gigabyte-says-nvidia-ai-server-found-china-was-sent-5ef5a7",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-11-30T15:57:26Z",
+  "trends": []
+ },
+ {
   "id": "3a415a6bb3a91131",
   "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
   "source": "BBC News",
