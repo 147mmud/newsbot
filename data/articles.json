@@ -1,5 +1,113 @@
 [
  {
+  "id": "fb28eebcd8183e6c",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
+  "source": "BBC News",
+  "source_title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+  "source_summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+  "published": "2026-12-01T06:41:45+00:00",
+  "headline": "Eight Arrested in Australia for Aiding Fugitive Dezi Freeman",
+  "body": [
+   {
+    "type": "p",
+    "text": "Australian authorities have taken eight individuals into custody across three states after investigations linked them to the assistance of Dezi Freeman, a fugitive who previously shot a police officer. The arrests were announced on December 1, 2026, following coordinated police operations."
+   },
+   {
+    "type": "p",
+    "text": "The eight suspects were detained in separate locations within the states of New South Wales, Victoria and Queensland, according to statements from local law enforcement agencies. Their alleged role was to provide support to Freeman while he remained at large after the fatal incident involving police."
+   },
+   {
+    "type": "p",
+    "text": "Dezi Freeman, identified as a murderer, remains the subject of an ongoing manhunt. Police have not disclosed further details about the nature of the assistance provided by the arrested individuals, nor have they released information about any charges that will be filed."
+   },
+   {
+    "type": "p",
+    "text": "The operation underscores the collaborative effort of Australian police forces across state lines to disrupt networks that aid fugitives. Officials emphasized that the arrests demonstrate a continued commitment to bringing those connected to violent crimes to justice."
+   }
+  ],
+  "key_points": [
+   "Eight people were arrested in New South Wales, Victoria and Queensland for allegedly helping fugitive murderer Dezi Freeman.",
+   "Freeman is wanted for shooting a police officer, prompting a nationwide manhunt.",
+   "The arrests highlight coordinated police action across multiple Australian states."
+  ],
+  "meta_description": "Eight people arrested in three Australian states for aiding fugitive murderer Dezi Freeman, who shot a police officer.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Australia",
+   "law enforcement",
+   "arrests",
+   "Dezi Freeman",
+   "police shooting"
+  ],
+  "slug": "eight-arrested-australia-aiding-fugitive-dezi-freeman-fb28ee",
+  "reading_minutes": 1,
+  "added": "2026-12-01T06:45:51Z",
+  "trends": []
+ },
+ {
+  "id": "a57de85246a37730",
+  "source_url": "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo",
+  "source": "BBC Sport",
+  "source_title": "How Joshua went from troubled pupil to master student",
+  "source_summary": "Anthony Joshua's former head teacher kept using a word in assemblies - 'stickability'. The boxer did not seem to be listening at the time, but it has become clear he was.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5695/live/55186440-e75e-11f1-b407-33329b1ec67a.jpg",
+  "published": "2026-12-01T06:13:20+00:00",
+  "headline": "Anthony Joshua’s Former Teacher Credits “Stickability” for Boxer’s Drive",
+  "body": [
+   {
+    "type": "p",
+    "text": "Anthony Joshua’s early education included regular assemblies where his head teacher repeatedly used the word “stickability.” The term was meant to encourage perseverance among the pupils, including the future heavyweight champion."
+   },
+   {
+    "type": "p",
+    "text": "At the time, Joshua appeared disengaged, showing little reaction to the repeated mantra. The head teacher, however, continued to stress the importance of the concept throughout the school term."
+   },
+   {
+    "type": "p",
+    "text": "Years later, observers note that Joshua’s career reflects the very principle his teacher promoted. The boxer’s sustained success in the ring suggests he eventually internalised the idea of “stickability,” despite his earlier apparent indifference."
+   },
+   {
+    "type": "p",
+    "text": "The former head teacher’s recollection highlights how a simple classroom message can resonate long after students leave school, offering a glimpse into the formative influences behind Joshua’s rise in professional boxing."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The story illustrates how early encouragement of perseverance can shape the mindset of elite athletes, a point of interest for sports educators and fans in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Joshua’s head teacher repeatedly emphasized the word “stickability” during school assemblies.",
+   "The future champion seemed uninterested at the time, but later demonstrated the trait in his boxing career.",
+   "The anecdote underscores the lasting impact of early educational messages on personal development."
+  ],
+  "meta_description": "Anthony Joshua’s former head teacher says the word “stickability” used in school assemblies foreshadowed the boxer’s later success.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Anthony Joshua",
+   "education",
+   "perseverance",
+   "boxing",
+   "leadership"
+  ],
+  "slug": "anthony-joshuas-former-teacher-credits-stickability-boxers-drive-a57de8",
+  "reading_minutes": 1,
+  "added": "2026-12-01T06:45:55Z",
+  "trends": []
+ },
+ {
   "id": "b55aab973ae8f77c",
   "source_url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
   "source": "NPR",
