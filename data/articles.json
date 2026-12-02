@@ -1,5 +1,133 @@
 [
  {
+  "id": "14efb863a48ce12b",
+  "source_url": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
+  "source": "The New York Times",
+  "source_title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
+  "source_summary": "Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.",
+  "source_tags": [
+   "Ventura (Calif)",
+   "Thousand Oaks (Calif)",
+   "Simi Valley (Calif)",
+   "Floods",
+   "Rain",
+   "Rescues"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg",
+  "published": "2026-12-02T03:35:57+00:00",
+  "headline": "Thousand Oaks Floods: Over 10 Inches of Rain Swamp Roads, Man Missing",
+  "body": [
+   {
+    "type": "p",
+    "text": "Ventura County in Southern California experienced a severe rainstorm on Dec. 2, 2026, with the city of Thousand Oaks receiving more than 10 inches of rain in a short period. The intense precipitation caused widespread flooding across the area, turning streets into rivers and overwhelming local drainage systems."
+   },
+   {
+    "type": "p",
+    "text": "Residents described scenes of cars floating down roadways as water surged through neighborhoods. The floodwaters also carried debris that battered homes, including a hillside residence where a 72‑year‑old man went missing after water and debris crashed through the structure."
+   },
+   {
+    "type": "p",
+    "text": "Emergency responders were dispatched to the scene to search for the missing homeowner and to assist residents trapped by the rising waters. Local officials urged people to avoid travel on flooded roads and to stay alert for further hazards as the storm continued to affect the region."
+   },
+   {
+    "type": "p",
+    "text": "The event adds to a series of recent extreme weather incidents in California, underscoring the challenges communities face in coping with rapid, heavy rainfall and the associated flood risks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The flooding illustrates the growing impact of extreme weather events in California, a concern for U.S. and European readers monitoring climate‑related hazards."
+   }
+  ],
+  "key_points": [
+   "Thousand Oaks recorded over 10 inches of rain, causing flash flooding throughout Ventura County.",
+   "Cars were seen floating on flooded streets, and a 72‑year‑old man is missing after his home was breached by water and debris.",
+   "Emergency crews are conducting searches and urging residents to avoid flooded areas as the storm persists."
+  ],
+  "meta_description": "More than 10 inches of rain flood Thousand Oaks, CA, sending cars floating and leaving a 72‑year‑old man missing.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Ventura County",
+   "Thousand Oaks",
+   "flood",
+   "heavy rain",
+   "missing person"
+  ],
+  "slug": "thousand-oaks-floods-over-10-inches-rain-swamp-roads-14efb8",
+  "reading_minutes": 1,
+  "added": "2026-12-02T03:41:58Z",
+  "trends": [
+   "australia gdp september 2026 growth"
+  ]
+ },
+ {
+  "id": "3a9ecf50fb9fa0ff",
+  "source_url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+  "source": "The New York Times",
+  "source_title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+  "source_summary": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Industrial Espionage",
+   "Computer Chips",
+   "Artificial Intelligence",
+   "Midterm Elections (2026)",
+   "House of Representatives",
+   "Senate",
+   "NVIDIA Corporation",
+   "Megaspeed International Pte Ltd",
+   "Commerce Department"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg",
+  "published": "2026-12-02T03:20:15+00:00",
+  "headline": "Nvidia CEO Jensen Huang Says He Likely Did Not Disclose Secrets in Congressional Interview",
+  "body": [
+   {
+    "type": "p",
+    "text": "During a lengthy interview with members of Congress, Nvidia founder and chief executive Jensen Huang asserted that he does not believe he revealed any trade secrets while discussing a personal affair. The hearing took place on December 2, 2026, and focused on whether Huang’s conduct had compromised confidential information belonging to the semiconductor giant."
+   },
+   {
+    "type": "p",
+    "text": "Congressional staffers reported that Huang failed to answer several key questions posed by the panel. According to their account, the CEO was willfully blind about the specifics of his conduct, offering limited detail and avoiding direct responses to inquiries that sought clarification on the alleged disclosure of proprietary data."
+   },
+   {
+    "type": "p",
+    "text": "Lawmakers emerged from the session expressing frustration with the lack of substantive answers. While Huang maintained his position that no secrets were shared, the members of Congress indicated that the interview did not satisfy their investigative needs and left critical issues unresolved."
+   },
+   {
+    "type": "p",
+    "text": "The hearing underscores ongoing scrutiny of high‑profile tech leaders and the balance between personal matters and corporate confidentiality. The outcome of the interview may influence future oversight actions concerning the protection of trade secrets within the technology sector."
+   }
+  ],
+  "key_points": [
+   "Nvidia CEO Jensen Huang told Congress he does not think he disclosed trade secrets during an interview about a personal affair.",
+   "Members of Congress said Huang avoided answering key questions and was willfully blind about his conduct.",
+   "Lawmakers left the hearing dissatisfied, noting the interview failed to resolve critical concerns."
+  ],
+  "meta_description": "Nvidia CEO Jensen Huang says he likely did not reveal secrets in a congressional interview, but lawmakers say he avoided key questions.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Congress",
+   "trade secrets",
+   "tech oversight"
+  ],
+  "slug": "nvidia-ceo-jensen-huang-says-he-likely-did-not-3a9ecf",
+  "reading_minutes": 1,
+  "added": "2026-12-02T03:42:02Z",
+  "trends": []
+ },
+ {
   "id": "fb28eebcd8183e6c",
   "source_url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
   "source": "BBC News",
