@@ -1,5 +1,137 @@
 [
  {
+  "id": "32eb21965280bdc8",
+  "source_url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+  "source_summary": "Deep frying and artificial sweeteners would be off the menu in US school cafeterias under proposed federal rules. A separate proposal would define ultraprocessed foods for researchers using ingredient lists.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/73733693_6.jpg",
+  "published": "2026-12-03T02:55:00+00:00",
+  "headline": "Trump Administration Proposes Ban on Deep Frying and Sweeteners in School Meals",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Trump administration announced a set of federal proposals that would prohibit deep‑fried foods and artificial sweeteners in United States public school cafeterias. The rules are aimed at reshaping the nutritional standards for meals served to K‑12 students across the country."
+   },
+   {
+    "type": "p",
+    "text": "In addition to the school‑meal changes, the administration is putting forward a separate definition of \"ultraprocessed foods\" for use by researchers. The definition would be based on ingredient lists, allowing scientists to identify such foods more consistently in studies."
+   },
+   {
+    "type": "p",
+    "text": "The proposals were released in a briefing on December 3, 2026, and are intended to be implemented through the Department of Agriculture’s nutrition programs. No timeline for final adoption was provided in the announcement."
+   },
+   {
+    "type": "p",
+    "text": "If adopted, the rules would require schools to remove deep‑fried items such as chicken nuggets and French fries, as well as products containing artificial sweeteners, from their menus. The ultraprocessed‑food definition would give researchers a standardized tool for tracking dietary trends and health outcomes."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Changing school meal standards could affect the diet of millions of American children, while a clear research definition may improve studies on food health impacts worldwide."
+   }
+  ],
+  "key_points": [
+   "The Trump administration seeks to ban deep‑fried foods and artificial sweeteners in U.S. public school meals.",
+   "A new federal definition of ultraprocessed foods would rely on ingredient lists for research purposes.",
+   "The proposals were unveiled on December 3, 2026, and target nationwide school nutrition programs."
+  ],
+  "meta_description": "Trump administration proposes banning deep‑fried foods and artificial sweeteners in US school meals and defines ultraprocessed foods for research.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "school meals",
+   "nutrition policy",
+   "ultraprocessed foods",
+   "Trump administration",
+   "federal rules"
+  ],
+  "slug": "trump-administration-proposes-ban-deep-frying-sweeteners-school-meals-32eb21",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-03T03:13:20Z",
+  "trends": []
+ },
+ {
+  "id": "f33408d9c432287c",
+  "source_url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+  "source": "The New York Times",
+  "source_title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+  "source_summary": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Industrial Espionage",
+   "Regulation and Deregulation of Industry",
+   "Computer Chips",
+   "Smuggling",
+   "Computers and the Internet",
+   "NVIDIA Corporation",
+   "House Committee on Foreign Affairs",
+   "Huang, Jen-Hsun",
+   "Meeks, Gregory W"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
+  "published": "2026-12-03T02:36:17+00:00",
+  "headline": "Nvidia CEO and General Counsel Face Hours of House Committee Scrutiny",
+  "body": [
+   {
+    "type": "p",
+    "text": "Nvidia chief executive Jensen Huang and the company’s general counsel Tim Teter appeared before two U.S. House committees this week, where lawmakers questioned them for several hours."
+   },
+   {
+    "type": "p",
+    "text": "During the hearings, legislators noted that Huang and Teter offered statements that conflicted with one another, prompting further inquiry from the panels."
+   },
+   {
+    "type": "p",
+    "text": "The sessions focused on the executives’ explanations of Nvidia’s recent actions, with committee members seeking clarity on the discrepancies in their testimonies."
+   },
+   {
+    "type": "p",
+    "text": "Lawmakers said the contradictory information highlighted the need for deeper oversight of the tech giant’s operations and decision‑making processes."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The scrutiny reflects growing U.S. legislative attention to the governance of major technology firms."
+   }
+  ],
+  "key_points": [
+   "Nvidia’s CEO and general counsel were grilled by two House committees this week.",
+   "Lawmakers reported that the executives gave conflicting statements during the hearings.",
+   "The hearings underscore congressional interest in Nvidia’s corporate practices."
+  ],
+  "meta_description": "Nvidia CEO Jensen Huang and lawyer Tim Teter faced hours of questioning by House committees, with lawmakers citing contradictory statements.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Tim Teter",
+   "House committees",
+   "tech oversight"
+  ],
+  "slug": "nvidia-ceo-general-counsel-face-hours-house-committee-scrutiny-f33408",
+  "reading_minutes": 1,
+  "added": "2026-12-03T03:13:22Z",
+  "trends": [
+   "brian mast"
+  ]
+ },
+ {
   "id": "14efb863a48ce12b",
   "source_url": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
   "source": "The New York Times",
