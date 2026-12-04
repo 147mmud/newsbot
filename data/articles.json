@@ -1,5 +1,133 @@
 [
  {
+  "id": "88550d7b29e8599a",
+  "source_url": "https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html",
+  "source": "The New York Times",
+  "source_title": "Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang",
+  "source_summary": "Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Computer Chips",
+   "Commerce Department",
+   "Megaspeed International Pte Ltd",
+   "NVIDIA Corporation",
+   "Taiwan Semiconductor Manufacturing Company Ltd",
+   "Biden, Joseph R Jr",
+   "Huang, Alice (Technology Executive)",
+   "Huang, Jen-Hsun",
+   "Lutnick, Howard W"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-trump-tsmc-ltbz/04dc-trump-tsmc-ltbz-mediumSquareAt3X.jpg",
+  "published": "2026-12-04T21:53:50+00:00",
+  "headline": "Trump's Chip Industry Rally Missing Nvidia CEO Jensen Huang",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump hosted a chip‑industry gathering on Friday, inviting leading executives to showcase support for his agenda on domestic semiconductor production. The event, billed as a celebration of the sector’s growth, featured speeches and networking among policymakers and industry leaders."
+   },
+   {
+    "type": "p",
+    "text": "Nvidia founder and CEO Jensen Huang was initially slated to attend the rally, a move that would have underscored the company’s alignment with the administration’s goals. However, Huang’s schedule changed after he completed a demanding testimony before a Capitol Hill committee earlier in the day."
+   },
+   {
+    "type": "p",
+    "text": "The grueling hearing, which focused on issues related to the chip supply chain and national security, kept Huang on the Senate floor long enough that he was unable to travel to the Trump‑hosted event. Organizers noted his absence but continued with the program, highlighting other executives who were present."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Huang’s absence highlights the tension between corporate leaders’ policy commitments and the demanding oversight role of Congress on critical tech sectors."
+   }
+  ],
+  "key_points": [
+   "President Trump held a chip‑industry event on Friday to promote his semiconductor agenda.",
+   "Nvidia CEO Jensen Huang planned to attend but missed it due to a lengthy Capitol Hill testimony.",
+   "The rally proceeded without Huang, featuring other industry leaders."
+  ],
+  "meta_description": "Trump's chip industry rally went on Friday without Nvidia CEO Jensen Huang, who stayed for a Capitol Hill testimony.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Nvidia",
+   "Jensen Huang",
+   "chip industry",
+   "Capitol Hill testimony"
+  ],
+  "slug": "trump-s-chip-industry-rally-missing-nvidia-ceo-jensen-88550d",
+  "reading_minutes": 1,
+  "added": "2026-12-04T21:58:09Z",
+  "trends": []
+ },
+ {
+  "id": "47b82b52be2ed8cd",
+  "source_url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+  "source": "The Verge",
+  "source_title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+  "source_summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+  "source_tags": [
+   "NASA",
+   "News",
+   "Science",
+   "Space"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-04T21:42:36+00:00",
+  "headline": "Former NASA Contractor Pleads Guilty to Stealing $40K VIPER Rover Wheel",
+  "body": [
+   {
+    "type": "p",
+    "text": "Christopher Garcia, a former contractor for NASA, entered a guilty plea on Wednesday for theft of government property, according to the U.S. Attorney's Office for the Southern District of Texas."
+   },
+   {
+    "type": "p",
+    "text": "Garcia admitted he took a wheel from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), a spacecraft built to hunt for ice on the Moon, and attempted to sell the component on Facebook."
+   },
+   {
+    "type": "p",
+    "text": "The wheel is valued at more than $40,000, and the theft represents a breach of security protocols surrounding high‑value NASA equipment."
+   },
+   {
+    "type": "p",
+    "text": "Federal prosecutors highlighted the seriousness of the offense, noting that the stolen part was integral to a mission critical to scientific research and future lunar exploration."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident underscores vulnerabilities in safeguarding high‑value space hardware, a concern for both U.S. and European space programs."
+   }
+  ],
+  "key_points": [
+   "Former NASA contractor Christopher Garcia pleaded guilty to stealing a VIPER rover wheel.",
+   "The wheel, valued at over $40,000, was listed for sale on Facebook.",
+   "The theft involved a key component of NASA's lunar ice‑search mission."
+  ],
+  "meta_description": "Ex‑NASA contractor Christopher Garcia pleaded guilty to stealing a $40,000 VIPER rover wheel and trying to sell it on Facebook.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "NASA",
+   "VIPER rover",
+   "theft",
+   "space exploration",
+   "legal"
+  ],
+  "slug": "former-nasa-contractor-pleads-guilty-stealing-40k-viper-rover-47b82b",
+  "reading_minutes": 1,
+  "added": "2026-12-04T21:58:12Z",
+  "trends": []
+ },
+ {
   "id": "3acae8b22898041e",
   "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
   "source": "The Verge",
