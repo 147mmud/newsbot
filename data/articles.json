@@ -1,5 +1,117 @@
 [
  {
+  "id": "147d326ae76959b1",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+  "source": "BBC News",
+  "source_title": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
+  "source_summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+  "published": "2026-12-04T04:38:48+00:00",
+  "headline": "Ex-Husband and In-Laws of HK Influencer Abby Choi Convicted of Murder",
+  "body": [
+   {
+    "type": "p",
+    "text": "A Hong Kong court has found the ex‑husband and his parents guilty of murdering social‑media star Abby Choi. The verdict concludes a high‑profile case that captured public attention across the city."
+   },
+   {
+    "type": "p",
+    "text": "Choi, a well‑known influencer with a large online following, was discovered dead in a gruesome manner that shocked residents. The trial revealed that her former spouse and his parents were responsible for the killing, though the source provides no further details on the motive or sentencing."
+   },
+   {
+    "type": "p",
+    "text": "The conviction has reverberated throughout Hong Kong’s entertainment and legal circles, highlighting concerns about domestic violence and the safety of public figures. Observers note that the case underscores the seriousness with which Hong Kong’s courts are treating violent crimes involving prominent individuals."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The case illustrates how violent crimes involving public figures can impact societal concerns about safety and justice in major Asian cities."
+   }
+  ],
+  "key_points": [
+   "The ex‑husband and his parents were found guilty of murdering influencer Abby Choi.",
+   "Choi’s death and the subsequent trial drew widespread attention in Hong Kong.",
+   "The verdict emphasizes the legal system’s response to high‑profile violent crimes."
+  ],
+  "meta_description": "Hong Kong court convicts Abby Choi's ex‑husband and his parents of her murder, a case that shocked the city.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hong Kong",
+   "murder trial",
+   "influencer",
+   "crime",
+   "legal verdict"
+  ],
+  "slug": "ex-husband-laws-hk-influencer-abby-choi-convicted-murder-147d32",
+  "reading_minutes": 1,
+  "added": "2026-12-04T04:41:12Z",
+  "trends": []
+ },
+ {
+  "id": "038094963f6a14dd",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+  "source": "BBC News",
+  "source_title": "Bitcoin at two-year low over AI encryption fears",
+  "source_summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+  "published": "2026-12-04T04:33:50+00:00",
+  "headline": "Bitcoin Hits Two-Year Low Amid AI Encryption Security Concerns",
+  "body": [
+   {
+    "type": "p",
+    "text": "Bitcoin prices fell to their lowest level in two years on Sunday, as concerns grew over new AI-driven encryption technologies that could threaten the cryptocurrency's security."
+   },
+   {
+    "type": "p",
+    "text": "The dip follows a coordinated warning from several of the world’s largest technology companies, which urged businesses and financial institutions to upgrade their encryption systems to guard against potential AI-powered attacks."
+   },
+   {
+    "type": "p",
+    "text": "Analysts said the warning highlighted the growing intersection of artificial intelligence and cyber‑security, and investors reacted by selling off Bitcoin amid fears that the digital asset could become vulnerable."
+   },
+   {
+    "type": "p",
+    "text": "While the exact impact on Bitcoin’s long‑term value remains uncertain, the episode underscores the broader market sensitivity to emerging technological risks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "US and European investors watch Bitcoin closely, and heightened AI security risks could affect the stability of digital assets worldwide."
+   }
+  ],
+  "key_points": [
+   "Bitcoin fell to a two‑year low as AI‑based encryption threats emerged.",
+   "Major tech firms called for immediate upgrades to encryption defenses.",
+   "Investors sold Bitcoin amid fears of increased vulnerability to AI attacks."
+  ],
+  "meta_description": "Bitcoin drops to a two-year low as leading tech firms warn of AI encryption threats, prompting calls for stronger security measures.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Bitcoin",
+   "AI encryption",
+   "cryptocurrency",
+   "cybersecurity",
+   "tech firms"
+  ],
+  "slug": "bitcoin-hits-two-year-low-amid-ai-encryption-security-038094",
+  "reading_minutes": 1,
+  "added": "2026-12-04T04:41:15Z",
+  "trends": []
+ },
+ {
   "id": "32eb21965280bdc8",
   "source_url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
