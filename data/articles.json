@@ -1,5 +1,127 @@
 [
  {
+  "id": "3acae8b22898041e",
+  "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "source": "The Verge",
+  "source_title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "source_summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+  "source_tags": [
+   "AI",
+   "News",
+   "Security",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-04T13:57:34+00:00",
+  "headline": "DoorDash Confirms November Data Breach Using Automated AI Tools",
+  "body": [
+   {
+    "type": "p",
+    "text": "DoorDash disclosed that a cyberattack in November compromised the personal data of its users, including addresses and contact information. The company said the breach was carried out by hackers who employed automated artificial intelligence tools to infiltrate its systems."
+   },
+   {
+    "type": "p",
+    "text": "In the notice released by DoorDash, the company confirmed that the affected data consisted primarily of users' mailing addresses and phone numbers. It emphasized that no payment details or financial information were reported as part of the breach."
+   },
+   {
+    "type": "p",
+    "text": "DoorDash has taken steps to inform all customers whose information was exposed, reaching out directly to those individuals. The company urged affected users to remain vigilant for any suspicious activity and offered guidance on protecting their personal data."
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights the growing use of AI-driven methods in cybercrime, a trend that security experts say is becoming more prevalent. While DoorDash has not detailed the exact technical vectors used, it attributed the intrusion to the automated nature of the tools employed by the attackers."
+   },
+   {
+    "type": "p",
+    "text": "No further information about the scale of the breach or any legal actions has been provided at this time. DoorDash continues to investigate the incident and is working with security partners to reinforce its defenses against similar AI-enabled attacks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The breach underscores the risk of AI-powered cyberattacks to consumer data, a concern for both US and European users of major delivery platforms."
+   }
+  ],
+  "key_points": [
+   "DoorDash confirmed a November breach that exposed user addresses and phone numbers.",
+   "Hackers used automated AI tools to gain unauthorized access to DoorDash systems.",
+   "The company directly contacted affected users and is enhancing security measures."
+  ],
+  "meta_description": "DoorDash reveals a November breach that exposed user addresses and contacts, caused by hackers using automated AI tools.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "DoorDash",
+   "data breach",
+   "cybersecurity",
+   "AI tools",
+   "user privacy"
+  ],
+  "slug": "doordash-confirms-november-data-breach-using-automated-ai-tools-3acae8",
+  "reading_minutes": 1,
+  "added": "2026-12-04T13:58:16Z",
+  "trends": []
+ },
+ {
+  "id": "9920a7b41e7b6450",
+  "source_url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+  "source": "The New York Times",
+  "source_title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+  "source_summary": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+  "source_tags": [
+   "Inflation (Economics)",
+   "United States Economy",
+   "Labor and Jobs",
+   "Federal Reserve System",
+   "Interest Rates",
+   "Bureau of Labor Statistics"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
+  "published": "2026-12-04T13:55:05+00:00",
+  "headline": "Fed Set to Raise Rates Again Amid Tepid Job Gains Next Week",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Federal Reserve is expected to increase its benchmark interest rate for the second time in 2026 at its final policy meeting of the year, scheduled for next week. The decision comes as the central bank continues to prioritize curbing inflation despite recent labor market data that show only modest job growth."
+   },
+   {
+    "type": "p",
+    "text": "Economists note that the latest employment figures have been described as lackluster, indicating that the labor market is not providing the robust momentum that might otherwise prompt a pause in tightening. Nonetheless, the Fed’s focus remains on achieving price stability, and officials have signaled that inflation control will guide their actions through the remainder of the year."
+   },
+   {
+    "type": "p",
+    "text": "The upcoming rate hike will mark the last monetary policy adjustment of 2026, concluding a series of moves aimed at tempering price pressures. Market participants are watching closely for any accompanying statements that could hint at the central bank’s outlook for future policy, especially as the United States heads into a period of slower economic expansion."
+   }
+  ],
+  "key_points": [
+   "The Federal Reserve plans a second interest‑rate increase of 2026 at its final meeting next week.",
+   "Recent job gains have been described as lackluster, but inflation remains the Fed’s top priority.",
+   "The upcoming hike will conclude the year’s monetary‑policy actions aimed at price stability."
+  ],
+  "meta_description": "The Fed is set to raise rates again next week, focusing on inflation despite modest job growth.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Federal Reserve",
+   "interest rates",
+   "inflation",
+   "employment",
+   "monetary policy"
+  ],
+  "slug": "fed-set-raise-rates-again-amid-tepid-job-gains-9920a7",
+  "reading_minutes": 1,
+  "added": "2026-12-04T13:58:20Z",
+  "trends": [
+   "economic calendar"
+  ]
+ },
+ {
   "id": "147d326ae76959b1",
   "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
   "source": "BBC News",
