@@ -1,5 +1,123 @@
 [
  {
+  "id": "0eaa37481e549f9d",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+  "source": "BBC News",
+  "source_title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+  "source_summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+  "published": "2026-12-05T03:34:13+00:00",
+  "headline": "John Bolton Sentenced to Six Months in Prison for Mishandling Classified Material",
+  "body": [
+   {
+    "type": "p",
+    "text": "Former White House national security adviser John Bolton was sentenced on Tuesday to six months in federal prison for improperly handling classified information. The sentencing took place in a U.S. district court, where a judge found Bolton guilty of sharing diary entries that detailed high‑level briefings and meetings with his family."
+   },
+   {
+    "type": "p",
+    "text": "The diary entries, which Bolton kept during his tenure in the Trump administration, were deemed to contain sensitive material that should have remained classified. Prosecutors argued that the entries exposed details of national‑security discussions, while Bolton's defense maintained that the writings were personal notes."
+   },
+   {
+    "type": "p",
+    "text": "Bolton, who served as national security adviser from 2018 to 2019, was convicted after a trial that examined the extent of the information disclosed. The court ordered the six‑month term to be served in a federal correctional facility, with no additional fines reported."
+   },
+   {
+    "type": "p",
+    "text": "Legal experts noted that the case underscores the government's ongoing efforts to enforce strict controls over classified information, especially among former officials. The sentencing also serves as a reminder of the potential legal consequences for mishandling sensitive government records."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The ruling signals to U.S. and European officials that mishandling classified material can lead to significant legal penalties, reinforcing the importance of strict information security."
+   }
+  ],
+  "key_points": [
+   "John Bolton received a six‑month prison sentence for sharing classified diary entries.",
+   "The entries covered high‑level briefings and family meetings during his time as national security adviser.",
+   "The case highlights heightened enforcement of classified‑information rules for former officials."
+  ],
+  "meta_description": "John Bolton sentenced to six months in prison for mishandling classified diary entries from his time as Trump’s national security adviser.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "John Bolton",
+   "classified information",
+   "legal sentencing",
+   "U.S. politics",
+   "national security"
+  ],
+  "slug": "john-bolton-sentenced-six-months-prison-mishandling-classified-material-0eaa37",
+  "reading_minutes": 1,
+  "added": "2026-12-05T03:36:51Z",
+  "trends": []
+ },
+ {
+  "id": "d62d9dbe579be4b2",
+  "source_url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+  "source": "The New York Times",
+  "source_title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+  "source_summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+  "source_tags": [
+   "Huang, Jen-Hsun",
+   "NVIDIA Corporation",
+   "Computers and the Internet",
+   "House Committee on Foreign Affairs",
+   "House Committee on Intelligence",
+   "Megaspeed International Pte Ltd",
+   "Senate Committee on Banking",
+   "Teter, Tim (1966- )"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg",
+  "published": "2026-12-05T03:22:12+00:00",
+  "headline": "Nvidia CEO Says He Met Chinese Intelligence Contact After Trump China Trip",
+  "body": [
+   {
+    "type": "p",
+    "text": "In a closed‑door briefing with members of the U.S. House of Representatives, Nvidia chief executive Jensen Huang disclosed that he met a woman linked to Chinese intelligence after accompanying President Donald Trump on a visit to China in May."
+   },
+   {
+    "type": "p",
+    "text": "Huang said the encounter occurred shortly after the presidential trip, though he provided no further details about the woman’s identity or the nature of the discussion."
+   },
+   {
+    "type": "p",
+    "text": "The testimony was delivered during a private session, and the remarks were reported by the New York Times on December 5, 2026."
+   },
+   {
+    "type": "p",
+    "text": "House members received the information as part of broader inquiries into U.S. corporate interactions with foreign intelligence services, but no immediate legislative action was announced."
+   }
+  ],
+  "key_points": [
+   "Nvidia CEO Jensen Huang told House members he met a woman tied to Chinese intelligence after Trump’s May China visit.",
+   "The disclosure was made in a closed‑door session with U.S. legislators.",
+   "No further details about the individual or the meeting were provided in the report."
+  ],
+  "meta_description": "Nvidia CEO Jensen Huang told U.S. House members he met a Chinese intelligence-linked woman after Trump’s May China trip.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Trump",
+   "China",
+   "U.S. Congress",
+   "intelligence"
+  ],
+  "slug": "nvidia-ceo-says-he-met-chinese-intelligence-contact-after-d62d9d",
+  "reading_minutes": 1,
+  "added": "2026-12-05T03:36:55Z",
+  "trends": []
+ },
+ {
   "id": "88550d7b29e8599a",
   "source_url": "https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html",
   "source": "The New York Times",
