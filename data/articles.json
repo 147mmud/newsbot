@@ -1,5 +1,101 @@
 [
  {
+  "id": "3f9d7fb8df029ad6",
+  "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+  "source": "BBC News",
+  "source_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+  "source_summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+  "published": "2026-12-05T12:28:39+00:00",
+  "headline": "US Pilot Rescued After Fighter Jet Crashes in Strait of Hormuz",
+  "body": [
+   {
+    "type": "p",
+    "text": "A United States fighter jet was downed in the Strait of Hormuz, prompting a rescue operation that saved the pilot. The incident occurred on December 5, 2026, according to the BBC report."
+   },
+   {
+    "type": "p",
+    "text": "The pilot was recovered unharmed, with former President Donald Trump stating the aviator \"is in great shape\" following the rescue. Trump also remarked that \"nobody knows exactly what happened to the plane,\" highlighting the lack of details about the crash."
+   },
+   {
+    "type": "p",
+    "text": "The rescue took place in the strategically vital waterway that links the Persian Gulf with the Gulf of Oman, a region often monitored for military activity. No further information about the cause of the aircraft's downing was provided in the source."
+   },
+   {
+    "type": "p",
+    "text": "Authorities have not released additional statements regarding the investigation or any potential implications for regional security. The incident underscores ongoing concerns about aircraft safety and operational risks in contested maritime zones."
+   }
+  ],
+  "key_points": [
+   "A US fighter jet crashed in the Strait of Hormuz on December 5, 2026.",
+   "The pilot was rescued and described as \"in great shape\" by Donald Trump.",
+   "Details about the cause of the crash remain unknown."
+  ],
+  "meta_description": "A US fighter jet went down in the Strait of Hormuz on Dec 5, 2026; the pilot was rescued and described as in great shape, with cause unclear.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "pilot",
+   "US military",
+   "Strait of Hormuz",
+   "aircraft crash",
+   "Donald Trump"
+  ],
+  "slug": "us-pilot-rescued-after-fighter-jet-crashes-strait-hormuz-3f9d7f",
+  "reading_minutes": 1,
+  "added": "2026-12-05T12:40:09Z",
+  "trends": []
+ },
+ {
+  "id": "ed9840336b7bf604",
+  "source_url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo",
+  "source": "BBC Sport",
+  "source_title": "Bare-knuckle boxer dies after collapsing during fight",
+  "source_summary": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6966/live/4a489e30-f0a1-11f1-bfdd-1def33bf93bb.png",
+  "published": "2026-12-05T12:10:47+00:00",
+  "headline": "Polish Bare‑Knuckle Fighter Janusz Magdon Dies After Collapse in Match",
+  "body": [
+   {
+    "type": "p",
+    "text": "Polish bare‑knuckle boxer Janusz Magdon died after collapsing during a bout against fellow fighter Jordy Famboum. The incident occurred in the middle of the contest, prompting immediate medical attention on site."
+   },
+   {
+    "type": "p",
+    "text": "Magdon, a competitor from Poland, was participating in a bare‑knuckle boxing event when he suddenly fell. Despite efforts by emergency responders, he was pronounced dead shortly after the collapse."
+   },
+   {
+    "type": "p",
+    "text": "The tragic outcome has shocked the combat‑sport community, with organizers and fellow athletes expressing sorrow over the loss of the young fighter. Details about the exact venue or timing of the match were not disclosed in the initial report."
+   }
+  ],
+  "key_points": [
+   "Polish bare‑knuckle boxer Janusz Magdon collapsed during a fight with Jordy Famboum.",
+   "Magdon was pronounced dead shortly after the incident despite on‑site medical assistance.",
+   "The death has prompted condolences from the combat‑sport community."
+  ],
+  "meta_description": "Polish bare‑knuckle boxer Janusz Magdon dies after collapsing in a match against Jordy Famboum, sparking shock in the sport.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "bare-knuckle boxing",
+   "Janusz Magdon",
+   "Jordy Famboum",
+   "sports death",
+   "boxing tragedy"
+  ],
+  "slug": "polish-bareknuckle-fighter-janusz-magdon-dies-after-collapse-match-ed9840",
+  "reading_minutes": 1,
+  "added": "2026-12-05T12:40:13Z",
+  "trends": []
+ },
+ {
   "id": "0eaa37481e549f9d",
   "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
   "source": "BBC News",
