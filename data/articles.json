@@ -1,5 +1,126 @@
 [
  {
+  "id": "f2053faebd90f81d",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+  "source": "BBC News",
+  "source_title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+  "source_summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+  "published": "2026-12-05T20:56:26+00:00",
+  "headline": "OpenAI and Anthropic Report Encryption Weaknesses to NSA",
+  "body": [
+   {
+    "type": "p",
+    "text": "OpenAI and Anthropic, two leading artificial‑intelligence developers, announced that they have uncovered vulnerabilities in existing encryption systems. The firms say the discovery was made during internal security research and that the weaknesses could potentially be exploited by malicious actors."
+   },
+   {
+    "type": "p",
+    "text": "Both companies disclosed the findings to the United States National Security Agency, prompting the agency to issue a warning about the identified flaws. The warning, according to the firms, is aimed at alerting organizations that rely on the affected encryption methods to review and strengthen their security measures."
+   },
+   {
+    "type": "p",
+    "text": "The announcement was made public on December 5, 2026, in a joint statement released by OpenAI and Anthropic. The statement did not specify which encryption protocols were involved, nor did it detail the technical nature of the vulnerabilities. Both firms emphasized that their intent was to improve overall cybersecurity by sharing the information with the appropriate government authority."
+   },
+   {
+    "type": "p",
+    "text": "The NSA’s response, as described by the companies, underscores the growing importance of collaboration between private AI developers and national security agencies in addressing emerging digital threats. Industry observers note that the incident highlights the dual‑use nature of advanced AI tools, which can both discover and mitigate security gaps."
+   },
+   {
+    "type": "p",
+    "text": "No immediate regulatory actions or penalties were reported, and both OpenAI and Anthropic said they will continue to work with the NSA and other stakeholders to ensure the vulnerabilities are addressed."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The disclosure shows how AI research can uncover critical security gaps, prompting swift action from government agencies to protect data across the US and Europe."
+   }
+  ],
+  "key_points": [
+   "OpenAI and Anthropic found weaknesses in current encryption systems.",
+   "The firms reported the flaws to the US National Security Agency.",
+   "The NSA issued a warning urging organizations to review affected encryption methods."
+  ],
+  "meta_description": "OpenAI and Anthropic reported encryption vulnerabilities to the NSA, leading to a security warning for organizations.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "encryption",
+   "NSA",
+   "cybersecurity",
+   "AI research"
+  ],
+  "slug": "openai-anthropic-report-encryption-weaknesses-nsa-f2053f",
+  "reading_minutes": 1,
+  "added": "2026-12-05T20:57:58Z",
+  "trends": []
+ },
+ {
+  "id": "9946518682b9c0f4",
+  "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+  "source": "BBC News",
+  "source_title": "US military executes Fort Hood attacker by firing squad",
+  "source_summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+  "published": "2026-12-05T20:56:05+00:00",
+  "headline": "US Military Carries Out First Firing‑Squad Execution Since 1961",
+  "body": [
+   {
+    "type": "p",
+    "text": "The United States military executed the attacker responsible for the Fort Hood shooting by firing squad, marking the first use of this method by the armed forces since 1961. The execution took place at a military facility in Texas, following a conviction for the mass‑killing that shocked the nation."
+   },
+   {
+    "type": "p",
+    "text": "The condemned individual had been the subject of a protracted legal battle that spanned several years, with appeals and challenges to the method of execution. Military officials confirmed that the firing squad was carried out in accordance with the regulations governing capital punishment within the armed services."
+   },
+   {
+    "type": "p",
+    "text": "The event has drawn attention to the rarity of firing‑squad executions in the United States, a practice that has largely been replaced by lethal injection in civilian courts. Observers noted that the decision reflects the military’s distinct legal framework and its authority to impose capital punishment for certain offenses."
+   },
+   {
+    "type": "p",
+    "text": "Reactions from policymakers and advocacy groups were mixed, with some emphasizing the need for justice for the Fort Hood victims, while others raised concerns about the use of a historically controversial execution method. The execution underscores ongoing debates about the death penalty in both military and civilian contexts."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The execution highlights the rare use of firing squads in modern America and may influence ongoing debates about capital punishment within the military and broader legal systems."
+   }
+  ],
+  "key_points": [
+   "The US military executed the Fort Hood shooter by firing squad, the first such execution since 1961.",
+   "The execution followed a lengthy legal battle over the condemned man's appeals and the method of death.",
+   "The case revives discussion about the death penalty and the military’s unique authority to carry out capital punishment."
+  ],
+  "meta_description": "The US military executed the Fort Hood attacker by firing squad, the first such execution since 1961, ending a years‑long legal battle.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "US military",
+   "execution",
+   "firing squad",
+   "Fort Hood",
+   "death penalty"
+  ],
+  "slug": "us-military-carries-out-first-firingsquad-execution-since-1961-994651",
+  "reading_minutes": 1,
+  "added": "2026-12-05T20:58:03Z",
+  "trends": []
+ },
+ {
   "id": "3f9d7fb8df029ad6",
   "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
   "source": "BBC News",
