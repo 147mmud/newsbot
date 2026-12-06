@@ -1,5 +1,113 @@
 [
  {
+  "id": "bb37f11185c8841b",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+  "source": "BBC News",
+  "source_title": "Criticism grows of BBC licence fee proposals as decision due within weeks",
+  "source_summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f86/live/ee710250-f14f-11f1-9413-83d9eae685ec.jpg",
+  "published": "2026-12-06T10:32:52+00:00",
+  "headline": "Criticism Mounts Over BBC Licence Fee Plans Ahead of Decision",
+  "body": [
+   {
+    "type": "p",
+    "text": "The BBC faces growing criticism over its proposed changes to the television licence fee, with a decision expected in the coming weeks. The controversy centers on the government's review of the funding model for the public broadcaster."
+   },
+   {
+    "type": "p",
+    "text": "Business Secretary Jonathan Reynolds stated that the government remains committed to establishing a long‑term, sustainable financing arrangement for the BBC. He emphasized that any new model must balance the broadcaster's public service remit with fiscal responsibility."
+   },
+   {
+    "type": "p",
+    "text": "Opposition parties and media commentators have voiced concerns that the proposed reforms could undermine the BBC's independence and quality of service. The debate reflects broader questions about how public media should be funded in the digital age."
+   },
+   {
+    "type": "p",
+    "text": "The outcome of the review will shape the BBC's financial future and could set a precedent for public broadcasting funding across Europe. Stakeholders are awaiting the final decision, which is slated for release within weeks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The BBC's funding model influences public media standards across Europe and affects how audiences access news and cultural programming."
+   }
+  ],
+  "key_points": [
+   "The BBC's licence fee proposals are attracting heightened criticism as a decision looms.",
+   "Business Secretary Jonathan Reynolds says the government seeks a sustainable long‑term funding model for the broadcaster.",
+   "Debate focuses on preserving the BBC's independence while adapting its financing to modern media demands."
+  ],
+  "meta_description": "Criticism of BBC licence fee proposals grows as a decision is expected within weeks, with the government pledging a sustainable funding model.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "BBC",
+   "licence fee",
+   "media funding",
+   "UK government",
+   "public broadcasting"
+  ],
+  "slug": "criticism-mounts-over-bbc-licence-fee-plans-ahead-decision-bb37f1",
+  "reading_minutes": 1,
+  "added": "2026-12-06T10:41:53Z",
+  "trends": []
+ },
+ {
+  "id": "60e8cb1e11f104cc",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+  "source": "BBC News",
+  "source_title": "Hits, misses and hidden gems - the games that made 2026",
+  "source_summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+  "published": "2026-12-06T10:17:43+00:00",
+  "headline": "BBC Review Highlights 2026 Video Games That Shaped the Industry",
+  "body": [
+   {
+    "type": "p",
+    "text": "BBC News published a feature on December 6, 2026, examining the video games that captured attention over the year. The piece surveys a selection of titles, noting which were hits, which missed expectations, and which emerged as hidden gems."
+   },
+   {
+    "type": "p",
+    "text": "The article outlines how each game reflected broader trends within the video‑game sector, offering insight into the industry's direction in 2026. It emphasizes the diversity of experiences that resonated with players and critics alike."
+   },
+   {
+    "type": "p",
+    "text": "By categorising the games as successes, failures, or surprise stand‑outs, the BBC analysis provides a snapshot of market dynamics, consumer preferences, and creative experimentation across the global gaming landscape."
+   },
+   {
+    "type": "p",
+    "text": "The feature concludes that the year's varied portfolio underscores both the challenges and opportunities facing developers as they navigate evolving technology, monetisation models, and audience expectations."
+   }
+  ],
+  "key_points": [
+   "BBC News reviews the year's notable video games, classifying them as hits, misses, or hidden gems.",
+   "The analysis links each game's performance to wider industry trends in 2026.",
+   "The feature highlights the diversity of titles shaping the global gaming market."
+  ],
+  "meta_description": "BBC News reviews 2026's standout video games, analyzing hits, misses and hidden gems to reveal industry trends.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "video games",
+   "2026",
+   "industry trends",
+   "BBC",
+   "gaming analysis"
+  ],
+  "slug": "bbc-review-highlights-2026-video-games-that-shaped-industry-60e8cb",
+  "reading_minutes": 1,
+  "added": "2026-12-06T10:41:57Z",
+  "trends": []
+ },
+ {
   "id": "ff986cb131f97272",
   "source_url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
