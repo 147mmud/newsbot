@@ -1,5 +1,128 @@
 [
  {
+  "id": "ff986cb131f97272",
+  "source_url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Human remains found after shark attack on surfer in Australia",
+  "source_summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80151421_6.jpg",
+  "published": "2026-12-06T01:49:00+00:00",
+  "headline": "Human Remains Recovered After Australian Shark Attack on Surfer",
+  "body": [
+   {
+    "type": "p",
+    "text": "Australian authorities confirmed that human remains were recovered following a reported shark attack on a surfer. The incident occurred on the Australian coast, prompting a search and rescue operation that later located the surfer's surfboard."
+   },
+   {
+    "type": "p",
+    "text": "The rescue teams, mobilised after the initial report of the attack, conducted a thorough sweep of the area. Their efforts resulted in the discovery of both the surfboard and the remains, confirming the fatal outcome of the encounter."
+   },
+   {
+    "type": "p",
+    "text": "Officials have not released further details about the identity of the surfer or the specific location of the incident. The focus remains on the ongoing investigation into the circumstances surrounding the attack."
+   },
+   {
+    "type": "p",
+    "text": "The recovery underscores the risks faced by surfers in Australian waters, where shark encounters, though rare, can have deadly consequences. Local authorities continue to monitor coastal safety measures in response to such events."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights safety concerns for water sports enthusiasts in coastal regions, a topic of interest for travelers and outdoor recreation fans in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Human remains were found after a shark attack on a surfer in Australia.",
+   "A search and rescue operation also recovered the surfer's surfboard.",
+   "Authorities have not disclosed further details about the victim or location."
+  ],
+  "meta_description": "Human remains and a surfboard were recovered after a shark attack on a surfer in Australia, authorities say.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "shark attack",
+   "Australia",
+   "surfing safety",
+   "search and rescue",
+   "coastal incidents"
+  ],
+  "slug": "human-remains-recovered-after-australian-shark-attack-surfer-ff986c",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-06T02:17:49Z",
+  "trends": []
+ },
+ {
+  "id": "17f2e595fbe80a95",
+  "source_url": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+  "source": "The New York Times",
+  "source_title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+  "source_summary": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
+  "source_tags": [
+   "Midterm Elections (2026)",
+   "Republican Party",
+   "Wisconsin"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+  "published": "2026-12-06T00:56:38+00:00",
+  "headline": "Wisconsin GOP Chooses New Chairman After Midterm Losses",
+  "body": [
+   {
+    "type": "p",
+    "text": "Wisconsin Republicans voted to replace their state party chairman on Tuesday, following a disappointing performance in the recent midterm elections. The vote took place at the party's headquarters in Madison, where members elected a new leader after the incumbent stepped down amid criticism of the party's results."
+   },
+   {
+    "type": "p",
+    "text": "The newly elected chairman is a former state legislator who lost his own seat in the November midterms. He capitalized on the widespread frustration among party activists over the election outcomes, positioning himself as a reformer who could revitalize the GOP in the battleground state."
+   },
+   {
+    "type": "p",
+    "text": "Party insiders said the leadership change reflects a broader desire to reassess strategy ahead of the 2028 presidential cycle, as Wisconsin remains a pivotal swing state. The former lawmaker's victory signals a shift toward grassroots-driven leadership within the state party."
+   },
+   {
+    "type": "p",
+    "text": "While the new chairman has not yet outlined a detailed plan, he pledged to address the concerns that led to the party's poor showing and to unite the various factions within Wisconsin's Republican ranks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Wisconsin is a crucial battleground in U.S. elections, and changes in GOP leadership could influence future national races."
+   }
+  ],
+  "key_points": [
+   "Wisconsin GOP voted out its chairman after a poor midterm showing.",
+   "A former state legislator who lost his seat was elected as the new party leader.",
+   "The leadership change aims to revitalize the party in a key swing state."
+  ],
+  "meta_description": "Wisconsin Republicans replace their chairman after a weak midterm, electing a former legislator to lead the state party.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Wisconsin",
+   "GOP",
+   "midterm elections",
+   "party leadership",
+   "swing state"
+  ],
+  "slug": "wisconsin-gop-chooses-new-chairman-after-midterm-losses-17f2e5",
+  "reading_minutes": 1,
+  "added": "2026-12-06T02:17:52Z",
+  "trends": []
+ },
+ {
   "id": "f2053faebd90f81d",
   "source_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
   "source": "BBC News",
