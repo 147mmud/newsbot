@@ -1,5 +1,130 @@
 [
  {
+  "id": "86c09723bdea609e",
+  "source_url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+  "source": "The Verge",
+  "source_title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+  "source_summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+  "source_tags": [
+   "Creators",
+   "Law",
+   "News",
+   "Policy",
+   "Politics",
+   "Social Media",
+   "Tech",
+   "TikTok"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-07T01:05:21+00:00",
+  "headline": "Trump Administration Redirected $300 Million TikTok Settlement to DC Projects",
+  "body": [
+   {
+    "type": "p",
+    "text": "The New York Times reports that the Trump administration allocated $300 million from a TikTok settlement to finance its extensive redesign of Washington, D.C., including the long‑delayed arch project and renovations to the White House ballroom."
+   },
+   {
+    "type": "p",
+    "text": "The settlement, which typically would be deposited into the U.S. Treasury or paid directly to designated groups, was instead used to support these high‑profile construction efforts, according to the newspaper."
+   },
+   {
+    "type": "p",
+    "text": "The arch project, a centerpiece of the administration’s vision for a transformed capital, has faced multiple delays, while the ballroom refurbishment is part of a broader effort to modernize historic White House spaces."
+   },
+   {
+    "type": "p",
+    "text": "The Times notes that such use of settlement funds deviates from standard practice, highlighting a shift in how the administration is handling large financial inflows from legal agreements."
+   },
+   {
+    "type": "p",
+    "text": "No further details on the settlement’s origins or the specific terms of the TikTok case were provided in the report."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Redirecting settlement funds to high‑profile government projects raises questions about fiscal transparency and the handling of large legal payouts."
+   }
+  ],
+  "key_points": [
+   "The Trump administration spent $300 million from a TikTok settlement on D.C. construction projects.",
+   "Funds were redirected from typical Treasury or group allocations to the arch and White House ballroom renovations.",
+   "The New York Times highlights this as an unusual use of settlement money."
+  ],
+  "meta_description": "The Trump administration used $300 million from a TikTok settlement to fund D.C. arch and White House ballroom projects, the NYT reports.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "TikTok settlement",
+   "Washington DC",
+   "Trump administration",
+   "government spending",
+   "infrastructure"
+  ],
+  "slug": "trump-administration-redirected-300-million-tiktok-settlement-dc-projects-86c097",
+  "reading_minutes": 1,
+  "added": "2026-12-07T01:09:07Z",
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+    "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover"
+   }
+  ],
+  "updated": "2026-12-07T01:09:05Z",
+  "trends": []
+ },
+ {
+  "id": "63b1537719c74923",
+  "source_url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+  "source": "BBC News",
+  "source_title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+  "source_summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+  "published": "2026-12-07T00:28:13+00:00",
+  "headline": "India’s Chipmaking Drive Gains Momentum Amid Expert Caution",
+  "body": [
+   {
+    "type": "p",
+    "text": "India is accelerating its semiconductor manufacturing programme, with the government actively promoting the sector as part of a broader industrial push. Recent developments suggest the country's chipmaking ambitions are beginning to take off, signalling a shift toward greater domestic production of advanced electronics."
+   },
+   {
+    "type": "p",
+    "text": "Despite the heightened activity, industry analysts caution that bridging the gap with established leaders such as Taiwan and South Korea will not happen quickly. Experts stress that while policy support is strong, the technical and supply‑chain challenges inherent in semiconductor fabrication mean progress will be gradual."
+   },
+   {
+    "type": "p",
+    "text": "The consensus among specialists is that India’s path to becoming a major chip producer will require sustained investment, skill development and time. The government’s push marks a significant step, but the real test lies ahead as the nation works to match the capabilities of the world’s current semiconductor powerhouses."
+   }
+  ],
+  "key_points": [
+   "India’s government is actively promoting domestic semiconductor manufacturing.",
+   "Experts say catching up with Taiwan and South Korea will take considerable time.",
+   "The country’s chipmaking ambitions are gaining momentum but face technical hurdles."
+  ],
+  "meta_description": "India's government-backed chipmaking push is gaining speed, yet experts warn it will take time to match Taiwan and South Korea's semiconductor expertise.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "semiconductor",
+   "chipmaking",
+   "government policy",
+   "industry challenge"
+  ],
+  "slug": "indias-chipmaking-drive-gains-momentum-amid-expert-caution-63b153",
+  "reading_minutes": 1,
+  "added": "2026-12-07T01:09:11Z",
+  "trends": []
+ },
+ {
   "id": "2c234ba5c7cbbc54",
   "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035b8l",
   "source": "BBC Sport",
@@ -520,7 +645,15 @@
   "slug": "us-pilot-rescued-after-fighter-jet-crashes-strait-hormuz-3f9d7f",
   "reading_minutes": 1,
   "added": "2026-12-05T12:40:09Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+   }
+  ],
+  "updated": "2026-12-07T01:09:05Z"
  },
  {
   "id": "ed9840336b7bf604",
