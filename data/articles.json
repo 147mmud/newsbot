@@ -1,5 +1,125 @@
 [
  {
+  "id": "7d75e0d7e69a0b0f",
+  "source_url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+  "source": "The Verge",
+  "source_title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+  "source_summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
+  "source_tags": [
+   "Gaming",
+   "News",
+   "PC Gaming"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-07T23:51:17+00:00",
+  "headline": "Acer Predator Atlas 8 $1,300 Handheld Deal Proved False After Quick Sell‑Out",
+  "body": [
+   {
+    "type": "p",
+    "text": "Acer announced a limited first shipment of its Predator Atlas 8 handheld gaming device at a price of $1,300 through Best Buy, a figure notably lower than the $1,800 cost of comparable Intel G3 Extreme‑equipped MSI models. The promotion generated immediate excitement among gamers seeking the latest handheld processor at a reduced price."
+   },
+   {
+    "type": "p",
+    "text": "The initial stock of the Predator Atlas 8 sold out almost instantly, prompting speculation that the advertised price could not be sustained. Reports indicate that the rapid sell‑out was the only instance of the $1,300 pricing being available, and subsequent units have not been offered at that level."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note that the pricing discrepancy highlights the challenges of pricing high‑performance handhelds competitively. While Acer’s first batch attracted strong demand, the lack of follow‑up inventory at the same price suggests the deal was an isolated launch offer rather than a lasting market shift."
+   },
+   {
+    "type": "p",
+    "text": "Consumers who missed the initial sale are left facing the standard market price for comparable devices, which remains around $1,800. Acer and Best Buy have not issued a statement clarifying whether the $1,300 price will reappear, leaving potential buyers uncertain about future pricing opportunities."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The brief availability of a lower‑priced high‑performance handheld illustrates how limited promotions can affect consumer expectations in the competitive gaming hardware market."
+   }
+  ],
+  "key_points": [
+   "Acer's Predator Atlas 8 handheld was advertised at $1,300 through Best Buy, far below typical prices.",
+   "The first shipment sold out almost instantly, and the low price has not been repeated.",
+   "The episode underscores pricing challenges for high‑end handheld gaming PCs."
+  ],
+  "meta_description": "Acer's $1,300 Predator Atlas 8 handheld sold out instantly, and the low price has not been repeated, highlighting pricing challenges.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Acer",
+   "Best Buy",
+   "handheld gaming",
+   "Predator Atlas 8",
+   "gaming hardware"
+  ],
+  "slug": "acer-predator-atlas-8-1-300-handheld-deal-proved-7d75e0",
+  "reading_minutes": 1,
+  "added": "2026-12-07T23:56:34Z",
+  "trends": []
+ },
+ {
+  "id": "c0da1309af457050",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno",
+  "source": "BBC Sport",
+  "source_title": "VAR dominates narrative in cup final dress rehearsal",
+  "source_summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2adb/live/c6e81cc0-f297-11f1-ba82-438fb2deb8de.jpg",
+  "published": "2026-12-07T23:37:34+00:00",
+  "headline": "VAR Takes Center Stage as Rangers Edge Hibernian in Cup Final Dress Rehearsal",
+  "body": [
+   {
+    "type": "p",
+    "text": "In a pre‑final showcase at Easter Road, Rangers narrowly defeated Hibernian in what was billed as a dry run for the Scottish League Cup final. The match, played on December 7, 2026, drew heightened attention to the video‑assistant referee system, with several pivotal decisions shaping the flow of the game."
+   },
+   {
+    "type": "p",
+    "text": "Both clubs approached the encounter as a rehearsal for the upcoming final, using the occasion to fine‑tune tactics and assess player readiness. While the scoreline remained close, the narrative was dominated by the scrutiny of VAR interventions, which prompted extensive discussion among fans and pundits alike."
+   },
+   {
+    "type": "p",
+    "text": "The focus on the technology underscored its growing influence in Scottish football, as each major call was reviewed and explained on the stadium screens. Observers noted that the timing and consistency of the reviews could have implications for how the actual final is managed."
+   },
+   {
+    "type": "p",
+    "text": "Rangers' narrow victory and the prominence of VAR decisions set the tone for what many expect to be a tightly contested final. Both teams will now turn their attention to preparation, with the experience of the dress rehearsal likely informing their strategies for the decisive match."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The match offers a glimpse into the competitive dynamics and officiating standards that will shape the Scottish League Cup final, of interest to European football followers."
+   }
+  ],
+  "key_points": [
+   "Rangers beat Hibernian in a Scottish League Cup final rehearsal at Easter Road.",
+   "VAR interventions dominated the match narrative, drawing significant attention.",
+   "The game served as a tactical and procedural preview for the upcoming final."
+  ],
+  "meta_description": "Rangers edged Hibernian in a Scottish League Cup final rehearsal at Easter Road, with VAR calls dominating the narrative.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Rangers",
+   "Hibernian",
+   "Scottish League Cup",
+   "VAR",
+   "Easter Road"
+  ],
+  "slug": "var-takes-center-stage-rangers-edge-hibernian-cup-final-c0da13",
+  "reading_minutes": 1,
+  "added": "2026-12-07T23:56:37Z",
+  "trends": []
+ },
+ {
   "id": "66d4aeebaaf1b3e4",
   "source_url": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
   "source": "The New York Times",
@@ -198,9 +318,14 @@
     "source": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
     "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover"
+   },
+   {
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+    "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch"
    }
   ],
-  "updated": "2026-12-07T01:09:05Z",
+  "updated": "2026-12-07T23:56:32Z",
   "trends": []
  },
  {
