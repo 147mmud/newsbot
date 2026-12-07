@@ -1,5 +1,130 @@
 [
  {
+  "id": "66d4aeebaaf1b3e4",
+  "source_url": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
+  "source": "The New York Times",
+  "source_title": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
+  "source_summary": "If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.",
+  "source_tags": [
+   "United States Politics and Government",
+   "New York State",
+   "Catsimatidis, John A",
+   "James, Letitia",
+   "Lawler, Mike (1986- )",
+   "Ryan, Pat (1982- )",
+   "Ocasio-Cortez, Alexandria",
+   "Schumer, Charles E"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07pol-schumer-seat-bckw/07pol-schumer-seat-bckw-mediumSquareAt3X.jpg",
+  "published": "2026-12-07T10:04:01+00:00",
+  "headline": "Alexandria Ocasio-Cortez Mulls Senate Run Amid Potential Crowded Democratic Field",
+  "body": [
+   {
+    "type": "p",
+    "text": "Representative Alexandria Ocasio-Cortez is being discussed as a possible candidate for New York Senator Chuck Schumer's seat, which is expected to become open later this year. The speculation centers on whether the progressive lawmaker will enter the race for the senior Democratic position in the Senate."
+   },
+   {
+    "type": "p",
+    "text": "If Ocasio-Cortez decides against running, political analysts say the Democratic primary could see a large number of contenders vying for the nomination. The article notes that the field may become crowded, indicating a competitive contest for the seat."
+   },
+   {
+    "type": "p",
+    "text": "The discussion highlights the strategic calculations within the Democratic Party as it prepares for the upcoming election cycle. While no definitive list of other potential candidates is provided, the focus remains on how Ocasio-Cortez's decision will shape the broader race."
+   }
+  ],
+  "key_points": [
+   "Alexandria Ocasio-Cortez is being considered as a potential candidate for Chuck Schumer's Senate seat.",
+   "A decision by Ocasio-Cortez not to run could lead to a crowded Democratic primary field.",
+   "The speculation underscores strategic planning within the Democratic Party for the upcoming election."
+  ],
+  "meta_description": "Alexandria Ocasio-Cortez may run for Chuck Schumer's Senate seat, and her decision could affect how crowded the Democratic primary becomes.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Alexandria Ocasio-Cortez",
+   "Chuck Schumer",
+   "Senate race",
+   "Democratic primary",
+   "US politics"
+  ],
+  "slug": "alexandria-ocasio-cortez-mulls-senate-run-amid-potential-crowded-66d4ae",
+  "reading_minutes": 1,
+  "added": "2026-12-07T10:13:49Z",
+  "trends": []
+ },
+ {
+  "id": "c89acc35ac4e4bbd",
+  "source_url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+  "source": "The New York Times",
+  "source_title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+  "source_summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+  "source_tags": [
+   "Interest Rates",
+   "Inflation (Economics)",
+   "United States Economy",
+   "Unemployment",
+   "Federal Reserve System",
+   "Powell, Jerome H",
+   "Warsh, Kevin M"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
+  "published": "2026-12-07T10:03:01+00:00",
+  "headline": "Fed Readies Another Rate Hike as Warsh Sparks 2027 Pace Debate",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Federal Reserve is preparing to raise its benchmark interest rate again, according to a report published on December 7, 2026. The move comes as the central bank continues its effort to bring inflation under control."
+   },
+   {
+    "type": "p",
+    "text": "The timing and magnitude of future hikes, particularly for the year 2027, have become a focal point of discussion among policymakers. The debate reflects differing views on how aggressively the Fed should tighten monetary policy after the upcoming increase."
+   },
+   {
+    "type": "p",
+    "text": "Kevin M. Warsh, the Fed's chairman, has notably refrained from disclosing his own policy preferences. His reluctance to signal a clear stance has added to market uncertainty about the central bank's long‑term strategy."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that Warsh's silence may influence expectations for the pace of rate adjustments through 2027, potentially affecting borrowing costs for consumers and businesses alike."
+   },
+   {
+    "type": "p",
+    "text": "The ongoing uncertainty underscores the challenges the Fed faces in balancing inflation control with economic stability as it navigates its next policy cycle."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Higher rates influence loan costs and economic activity in the United States and abroad, making the Fed's stance relevant for global markets."
+   }
+  ],
+  "key_points": [
+   "The Federal Reserve is set to raise interest rates again as part of its inflation‑taming agenda.",
+   "Internal debate centers on how quickly the Fed should continue tightening through 2027.",
+   "Chairman Kevin Warsh's refusal to reveal his policy leanings is heightening market uncertainty."
+  ],
+  "meta_description": "The Fed plans another rate hike while internal debate over the 2027 tightening pace grows, amid chairman Kevin Warsh's silence.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Federal Reserve",
+   "interest rates",
+   "inflation",
+   "monetary policy",
+   "Kevin Warsh"
+  ],
+  "slug": "fed-readies-another-rate-hike-warsh-sparks-2027-pace-c89acc",
+  "reading_minutes": 1,
+  "added": "2026-12-07T10:13:53Z",
+  "trends": []
+ },
+ {
   "id": "86c09723bdea609e",
   "source_url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
   "source": "The Verge",
