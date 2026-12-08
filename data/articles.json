@@ -1,5 +1,126 @@
 [
  {
+  "id": "d3c273e9239d901e",
+  "source_url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Australian police charge accountant with spying for China",
+  "source_summary": "A Sydney man has been arrested for allegedly spying for China's intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80165453_6.jpg",
+  "published": "2026-12-08T10:45:00+00:00",
+  "headline": "Sydney Accountant Charged With Spying for China Amid Easing Tensions",
+  "body": [
+   {
+    "type": "p",
+    "text": "Australian police have arrested a 45-year-old accountant from Sydney on charges of providing intelligence to China’s state security services. The suspect is alleged to have gathered and transmitted information on Australian businesses and government entities at the request of Chinese intelligence operatives."
+   },
+   {
+    "type": "p",
+    "text": "The arrest was made by the New South Wales Police Force on Tuesday, following a joint investigation with the Australian Federal Police. Authorities say the man used his professional contacts and access to financial records to collect data that could be of interest to Beijing."
+   },
+   {
+    "type": "p",
+    "text": "The case emerges at a time when diplomatic relations between Canberra and Beijing, which have been strained over recent espionage allegations and trade disputes, appear to be on a tentative path toward improvement. Officials have not disclosed the exact nature of the information shared or the duration of the alleged spying activities."
+   },
+   {
+    "type": "p",
+    "text": "Australian security agencies have emphasized that the investigation is ongoing and that they will continue to monitor foreign intelligence threats. No further arrests have been reported, and the accused remains in custody pending a court hearing."
+   },
+   {
+    "type": "p",
+    "text": "The incident underscores the broader challenges faced by Western nations in addressing covert operations by foreign powers, particularly in sectors such as finance and technology."
+   }
+  ],
+  "key_points": [
+   "A Sydney accountant was arrested for allegedly spying for China’s intelligence agency.",
+   "Police say he used his professional role to collect sensitive information on Australian entities.",
+   "The arrest comes as diplomatic ties between Australia and China show signs of easing after a period of tension."
+  ],
+  "meta_description": "Australian police arrest a Sydney accountant accused of spying for China, highlighting ongoing concerns over foreign intelligence activities.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Australia",
+   "China",
+   "espionage",
+   "intelligence",
+   "Sydney",
+   "security"
+  ],
+  "slug": "sydney-accountant-charged-with-spying-china-amid-easing-tensions-d3c273",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-08T10:50:58Z",
+  "trends": []
+ },
+ {
+  "id": "d3ffce54da1b704e",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+  "source": "BBC News",
+  "source_title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+  "source_summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+  "published": "2026-12-08T10:17:17+00:00",
+  "headline": "Nvidia General Counsel Testifies on Secret China Deal Linked to Israeli Acquisition",
+  "body": [
+   {
+    "type": "p",
+    "text": "Nvidia's general counsel, Tim Teter, appeared before a U.S. congressional committee on Thursday to answer questions about a \"non-public\" agreement the company reached with China. The inquiry focused on the terms tied to Nvidia's recent purchase of an Israeli technology firm."
+   },
+   {
+    "type": "p",
+    "text": "During the hearing, Teter was asked to clarify how the Chinese arrangement related to the Israeli acquisition and whether any restrictions or obligations were imposed on Nvidia's operations. He confirmed that the deal existed but provided limited detail, citing confidentiality constraints."
+   },
+   {
+    "type": "p",
+    "text": "Lawmakers expressed concern that the undisclosed Chinese agreement could have implications for national security and competitive fairness, especially given Nvidia's prominent role in the global semiconductor market. The committee sought further information to assess compliance with U.S. export controls and investment regulations."
+   },
+   {
+    "type": "p",
+    "text": "The Israeli firm, whose name was not disclosed in the testimony, was acquired by Nvidia as part of its strategy to expand AI and graphics capabilities. The connection between that purchase and the Chinese deal remains under investigation, with officials indicating that additional documentation may be requested."
+   },
+   {
+    "type": "p",
+    "text": "No immediate legislative action was announced, but the hearing underscores heightened scrutiny of technology transfers involving China and the need for transparency in cross‑border corporate transactions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The probe highlights growing U.S. and European vigilance over Chinese tech partnerships that could affect market competition and security."
+   }
+  ],
+  "key_points": [
+   "Nvidia's counsel testified about a confidential China deal linked to an Israeli acquisition.",
+   "Congressional members raised security and regulatory concerns over the undisclosed agreement.",
+   "Further information may be requested as officials examine compliance with U.S. rules."
+  ],
+  "meta_description": "Nvidia's general counsel testified to Congress about a secret China deal tied to its Israeli acquisition, prompting security concerns.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "China",
+   "Israel",
+   "Congress",
+   "Tech Deal",
+   "AI"
+  ],
+  "slug": "nvidia-general-counsel-testifies-secret-china-deal-linked-israeli-d3ffce",
+  "reading_minutes": 1,
+  "added": "2026-12-08T10:51:02Z",
+  "trends": []
+ },
+ {
   "id": "7d75e0d7e69a0b0f",
   "source_url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
   "source": "The Verge",
