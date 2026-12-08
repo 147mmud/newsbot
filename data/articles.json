@@ -1,5 +1,122 @@
 [
  {
+  "id": "8207d0c7ecb63285",
+  "source_url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+  "source": "The New York Times",
+  "source_title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+  "source_summary": "The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
+  "source_tags": [
+   "Private Credit",
+   "Personal Finances",
+   "401(k), 403(b) and 457 Plans",
+   "Labor Department (US)",
+   "Retirement",
+   "Asset Allocation (Personal Finances)",
+   "Politics and Government",
+   "Regulation and Deregulation of Industry"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
+  "published": "2026-12-08T22:13:36+00:00",
+  "headline": "Labor Department Finalizes Rule to Permit Riskier 401(k) Investments",
+  "body": [
+   {
+    "type": "p",
+    "text": "The U.S. Labor Department announced on December 8, 2026 that it has finalized a new regulation allowing workplace retirement plans to include private credit, cryptocurrency and other alternative assets in their investment menus."
+   },
+   {
+    "type": "p",
+    "text": "The rule gives plan administrators the authority to offer these higher‑risk options alongside traditional stocks and bonds, expanding the range of choices available to workers saving for retirement."
+   },
+   {
+    "type": "p",
+    "text": "The department said the change is intended to give participants greater flexibility and the potential for higher returns, while still requiring fiduciaries to act in the best interests of plan members."
+   },
+   {
+    "type": "p",
+    "text": "The final rule marks the culmination of a regulatory process that began earlier this year, and it now takes effect for plan sponsors across the United States."
+   }
+  ],
+  "key_points": [
+   "The Labor Department finalized a rule permitting private credit, cryptocurrency and other alternative assets in 401(k) plans.",
+   "Plan administrators can now add these higher‑risk investments to retirement menus alongside traditional options.",
+   "The regulation aims to broaden investment choices for workers while maintaining fiduciary standards."
+  ],
+  "meta_description": "The Labor Department finalizes a rule allowing private credit, cryptocurrency and other alternative investments in U.S. 401(k) plans.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Labor Department",
+   "401(k) rule",
+   "alternative investments",
+   "cryptocurrency",
+   "private credit"
+  ],
+  "slug": "labor-department-finalizes-rule-permit-riskier-401-k-investments-8207d0",
+  "reading_minutes": 1,
+  "added": "2026-12-08T22:20:35Z",
+  "trends": []
+ },
+ {
+  "id": "f0dc0fb526e52758",
+  "source_url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+  "source": "The New York Times",
+  "source_title": "Kenyan High Court Voids Health Deal With U.S.",
+  "source_summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+  "source_tags": [
+   "Africa",
+   "Decisions and Verdicts",
+   "United States Agency for International Development",
+   "Foreign Aid",
+   "Politics and Government",
+   "International Relations",
+   "Constitutions",
+   "Medicine and Health",
+   "United States International Relations",
+   "Rubio, Marco"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
+  "published": "2026-12-08T22:09:15+00:00",
+  "headline": "Kenyan High Court Declares U.S. Health Data Deal Unconstitutional",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 8, 2026, Kenya's High Court issued a ruling that voids a bilateral agreement allowing the United States to access Kenyan citizens' health information. The court determined that the arrangement, which would have facilitated the sharing of medical data across borders, violated Kenya's constitution."
+   },
+   {
+    "type": "p",
+    "text": "The decision specifically targeted the legality of the health data sharing pact, labeling it unconstitutional and thereby nullifying any obligations Kenya might have had under the agreement. The ruling underscores the judiciary's role in safeguarding national privacy standards."
+   },
+   {
+    "type": "p",
+    "text": "While the court's order halts the planned data exchange, the broader implications for Kenya‑U.S. cooperation in health initiatives remain uncertain. Officials in both countries will need to reassess how to collaborate on public‑health projects without breaching constitutional protections."
+   }
+  ],
+  "key_points": [
+   "Kenya's High Court voided a health data sharing agreement with the United States.",
+   "The court ruled the deal unconstitutional, citing violations of Kenya's constitution.",
+   "The ruling stops the planned exchange of Kenyan citizens' health information with the U.S."
+  ],
+  "meta_description": "Kenya's High Court nullifies a U.S. health data sharing deal, calling it unconstitutional and halting cross‑border medical data exchange.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Kenya",
+   "United States",
+   "health data",
+   "court ruling",
+   "privacy",
+   "international agreement"
+  ],
+  "slug": "kenyan-high-court-declares-u-s-health-data-deal-f0dc0f",
+  "reading_minutes": 1,
+  "added": "2026-12-08T22:20:39Z",
+  "trends": []
+ },
+ {
   "id": "d3c273e9239d901e",
   "source_url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
