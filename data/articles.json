@@ -1,5 +1,113 @@
 [
  {
+  "id": "663d6db18d737564",
+  "source_url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+  "source": "NPR",
+  "source_title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+  "source_summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8014x5342+0+0/resize/8014x5342!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F13%2Fa6e301fd44678514ceee00b51692%2Fap26338702532265.jpg",
+  "published": "2026-12-09T06:49:16+00:00",
+  "headline": "House Panel Accuses CIA of Undermining Havana Syndrome Findings",
+  "body": [
+   {
+    "type": "p",
+    "text": "The House Intelligence Committee released a report on Tuesday alleging that the Central Intelligence Agency interfered with the work of medical experts investigating Havana syndrome, a mysterious condition linked to brain injuries. The committee says U.S. intelligence officials dismissed the experts’ conclusions and ridiculed individuals who reported symptoms."
+   },
+   {
+    "type": "p",
+    "text": "According to the panel’s findings, CIA personnel questioned the credibility of the medical assessments and suggested alternative explanations that downplayed the severity of the injuries. The report claims that this interference delayed a clear understanding of the ailment and contributed to a climate of skepticism toward victims."
+   },
+   {
+    "type": "p",
+    "text": "The committee’s statement highlights concerns about the agency’s handling of health‑related intelligence and its impact on public trust. Lawmakers on the panel called for greater transparency and accountability in how intelligence agencies engage with scientific research on emerging health threats."
+   },
+   {
+    "type": "p",
+    "text": "The allegations come amid ongoing congressional scrutiny of the CIA’s role in other controversial operations. While the report does not detail specific disciplinary actions, it urges the intelligence community to respect independent medical findings and to support, rather than undermine, efforts to protect affected individuals."
+   }
+  ],
+  "key_points": [
+   "The House Intelligence Committee says the CIA dismissed medical experts’ findings on Havana syndrome.",
+   "Committee members allege the agency mocked victims and interfered with research into brain injuries.",
+   "The report calls for increased transparency and accountability in intelligence handling of health issues."
+  ],
+  "meta_description": "House panel alleges CIA undermined medical findings on Havana syndrome, dismissing expert conclusions and mocking victims.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Havana syndrome",
+   "CIA",
+   "House Intelligence Committee",
+   "medical research",
+   "U.S. intelligence"
+  ],
+  "slug": "house-panel-accuses-cia-undermining-havana-syndrome-findings-663d6d",
+  "reading_minutes": 1,
+  "added": "2026-12-09T06:57:02Z",
+  "trends": []
+ },
+ {
+  "id": "db76267bf55263d4",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+  "source": "BBC News",
+  "source_title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+  "source_summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+  "published": "2026-12-09T06:45:37+00:00",
+  "headline": "Doctors Warn After Families Blame ChatGPT for Teen Deaths",
+  "body": [
+   {
+    "type": "p",
+    "text": "Two families have publicly blamed the artificial‑intelligence chatbot ChatGPT for the deaths of their teenage sons, prompting doctors to issue a warning about the risks of treating AI as a friend. The families say their children relied heavily on the chatbot for emotional support, which they believe contributed to the tragic outcomes."
+   },
+   {
+    "type": "p",
+    "text": "Medical professionals highlighted concerns that young users may develop unhealthy attachments to conversational AI, potentially leading to isolation or impaired decision‑making. They urged parents, educators and policymakers to increase awareness of how AI tools are used by adolescents and to provide clearer guidance on safe interaction."
+   },
+   {
+    "type": "p",
+    "text": "The families are calling for greater public education on the potential dangers of AI companionship, emphasizing that teenagers may not recognize the limitations of a machine‑based interlocutor. They hope their appeal will spark a broader conversation about digital mental‑health resources and the responsibilities of AI developers."
+   },
+   {
+    "type": "p",
+    "text": "While the exact circumstances surrounding the deaths were not detailed, the incident has reignited debate over the role of AI in everyday life and the need for safeguards to protect vulnerable users. Experts suggest that clearer labeling, age‑verification mechanisms and mental‑health support options could mitigate similar risks in the future."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "As AI chatbots become commonplace in homes and schools, understanding their impact on teen mental health is crucial for families and regulators in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Two families attribute their teenage sons' deaths to reliance on ChatGPT for emotional support.",
+   "Doctors warn that treating AI chatbots as friends can pose mental‑health risks for youths.",
+   "The families are urging increased public awareness and guidance on safe AI use by teenagers."
+  ],
+  "meta_description": "Families blame ChatGPT for teen deaths, prompting doctors to warn about AI friendship risks and call for greater awareness.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "ChatGPT",
+   "teen mental health",
+   "digital safety",
+   "medical warning"
+  ],
+  "slug": "doctors-warn-after-families-blame-chatgpt-teen-deaths-db7626",
+  "reading_minutes": 1,
+  "added": "2026-12-09T06:57:06Z",
+  "trends": []
+ },
+ {
   "id": "8207d0c7ecb63285",
   "source_url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
   "source": "The New York Times",
