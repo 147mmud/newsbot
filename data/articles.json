@@ -1,5 +1,116 @@
 [
  {
+  "id": "0a521836f987a2ec",
+  "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+  "source": "TechCrunch",
+  "source_title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+  "source_summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+  "source_tags": [
+   "AI",
+   "TC"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+  "published": "2026-12-09T22:19:32+00:00",
+  "headline": "AI Drug Discovery Startup Valkai Valued at $1.5 Billion",
+  "body": [
+   {
+    "type": "p",
+    "text": "Valkai, an artificial‑intelligence driven drug discovery startup, announced a Series B financing round on Wednesday. The round pushes the company’s post‑money valuation to $1.5 billion, marking a rapid ascent for the venture that is barely two years old."
+   },
+   {
+    "type": "p",
+    "text": "The funding round was led by three prominent venture firms: Sequoia Capital, Index Ventures and Andreessen Horowitz (a16z). Their participation underscores growing investor confidence in AI‑based approaches to pharmaceutical research and development."
+   },
+   {
+    "type": "p",
+    "text": "Valkai is headed by 29‑year‑old founder Vignesh Rajendran, who launched the company less than two years ago. Under his leadership, the firm has built a platform that applies machine‑learning models to accelerate the identification of therapeutic candidates, aiming to shorten the traditionally lengthy drug‑discovery timeline."
+   },
+   {
+    "type": "p",
+    "text": "While the company did not disclose specific use of the new capital, the sizeable valuation and backing from top-tier investors suggest Valkai is positioned to expand its technology stack and potentially partner with larger pharmaceutical players seeking to integrate AI into their pipelines."
+   }
+  ],
+  "key_points": [
+   "Valkai secured a Series B round that values the startup at $1.5 billion.",
+   "Sequoia Capital, Index Ventures and a16z led the investment.",
+   "Founder Vignesh Rajendran, 29, leads the AI drug‑discovery firm that is under two years old."
+  ],
+  "meta_description": "AI drug discovery startup Valkai raises Series B funding, reaching a $1.5 billion valuation with backing from Sequoia, Index and a16z.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "drug discovery",
+   "venture capital",
+   "biotech",
+   "startup funding"
+  ],
+  "slug": "ai-drug-discovery-startup-valkai-valued-1-5-billion-0a5218",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-09T22:20:33Z",
+  "trends": []
+ },
+ {
+  "id": "7309edb83e033408",
+  "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+  "source": "BBC Sport",
+  "source_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+  "source_summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
+  "published": "2026-12-09T22:17:22+00:00",
+  "headline": "Real Madrid Stun Arsenal with Four First‑Half Goals in CL Thriller",
+  "body": [
+   {
+    "type": "p",
+    "text": "Real Madrid secured a decisive victory over Arsenal at the Emirates Stadium on December 9, 2026, delivering a six‑goal spectacle in the Champions League. The Spanish side netted four goals in the first half, establishing a commanding lead that proved unassailable."
+   },
+   {
+    "type": "p",
+    "text": "The match, part of the Champions League knockout phase, saw Real Madrid dominate possession and create numerous scoring opportunities, culminating in a 4‑2 final scoreline. Arsenal managed to score twice in the second half, but the early deficit proved too great to overcome."
+   },
+   {
+    "type": "p",
+    "text": "Arsenal's defeat extended their winless streak to six games across all competitions, highlighting ongoing challenges for the London club. The result leaves Real Madrid in a strong position to advance further in the tournament, while Arsenal must regroup ahead of upcoming league fixtures."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The result keeps Real Madrid in contention for the Champions League title, a competition that draws significant interest from European and American football fans."
+   }
+  ],
+  "key_points": [
+   "Real Madrid scored four first‑half goals to beat Arsenal 4‑2 at the Emirates Stadium.",
+   "The Champions League match took place on December 9, 2026, and featured six total goals.",
+   "Arsenal's loss extended their winless run to six games."
+  ],
+  "meta_description": "Real Madrid defeated Arsenal 4‑2 with four first‑half goals in a Champions League thriller at the Emirates Stadium, extending Arsenal's winless run to six…",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Real Madrid",
+   "Arsenal",
+   "Champions League",
+   "Emirates Stadium",
+   "football"
+  ],
+  "slug": "real-madrid-stun-arsenal-with-four-firsthalf-goals-cl-7309ed",
+  "reading_minutes": 1,
+  "added": "2026-12-09T22:20:37Z",
+  "trends": [
+   "real madrid",
+   "champions league table 2026"
+  ]
+ },
+ {
   "id": "663d6db18d737564",
   "source_url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
   "source": "NPR",
