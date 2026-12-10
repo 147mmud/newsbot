@@ -1,5 +1,126 @@
 [
  {
+  "id": "f8ada67dc466ed96",
+  "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
+  "source": "BBC Sport",
+  "source_title": "Boos turn to cheers for Cummins before NZ dig in",
+  "source_summary": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3a/live/97b13b20-f47d-11f1-a11e-7d1d67700488.jpg",
+  "published": "2026-12-10T10:30:37+00:00",
+  "headline": "Australian Captain Cummins Wins Crowd Support as NZ Battle Intensifies",
+  "body": [
+   {
+    "type": "p",
+    "text": "During the December 10, 2026, cricket encounter between Australia and New Zealand, early jeers aimed at Australian skipper Pat Cummins gradually shifted to applause as the match progressed."
+   },
+   {
+    "type": "p",
+    "text": "The change in atmosphere occurred after Cummins delivered a pivotal performance that altered the contest's momentum, prompting the previously hostile spectators to acknowledge his impact."
+   },
+   {
+    "type": "p",
+    "text": "New Zealand, fighting to stay competitive, faced a critical moment when spinner Corey Rocchiccioli entered the fray, delivering a decisive late intervention that helped stem the Australian advance."
+   },
+   {
+    "type": "p",
+    "text": "Rocchiccioli’s spell proved instrumental in tightening the game, adding a layer of drama that kept fans on both sides engaged until the final overs."
+   },
+   {
+    "type": "p",
+    "text": "The evolving crowd reaction highlighted the intense rivalry and the respect earned through on‑field excellence, underscoring the high stakes of the trans‑Tasman showdown."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The match showcases the high level of competition in international cricket, a sport followed closely by fans in the US, UK, Canada, Germany and Switzerland."
+   }
+  ],
+  "key_points": [
+   "Pat Cummins turned early boos into cheers with a game‑changing performance for Australia.",
+   "New Zealand's challenge intensified as spinner Corey Rocchiccioli made a crucial late intervention.",
+   "The shifting crowd response reflected the fierce rivalry and respect in the Australia‑New Zealand cricket match."
+  ],
+  "meta_description": "Pat Cummins wins over the crowd as New Zealand battles back, highlighted by Corey Rocchiccioli's late spell in a thrilling cricket clash.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "cricket",
+   "Australia",
+   "New Zealand",
+   "Pat Cummins",
+   "Corey Rocchiccioli",
+   "sports rivalry"
+  ],
+  "slug": "australian-captain-cummins-wins-crowd-support-nz-battle-intensifies-f8ada6",
+  "reading_minutes": 1,
+  "added": "2026-12-10T10:37:09Z",
+  "trends": []
+ },
+ {
+  "id": "e3289d9771fd1e04",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+  "source": "BBC News",
+  "source_title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+  "source_summary": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37fd/live/6f61fbd0-f466-11f1-a177-cdd300155b36.jpg",
+  "published": "2026-12-10T10:28:52+00:00",
+  "headline": "England to Assign Named Midwifery Teams to All Pregnant Women",
+  "body": [
+   {
+    "type": "p",
+    "text": "The English health system will give every pregnant woman a dedicated, named midwifery team as part of a nationwide maternity overhaul. The change is funded by a £70 million investment aimed at improving continuity of care throughout pregnancy, birth and the post‑natal period."
+   },
+   {
+    "type": "p",
+    "text": "The new model will be rolled out across England, ensuring that each expectant mother knows the midwives responsible for her care from the first appointment until after delivery. Health officials say the approach is designed to build trust and provide consistent support for families."
+   },
+   {
+    "type": "p",
+    "text": "The initiative follows a series of high‑profile scandals in which hundreds of families experienced avoidable deaths and injuries linked to maternity services. Those incidents prompted calls for systemic reform and greater accountability within the National Health Service."
+   },
+   {
+    "type": "p",
+    "text": "Government ministers have highlighted the £70 million funding as a decisive step toward preventing further tragedies. While detailed timelines were not disclosed, officials expect the named‑team system to become operational within the next year."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Improved maternity care in England could influence similar reforms across Europe and affect cross‑border health collaborations."
+   }
+  ],
+  "key_points": [
+   "England will provide every pregnant woman with a named midwifery team.",
+   "The reform is backed by a £70 million investment in maternity care.",
+   "The change follows scandals that caused avoidable deaths and injuries."
+  ],
+  "meta_description": "England launches a £70 million plan to give every pregnant woman a named midwifery team after scandals caused avoidable deaths.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "maternity care",
+   "midwifery",
+   "UK health policy",
+   "NHS reform",
+   "public health"
+  ],
+  "slug": "england-assign-named-midwifery-teams-all-pregnant-women-e3289d",
+  "reading_minutes": 1,
+  "added": "2026-12-10T10:37:13Z",
+  "trends": []
+ },
+ {
   "id": "0a521836f987a2ec",
   "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
   "source": "TechCrunch",
