@@ -1,5 +1,142 @@
 [
  {
+  "id": "19fa544610244172",
+  "source_url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+  "source": "The New York Times",
+  "source_title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+  "source_summary": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.",
+  "source_tags": [
+   "US and Israeli Attack on Iran (2026)",
+   "United States Politics and Government",
+   "Defense and Military Forces",
+   "United States International Relations",
+   "Israel-Gaza War (2023- )",
+   "Foreign Aid",
+   "International Relations",
+   "War Crimes, Genocide and Crimes Against Humanity",
+   "War and Armed Conflicts",
+   "Nuclear Weapons"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg",
+  "published": "2026-12-11T03:33:54+00:00",
+  "headline": "Netanyahu’s Ouster Signals Shift in U.S. Perception of Israel",
+  "body": [
+   {
+    "type": "p",
+    "text": "Benjamin Netanyahu, who for three decades served as Israel’s primary liaison to Washington, has been removed from power, ending a long era of direct engagement with U.S. officials."
+   },
+   {
+    "type": "p",
+    "text": "During his tenure, Netanyahu was known for frequent meetings and lectures with American lawmakers, shaping the bilateral relationship through personal diplomacy."
+   },
+   {
+    "type": "p",
+    "text": "By the time of his removal, sentiment toward him in the U.S. capital had cooled considerably, with many officials expressing diminished enthusiasm for his approach."
+   },
+   {
+    "type": "p",
+    "text": "Analysts suggest that the change in Israeli leadership could alter the dynamics of U.S.-Israel dialogue, potentially reducing the personal rapport that had characterized the relationship."
+   },
+   {
+    "type": "p",
+    "text": "The development arrives as Washington reassesses its Middle East policy, weighing how to engage with a new Israeli government after years of Netanyahu’s dominant presence."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The shift may reshape U.S. policy toward Israel as American officials adjust to a new leadership style in Jerusalem."
+   }
+  ],
+  "key_points": [
+   "Netanyahu’s three‑decade presence in Washington ended with his recent ouster.",
+   "His personal style of lobbying and lecturing officials defined U.S.-Israel ties for years.",
+   "Washington’s goodwill toward him had eroded by the time he left office."
+  ],
+  "meta_description": "Netanyahu’s removal ends a 30‑year era of direct Israeli influence in Washington, prompting a reassessment of U.S.-Israel relations.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Benjamin Netanyahu",
+   "Israel",
+   "United States",
+   "Washington",
+   "foreign policy"
+  ],
+  "slug": "netanyahus-ouster-signals-shift-u-s-perception-israel-19fa54",
+  "reading_minutes": 1,
+  "added": "2026-12-11T03:55:56Z",
+  "trends": []
+ },
+ {
+  "id": "7e5a5848850572a8",
+  "source_url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+  "source": "The New York Times",
+  "source_title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+  "source_summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-promo530p/10israel-blog-promo530p-mediumSquareAt3X.jpg",
+  "published": "2026-12-11T03:09:44+00:00",
+  "headline": "Gadi Eisenkot Forms Minority Government, Replaces Netanyahu as Prime Minister",
+  "body": [
+   {
+    "type": "p",
+    "text": "Former Israeli military chief of staff Gadi Eisenkot, a center‑right politician, succeeded Benjamin Netanyahu as prime minister after successfully assembling a minority government. The transition was confirmed on December 11, 2026, marking a significant shift in Israel’s political leadership."
+   },
+   {
+    "type": "p",
+    "text": "Eisenkot, who previously led the Israel Defense Forces, leveraged his security credentials and centrist appeal to negotiate support from smaller parties, enabling him to form a government without a clear parliamentary majority. His coalition relies on issue‑by‑issue agreements rather than a formal alliance, a rare arrangement in Israeli politics."
+   },
+   {
+    "type": "p",
+    "text": "The new administration immediately signaled a focus on security and diplomatic outreach, aiming to stabilize relations with regional partners while addressing domestic concerns such as economic reform and social services. Eisenkot’s appointment ends Netanyahu’s long tenure, which had been characterized by a series of coalition reshuffles and frequent elections."
+   },
+   {
+    "type": "p",
+    "text": "Political analysts in Jerusalem noted that the minority government could face challenges in passing legislation, but Eisenkot’s military background may afford him broader credibility among security‑focused legislators. Opposition leaders expressed cautious optimism, emphasizing the need for bipartisan cooperation."
+   },
+   {
+    "type": "p",
+    "text": "International observers are watching the development closely, as Israel’s policy direction under Eisenkot could influence regional stability and U.S. strategic interests in the Middle East."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Israel’s shift in leadership may affect U.S. and European diplomatic and security strategies in the Middle East."
+   }
+  ],
+  "key_points": [
+   "Gadi Eisenkot, a former chief of staff, became Israel’s prime minister by forming a minority government.",
+   "The new coalition depends on ad‑hoc support from smaller parties rather than a solid parliamentary majority.",
+   "Eisenkot’s leadership marks the end of Benjamin Netanyahu’s long‑standing tenure."
+  ],
+  "meta_description": "Gadi Eisenkot forms a minority government, replacing Netanyahu as Israel's prime minister, signaling a new political direction.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "minority government",
+   "Middle East politics"
+  ],
+  "slug": "gadi-eisenkot-forms-minority-government-replaces-netanyahu-prime-minister-7e5a58",
+  "reading_minutes": 1,
+  "added": "2026-12-11T03:56:00Z",
+  "trends": [
+   "israeli prime minister"
+  ]
+ },
+ {
   "id": "f8ada67dc466ed96",
   "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
   "source": "BBC Sport",
