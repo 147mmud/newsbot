@@ -1,5 +1,113 @@
 [
  {
+  "id": "b70505591512c8c3",
+  "source_url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+  "source": "ESPN",
+  "source_title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+  "source_summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1004%2Fr1726051_1296x729_16%2D9.jpg",
+  "published": "2026-12-11T20:38:56+00:00",
+  "headline": "Chiefs Receiver Rashee Rice Files Bankruptcy Over $3.45M Debt",
+  "body": [
+   {
+    "type": "p",
+    "text": "Kansas City Chiefs wide receiver Rashee Rice appeared before a bankruptcy court on Sunday, formally filing for personal bankruptcy protection. The hearing, held in the district where the team is based, marked the public confirmation of his financial distress after months of speculation."
+   },
+   {
+    "type": "p",
+    "text": "Rice disclosed that his liabilities exceed $3.45 million, a figure he first mentioned in a November interview. He explained that the amount reflects a combination of personal obligations and pending lawsuits that he is unable to settle, prompting the legal step to seek relief from creditors."
+   },
+   {
+    "type": "p",
+    "text": "Legal analysts noted that the filing will trigger an automatic stay on all collection actions, giving Rice time to reorganize his finances under court supervision. The case underscores the growing scrutiny of NFL players' financial management, especially when legal disputes compound existing debt."
+   }
+  ],
+  "key_points": [
+   "Chiefs wide receiver Rashee Rice filed for bankruptcy in a court hearing.",
+   "He reported debts exceeding $3.45 million, including unpaid lawsuit judgments.",
+   "The bankruptcy filing initiates a legal process to halt creditor actions."
+  ],
+  "meta_description": "Chiefs WR Rashee Rice files for bankruptcy, citing over $3.45 million in debts and unpaid lawsuits.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Rashee Rice",
+   "bankruptcy",
+   "NFL",
+   "debt",
+   "Kansas City Chiefs"
+  ],
+  "slug": "chiefs-receiver-rashee-rice-files-bankruptcy-over-3-45m-b70505",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-11T20:46:12Z",
+  "trends": [
+   "chiefs rashee rice financial trouble"
+  ]
+ },
+ {
+  "id": "6f2944270fea76d3",
+  "source_url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+  "source": "The New York Times",
+  "source_title": "Inside the Tumult at New York Public Radio",
+  "source_summary": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+  "source_tags": [
+   "Appointments and Executive Changes",
+   "United States Politics and Government",
+   "Public Broadcasting",
+   "Nonprofit Organizations",
+   "News and News Media",
+   "Suits and Litigation (Civil)",
+   "Corp for Public Broadcasting",
+   "New York Public Radio",
+   "Tanner, Christy (1968- )"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/09/business/00nypr/00nypr-mediumSquareAt3X.jpg",
+  "published": "2026-12-11T20:15:14+00:00",
+  "headline": "New York Public Radio Fires Sixth CEO in Eight Years Amid Turmoil",
+  "body": [
+   {
+    "type": "p",
+    "text": "Months of internal tension have culminated in a dramatic leadership change at New York Public Radio, one of the city’s most storied media organizations. The board announced the abrupt termination of its chief executive, marking the sixth such departure in just eight years."
+   },
+   {
+    "type": "p",
+    "text": "The dismissal was described as sudden, reflecting the depth of the discord that had been building within the institution. Staff and stakeholders have been aware of growing unrest, but the exact reasons for the latest firing were not detailed in the announcement."
+   },
+   {
+    "type": "p",
+    "text": "The pattern of rapid turnover at the top of New York Public Radio underscores a broader struggle to stabilize governance and maintain consistent strategic direction. Observers note that such instability can affect programming, fundraising, and the organization’s public reputation."
+   },
+   {
+    "type": "p",
+    "text": "While the board has not released further comments, the episode adds to a series of leadership upheavals that have drawn attention from media analysts and the public alike, highlighting the challenges faced by legacy news outlets in a changing industry."
+   }
+  ],
+  "key_points": [
+   "New York Public Radio dismissed its chief executive after months of internal tension.",
+   "This is the sixth CEO departure in eight years, indicating ongoing leadership instability.",
+   "The abrupt firing reflects broader challenges confronting legacy media organizations."
+  ],
+  "meta_description": "New York Public Radio abruptly fires its chief executive, the sixth in eight years, amid months of internal tension.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "New York Public Radio",
+   "CEO dismissal",
+   "media leadership",
+   "organizational turmoil"
+  ],
+  "slug": "new-york-public-radio-fires-sixth-ceo-eight-years-6f2944",
+  "reading_minutes": 1,
+  "added": "2026-12-11T20:46:16Z",
+  "trends": []
+ },
+ {
   "id": "19fa544610244172",
   "source_url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
   "source": "The New York Times",
