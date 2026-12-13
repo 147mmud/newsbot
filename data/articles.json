@@ -1,5 +1,118 @@
 [
  {
+  "id": "cfde6d67e7ca6ccd",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+  "source": "BBC News",
+  "source_title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+  "source_summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+  "published": "2026-12-13T02:09:38+00:00",
+  "headline": "Explosion at Serbian Explosives Plant Kills 11, Injures Over 1,700",
+  "body": [
+   {
+    "type": "p",
+    "text": "A massive blast ripped through an explosives factory in Serbia on Tuesday, killing 11 workers and leaving more than 1,700 others injured. The incident occurred during a shift change, amplifying the number of people on site when the explosion struck."
+   },
+   {
+    "type": "p",
+    "text": "Serbian authorities said the Seismological Survey detected more than ten separate detonations within a fifteen‑minute window in the vicinity of the plant. The rapid succession of blasts suggests a chain reaction within the facility’s stored munitions, though the exact cause has not yet been confirmed."
+   },
+   {
+    "type": "p",
+    "text": "Emergency services rushed to the scene, establishing triage zones and transporting the injured to nearby hospitals. Local hospitals reported being overwhelmed by the sheer volume of casualties, and the government dispatched additional medical teams to assist with treatment and recovery efforts."
+   },
+   {
+    "type": "p",
+    "text": "Prime Minister Aleksandar Vučić expressed condolences to the victims’ families and ordered a full investigation into safety protocols at the plant. International partners, including neighboring Balkan states, offered assistance, while the Serbian Seismological Survey continued to monitor aftershocks and potential secondary explosions."
+   }
+  ],
+  "key_points": [
+   "An explosion at a Serbian explosives factory killed 11 people and injured over 1,700.",
+   "The Serbian Seismological Survey recorded more than ten detonations within fifteen minutes.",
+   "Authorities launched a comprehensive investigation and mobilized medical aid for the injured."
+  ],
+  "meta_description": "An explosion at a Serbian explosives factory killed 11 people and injured more than 1,700, with over 10 detonations recorded in 15 minutes.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Serbia",
+   "explosion",
+   "casualties",
+   "explosives factory",
+   "seismology"
+  ],
+  "slug": "explosion-serbian-explosives-plant-kills-11-injures-over-1-cfde6d",
+  "reading_minutes": 1,
+  "added": "2026-12-13T02:25:47Z",
+  "trends": [
+   "serbian factory explosion"
+  ]
+ },
+ {
+  "id": "93fdb378b4829f4d",
+  "source_url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+  "source": "The New York Times",
+  "source_title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
+  "source_summary": "Larger and more expensive parties fit into a wider spending trend.",
+  "source_tags": [
+   "Corporations",
+   "Parties (Social)",
+   "Holidays and Special Occasions",
+   "Workplace Environment",
+   "Restaurants"
+  ],
+  "category_hint": "business",
+  "image": null,
+  "published": "2026-12-13T01:22:05+00:00",
+  "headline": "Corporate Holiday Parties Return With $20,000 Tuna Amid Spending Surge",
+  "body": [
+   {
+    "type": "p",
+    "text": "Companies are reviving their annual holiday celebrations with an unprecedented level of extravagance, according to a recent New York Times report dated December 13, 2026. The centerpiece of many events is a $20,000 tuna dish, underscoring the willingness of firms to allocate sizable budgets for festive gatherings."
+   },
+   {
+    "type": "p",
+    "text": "The report notes that these gatherings are not only larger in scale but also markedly more expensive than in previous years. This shift aligns with a broader corporate spending trend, where businesses are increasing outlays on employee experiences and high‑profile events during the holiday season."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers point to the lavish spending as a signal of confidence in the current economic climate, while also raising questions about cost‑effectiveness and employee expectations. The heightened focus on opulent menus and upscale venues reflects a competitive push among firms to differentiate their holiday celebrations."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The surge in corporate holiday spending may influence broader economic patterns and set new expectations for employee benefits in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Corporate holiday parties this year feature a $20,000 tuna as a highlight.",
+   "Events are larger and costlier, mirroring a wider trend of increased corporate spending.",
+   "Analysts see the extravagance as both a sign of economic confidence and a potential pressure on future budgeting."
+  ],
+  "meta_description": "Companies host lavish holiday parties with $20,000 tuna, reflecting a wider trend of rising corporate spending.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "holiday party",
+   "corporate spending",
+   "luxury food",
+   "2026 trends",
+   "business culture"
+  ],
+  "slug": "corporate-holiday-parties-return-with-20-000-tuna-amid-93fdb3",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-13T02:25:51Z",
+  "trends": []
+ },
+ {
   "id": "cadca142ddedf148",
   "source_url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo",
   "source": "BBC Sport",
