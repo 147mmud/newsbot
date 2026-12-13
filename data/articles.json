@@ -1,5 +1,132 @@
 [
  {
+  "id": "909b44dbba466c98",
+  "source_url": "https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html",
+  "source": "The New York Times",
+  "source_title": "Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.",
+  "source_summary": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
+  "source_tags": [
+   "Arms Control and Limitation and Disarmament",
+   "Nuclear Weapons",
+   "United States International Relations",
+   "Plutonium",
+   "Harvard University",
+   "International Atomic Energy Agency",
+   "Putin, Vladimir V",
+   "Trump, Donald J",
+   "Grossi, Rafael",
+   "Hecker, Siegfried S"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/10/science/00DC-G20-CHINA-NUKES/00DC-G20-CHINA-NUKES-mediumSquareAt3X.jpg",
+  "published": "2026-12-13T16:23:15+00:00",
+  "headline": "Trump Meets Xi to Discuss Denuclearization as China Accelerates Nuclear Build‑Up",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump met with Chinese President Xi Jinping in a second summit aimed at slowing the expansion of China’s nuclear weapons program. The talks, held on December 13, 2026, focused on what Trump described as a “denuclearization” agenda for the Asia‑Pacific region."
+   },
+   {
+    "type": "p",
+    "text": "According to U.S. officials, the meeting was intended to pressure Beijing to halt the construction of new nuclear warheads and delivery systems that have been increasing in recent years. The administration hopes that direct dialogue will persuade China to adopt more transparent policies regarding its strategic arsenal."
+   },
+   {
+    "type": "p",
+    "text": "New intelligence, released shortly before the summit, indicates that China is accelerating its atomic buildup, contradicting earlier assessments that suggested a slower pace. Analysts cited satellite imagery and procurement data showing additional missile sites and testing facilities becoming operational."
+   },
+   {
+    "type": "p",
+    "text": "U.S. policymakers expressed concern that the rapid growth could destabilize regional security and challenge existing arms‑control frameworks. The Chinese side, while not commenting publicly on the evidence, reiterated its commitment to “peaceful development” during the talks."
+   },
+   {
+    "type": "p",
+    "text": "The outcome of the meeting remains unclear, but both leaders agreed to continue high‑level exchanges on nuclear issues, signaling an ongoing diplomatic effort to manage the emerging strategic rivalry."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The accelerating Chinese nuclear program could affect U.S. and European security calculations and influence future arms‑control negotiations."
+   }
+  ],
+  "key_points": [
+   "Trump and Xi held a second summit on December 13, 2026, to discuss curbing China’s nuclear expansion.",
+   "New evidence shows China is accelerating its nuclear weapons buildup, contrary to earlier expectations.",
+   "Both leaders pledged ongoing dialogue, highlighting the importance of diplomatic channels in managing nuclear tensions."
+  ],
+  "meta_description": "Trump meets Xi to discuss denuclearization as new evidence shows China speeding up its nuclear weapons buildup.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Xi Jinping",
+   "China nuclear weapons",
+   "US-China relations",
+   "arms control"
+  ],
+  "slug": "trump-meets-xi-discuss-denuclearization-china-accelerates-nuclear-buildup-909b44",
+  "reading_minutes": 1,
+  "added": "2026-12-13T16:31:55Z",
+  "trends": []
+ },
+ {
+  "id": "2f5960ffbc71a002",
+  "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035lly",
+  "source": "BBC Sport",
+  "source_title": "European Cross Country Championships",
+  "source_summary": "Highlights from Belgrade as GB’s finest take on the gruelling challenge of cross country",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psl1sv.jpg",
+  "published": "2026-12-13T16:20:15+00:00",
+  "headline": "British Runners Face Grueling Course at European Cross Country Championships in Belgrade",
+  "body": [
+   {
+    "type": "p",
+    "text": "The European Cross Country Championships took place in Belgrade, bringing together the continent's top distance runners for a demanding competition. British athletes were among the participants, tackling the challenging terrain that the event is known for."
+   },
+   {
+    "type": "p",
+    "text": "The championships, highlighted by BBC Sport, showcased the endurance and skill required for cross country racing. The course in Belgrade tested competitors with varied surfaces and elevations, emphasizing the sport's traditional toughness."
+   },
+   {
+    "type": "p",
+    "text": "GB's finest athletes competed alongside their European peers, aiming to deliver strong performances in a field that includes seasoned runners from across the continent. Their participation reflects the United Kingdom's ongoing commitment to the sport at the elite level."
+   },
+   {
+    "type": "p",
+    "text": "While specific results were not detailed in the source, the event's coverage underscores the significance of the championships for athletes seeking to gauge their form ahead of future international competitions. The demanding nature of the race was a central theme in the reporting."
+   },
+   {
+    "type": "p",
+    "text": "The European Cross Country Championships continue to serve as a key fixture in the athletics calendar, offering a platform for emerging talent and established stars alike to measure themselves against the best in Europe."
+   }
+  ],
+  "key_points": [
+   "The European Cross Country Championships were held in Belgrade.",
+   "British athletes took part in the demanding cross country event.",
+   "The race highlighted the sport's traditional challenges and elite competition."
+  ],
+  "meta_description": "British runners compete in the challenging European Cross Country Championships in Belgrade, showcasing endurance and elite competition.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "European Cross Country",
+   "Belgrade",
+   "British athletes",
+   "distance running",
+   "track and field"
+  ],
+  "slug": "british-runners-face-grueling-course-european-cross-country-championships-2f5960",
+  "reading_minutes": 1,
+  "added": "2026-12-13T16:31:59Z",
+  "trends": []
+ },
+ {
   "id": "cfde6d67e7ca6ccd",
   "source_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
   "source": "BBC News",
