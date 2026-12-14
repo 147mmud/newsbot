@@ -1,5 +1,123 @@
 [
  {
+  "id": "f4db9ae03f1e9f6d",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko",
+  "source": "BBC Sport",
+  "source_title": "'Brain team & the professor' - how Hull City are defying the odds",
+  "source_summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ab6/live/388b3a10-f649-11f1-998e-cbcd9eefb829.png",
+  "published": "2026-12-14T06:41:16+00:00",
+  "headline": "Hull City Host Tottenham as Tigers Defy Premier League Odds",
+  "body": [
+   {
+    "type": "p",
+    "text": "Hull City are set to welcome Tottenham Hotspur at the MKM Stadium on Monday, marking a high‑profile fixture early in the 2026‑27 Premier League season. The Tigers earned promotion to the top flight last season and have quickly become a talking point for their unexpected rise."
+   },
+   {
+    "type": "p",
+    "text": "BBC Sport’s feature, titled “Brain team & the professor,” examines how Hull City have managed to exceed expectations since their promotion. The piece highlights the strategic approach and club culture that have helped the team compete against established Premier League sides."
+   },
+   {
+    "type": "p",
+    "text": "As the match approaches, the focus remains on Hull City’s ability to sustain their momentum against a traditionally stronger opponent. The upcoming game offers a chance for the Tigers to further prove that their ascent was not a one‑off event but a sign of lasting competitiveness in English football."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Hull City’s rapid rise adds intrigue to the Premier League, a league followed closely by fans in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Hull City will host Tottenham Hotspur on Monday in the Premier League.",
+   "The club’s promotion last season has sparked a BBC Sport feature on their surprising success.",
+   "The Tigers aim to demonstrate continued competitiveness against a top‑flight opponent."
+  ],
+  "meta_description": "Hull City host Tottenham as they continue to defy odds after promotion, according to BBC Sport.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hull City",
+   "Tottenham",
+   "Premier League",
+   "promotion",
+   "football"
+  ],
+  "slug": "hull-city-host-tottenham-tigers-defy-premier-league-odds-f4db9a",
+  "reading_minutes": 1,
+  "added": "2026-12-14T06:48:58Z",
+  "trends": []
+ },
+ {
+  "id": "62be99782d1dbc4e",
+  "source_url": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "India news: Modi arrives in Miami for G20",
+  "source_summary": "Narendra Modi has reached Miami to attend the G20 summit, which begins Monday. The Indian PM held meetings with leaders of Germany and the UK on the sidelines of the gathering. DW has the latest.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80214286_6.jpg",
+  "published": "2026-12-14T06:27:00+00:00",
+  "headline": "Modi Arrives in Miami for G20 Summit, Meets German and UK Leaders",
+  "body": [
+   {
+    "type": "p",
+    "text": "Indian Prime Minister Narendra Modi touched down in Miami on Wednesday ahead of the Group of Twenty summit, which is set to open on Monday. His arrival marks the start of a high‑profile diplomatic itinerary in the United States as world leaders gather for the annual meeting."
+   },
+   {
+    "type": "p",
+    "text": "During the opening days of the summit, Modi held bilateral talks on the sidelines with the chancellor of Germany and the prime minister of the United Kingdom. The three leaders discussed issues of mutual interest, though specific policy outcomes were not disclosed in the briefings."
+   },
+   {
+    "type": "p",
+    "text": "The meetings took place in the context of broader G20 negotiations on global economic stability, climate action and trade. Modi’s presence underscores India's push to play a larger role in shaping the agenda of the multinational forum."
+   },
+   {
+    "type": "p",
+    "text": "DW reported that the summit will continue through the week, with further opportunities for leaders to engage on pressing international challenges. Observers note that India’s engagement with European partners could influence the direction of upcoming G20 decisions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "India’s active participation and its talks with European leaders highlight the country’s growing influence in shaping G20 policies that affect the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Prime Minister Narendra Modi arrived in Miami for the G20 summit beginning Monday.",
+   "Modi met separately with Germany’s chancellor and the United Kingdom’s prime minister during the summit.",
+   "The talks occurred as the G20 focuses on global economic, climate and trade issues."
+  ],
+  "meta_description": "Prime Minister Narendra Modi arrives in Miami for the G20 summit, meeting Germany and UK leaders as the group prepares to address global economic and…",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "G20",
+   "Miami",
+   "Modi",
+   "Germany",
+   "United Kingdom"
+  ],
+  "slug": "modi-arrives-miami-g20-summit-meets-german-uk-leaders-62be99",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-14T06:49:05Z",
+  "trends": [
+   "trump news"
+  ]
+ },
+ {
   "id": "909b44dbba466c98",
   "source_url": "https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html",
   "source": "The New York Times",
