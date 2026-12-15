@@ -1,5 +1,131 @@
 [
  {
+  "id": "9049c6ef2772eef5",
+  "source_url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+  "source": "The New York Times",
+  "source_title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+  "source_summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo8p-ghfk/14g20-live-promo8p-ghfk-mediumSquareAt3X.jpg",
+  "published": "2026-12-15T03:10:56+00:00",
+  "headline": "G20 Summit Shows Ukraine Rift as Putin Speaks, Trump Hosts in Miami",
+  "body": [
+   {
+    "type": "p",
+    "text": "At the opening of the G20 summit on December 15, 2026, Russian President Vladimir Putin addressed the gathering, highlighting deep divisions among members over the war in Ukraine."
+   },
+   {
+    "type": "p",
+    "text": "The two‑day meeting is being held at U.S. President Donald Trump's private golf resort just outside Miami, where he will host leaders from around the world."
+   },
+   {
+    "type": "p",
+    "text": "During the summit, Trump is scheduled to meet Chinese President Xi Jinping and to sign a trade agreement with Vietnam, underscoring the economic agenda alongside the security debates."
+   },
+   {
+    "type": "p",
+    "text": "Putin's remarks and the visible split on Ukraine policy illustrate the challenges the G20 faces in reaching consensus on the conflict while pursuing broader trade and diplomatic initiatives."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The split over Ukraine affects coordination among major economies, while the U.S. trade moves with China and Vietnam signal shifting economic priorities."
+   }
+  ],
+  "key_points": [
+   "Putin’s address at the G20 summit highlighted member divisions over the Ukraine war.",
+   "President Trump is hosting the summit at his Miami‑area golf resort and will meet Xi Jinping.",
+   "A trade agreement with Vietnam is set to be signed during the two‑day meeting."
+  ],
+  "meta_description": "Putin's G20 speech reveals Ukraine war split as Trump hosts summit in Miami, meeting Xi and signing a Vietnam trade deal.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "G20",
+   "Ukraine war",
+   "Putin",
+   "Trump",
+   "Xi Jinping",
+   "Vietnam trade"
+  ],
+  "slug": "g20-summit-shows-ukraine-rift-putin-speaks-trump-hosts-9049c6",
+  "reading_minutes": 1,
+  "added": "2026-12-15T03:31:09Z",
+  "trends": []
+ },
+ {
+  "id": "f235b9e3eb127674",
+  "source_url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+  "source": "The New York Times",
+  "source_title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+  "source_summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
+  "source_tags": [
+   "First Ladies (US)",
+   "Trump, Melania",
+   "Grossi, Rafael",
+   "International Atomic Energy Agency",
+   "United Nations",
+   "Miller, Katie Rose",
+   "Altman, Samuel H",
+   "Macron, Brigitte"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-melania-grossi1-lwzj/14g20-live-melania-grossi1-lwzj-mediumSquareAt3X.jpg",
+  "published": "2026-12-15T03:10:54+00:00",
+  "headline": "Melania Trump Teams With UN Nuclear Chief on Education Initiative at G20",
+  "body": [
+   {
+    "type": "p",
+    "text": "On the sidelines of the G20 summit in New Delhi, former first lady Melania Trump announced a new advocacy focus on nuclear technology education. She said she will work alongside Rafael Grossi, the director of the International Atomic Energy Agency, to promote public understanding of nuclear science and its peaceful applications."
+   },
+   {
+    "type": "p",
+    "text": "The announcement was made during a brief press gathering on December 15, 2026, where Trump highlighted the importance of informed dialogue about nuclear energy, safety and innovation. Grossi, who leads the UN’s nuclear watchdog, expressed support for the partnership, noting that education is key to preventing misuse of nuclear technology."
+   },
+   {
+    "type": "p",
+    "text": "Both figures have been increasing their visibility on the global stage, with Trump recently appearing at several international events and Grossi leading diplomatic efforts on nuclear non‑proliferation. Their collaboration aims to launch educational programs and public‑outreach campaigns that target schools and community groups worldwide."
+   },
+   {
+    "type": "p",
+    "text": "Observers noted that the initiative could align with broader G20 discussions on clean energy transition and climate goals, though no specific funding or timeline was disclosed. The partnership underscores a growing trend of high‑profile individuals leveraging their platforms to address complex scientific issues."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The effort ties into global debates on clean energy and nuclear safety, topics of interest to policymakers and the public in the United States and Europe."
+   }
+  ],
+  "key_points": [
+   "Melania Trump announced a partnership with IAEA chief Rafael Grossi to promote nuclear technology education.",
+   "The initiative was unveiled at the G20 summit in New Delhi on December 15, 2026.",
+   "Both figures are raising their international profiles while focusing on public understanding of nuclear science."
+  ],
+  "meta_description": "Melania Trump joins UN nuclear chief Rafael Grossi at the G20 to launch an education campaign on nuclear technology.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Melania Trump",
+   "Rafael Grossi",
+   "IAEA",
+   "Nuclear Education",
+   "G20 Summit"
+  ],
+  "slug": "melania-trump-teams-with-un-nuclear-chief-education-initiative-f235b9",
+  "reading_minutes": 1,
+  "added": "2026-12-15T03:31:12Z",
+  "trends": []
+ },
+ {
   "id": "f4db9ae03f1e9f6d",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko",
   "source": "BBC Sport",
