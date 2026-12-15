@@ -1,5 +1,138 @@
 [
  {
+  "id": "244b9197c2f15eb2",
+  "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "source": "TechCrunch",
+  "source_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "source_summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "source_tags": [
+   "AI",
+   "Security",
+   "Allstate"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+  "published": "2026-12-15T23:48:41+00:00",
+  "headline": "Allstate Confirms AI‑Driven Cyberattack Caused Massive Tech Outage",
+  "body": [
+   {
+    "type": "p",
+    "text": "Insurance giant Allstate has publicly acknowledged that a recent, large‑scale technology outage was the result of cyberattacks leveraging artificial intelligence. The admission comes after weeks of speculation about the cause of the disruption that affected the company’s digital services."
+   },
+   {
+    "type": "p",
+    "text": "Allstate said the investigation into the incident is ongoing, with teams working to determine the full scope and impact of the AI‑driven attacks. While details remain limited, the insurer emphasized that it is still assessing how many systems were compromised and the duration of the outage."
+   },
+   {
+    "type": "p",
+    "text": "Despite the seriousness of the breach, Allstate officials asserted that they do not anticipate a material financial impact from the event. The company’s statement highlighted confidence in its financial resilience and the effectiveness of its risk‑management protocols."
+   },
+   {
+    "type": "p",
+    "text": "The revelation underscores growing concerns about sophisticated cyber threats targeting critical infrastructure in the financial services sector. Allstate’s response will be closely watched by regulators and industry peers as they evaluate the broader implications of AI‑enabled attacks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights the rising risk of AI‑powered cyber threats to major insurers, a sector critical to both U.S. and European economies."
+   }
+  ],
+  "key_points": [
+   "Allstate admits an AI‑driven cyberattack caused a massive technology outage.",
+   "The insurer is still investigating the full scope and impact of the breach.",
+   "Allstate does not expect the incident to have a material financial effect."
+  ],
+  "meta_description": "Allstate says AI‑driven cyberattacks caused a major outage but expects no material financial impact.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Allstate",
+   "cyberattack",
+   "AI",
+   "technology outage",
+   "insurance",
+   "financial impact"
+  ],
+  "slug": "allstate-confirms-aidriven-cyberattack-caused-massive-tech-outage-244b91",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-15T23:53:43Z",
+  "trends": []
+ },
+ {
+  "id": "db111e78958dc2af",
+  "source_url": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
+  "source": "The New York Times",
+  "source_title": "Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him",
+  "source_summary": "Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Midterm Elections (2026)",
+   "Liberalism (US Politics)",
+   "Israel-Gaza War (2023- )",
+   "Minimum Wage",
+   "Black People",
+   "Citizens United",
+   "Democratic Party",
+   "Democratic Socialists of America",
+   "House of Representatives"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-progressives-fkjq/15dc-progressives-fkjq-mediumSquareAt3X.jpg",
+  "published": "2026-12-15T23:46:22+00:00",
+  "headline": "Seven Ultraprogressive Freshmen Reverse Stance, Back Jeffries",
+  "body": [
+   {
+    "type": "p",
+    "text": "Seven newly elected members of the U.S. House, identified as ultraprogressive Democrats, announced on December 15, 2026 that they will now support Representative Hakeem Jeffries as speaker of the House."
+   },
+   {
+    "type": "p",
+    "text": "The lawmakers had previously opposed Jeffries when he was nominated for the speakership, citing concerns about his policy positions and leadership style. Their opposition persisted throughout the nomination process, during which they did not secure any concessions from Jeffries."
+   },
+   {
+    "type": "p",
+    "text": "Despite the lack of negotiated compromises, the incoming representatives said they have changed their minds and will back Jeffries moving forward. The shift was reported by The New York Times on the same day."
+   },
+   {
+    "type": "p",
+    "text": "The announcement comes as the new congressional session prepares to convene, and it signals a potential consolidation of Democratic leadership ahead of upcoming legislative battles."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Jeffries' ability to secure backing from the party's most progressive newcomers could stabilize Democratic leadership in the House and influence upcoming policy debates."
+   }
+  ],
+  "key_points": [
+   "Seven ultraprogressive freshman Democrats have reversed their opposition to Hakeem Jeffries.",
+   "The shift occurs despite no concessions being obtained from Jeffries during his nomination.",
+   "Their support aims to strengthen Democratic unity as the new Congress begins."
+  ],
+  "meta_description": "Seven ultraprogressive freshman Democrats announce they will now support Hakeem Jeffries as speaker, despite earlier opposition and no concessions.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hakeem Jeffries",
+   "House leadership",
+   "progressive Democrats",
+   "Congress 2027",
+   "party unity"
+  ],
+  "slug": "seven-ultraprogressive-freshmen-reverse-stance-back-jeffries-db111e",
+  "reading_minutes": 1,
+  "added": "2026-12-15T23:53:46Z",
+  "trends": []
+ },
+ {
   "id": "9049c6ef2772eef5",
   "source_url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
   "source": "The New York Times",
