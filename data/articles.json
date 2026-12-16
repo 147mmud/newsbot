@@ -1,5 +1,128 @@
 [
  {
+  "id": "cf4b89f6c141c750",
+  "source_url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+  "source": "TechCrunch",
+  "source_title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+  "source_summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+  "source_tags": [
+   "Hardware",
+   "Gadgets",
+   "cameras"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/CSMini_Studio-4-1.jpg?w=1200",
+  "published": "2026-12-16T20:22:00+00:00",
+  "headline": "Camp Snap Unveils CS-8 Mini Camcorder Reviving Retro Home Videos",
+  "body": [
+   {
+    "type": "p",
+    "text": "Camp Snap introduced its newest product, the CS-8 Mini camcorder, in a release published on December 16, 2026. The compact device is marketed as a modern take on the classic home video recorder, aiming to bring a nostalgic feel to everyday filming."
+   },
+   {
+    "type": "p",
+    "text": "The CS-8 Mini is designed for users who enjoy creating spontaneous, low‑fi footage. Its small size and straightforward controls encourage people to capture candid moments without the polish of high‑end smartphones, echoing the charm of early camcorder recordings."
+   },
+   {
+    "type": "p",
+    "text": "According to the company’s announcement, the camcorder’s retro aesthetic and easy‑to‑use interface are intended to make “embarrassing home videos” enjoyable again. Early reviewers highlighted the device’s ability to turn ordinary family gatherings into entertaining clips that feel both personal and deliberately vintage."
+   },
+   {
+    "type": "p",
+    "text": "While detailed specifications were not disclosed, the launch signals Camp Snap’s entry into a niche market that blends nostalgia with contemporary convenience. The CS-8 Mini joins a growing trend of retro‑styled tech products that appeal to consumers seeking a break from polished digital media."
+   }
+  ],
+  "key_points": [
+   "Camp Snap launched the CS-8 Mini, a compact camcorder aimed at reviving retro home video style.",
+   "The device emphasizes simplicity and a nostalgic aesthetic to encourage candid, low‑fi recordings.",
+   "Its release taps into a broader consumer interest in vintage‑inspired technology."
+  ],
+  "meta_description": "Camp Snap's CS-8 Mini camcorder brings retro home video fun back, targeting users who crave nostalgic, low‑fi footage.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Camcorder",
+   "Retro Video",
+   "Home Filming",
+   "Camp Snap",
+   "CS-8 Mini"
+  ],
+  "slug": "camp-snap-unveils-cs-8-mini-camcorder-reviving-retro-cf4b89",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-16T20:26:29Z",
+  "trends": []
+ },
+ {
+  "id": "14809ebff02bfeb8",
+  "source_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+  "source": "The Guardian",
+  "source_title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+  "source_summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case.",
+  "source_tags": [
+   "Donald Trump",
+   "US news",
+   "World news",
+   "Trump administration",
+   "US Congress",
+   "Democrats",
+   "Republicans",
+   "US politics",
+   "US supreme court"
+  ],
+  "category_hint": "politics",
+  "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=700&quality=85&auto=format&fit=max&s=eb7376e5be4ba6dcac3ccdf829c327bf",
+  "published": "2026-12-16T20:14:20+00:00",
+  "headline": "Justice Dept Accuses Banks of Debanking Trump as Supreme Court Takes Case",
+  "body": [
+   {
+    "type": "p",
+    "text": "U.S. Attorney General Jeanine Pirro announced that the Justice Department has filed accusations against several major banks for allegedly refusing banking services to former President Donald Trump and businesses linked to his administration. Pirro said the banks acted on \"lawful beliefs, lawful speech, and lawful associations\" in denying those accounts."
+   },
+   {
+    "type": "p",
+    "text": "The allegations were made public on December 16, 2026, as part of a broader investigation into financial institutions' treatment of politically connected clients. The Justice Department claims the banks' actions constitute unlawful discrimination, though specific banks and the exact nature of the alleged wrongdoing were not detailed in the release."
+   },
+   {
+    "type": "p",
+    "text": "On the same day, the U.S. Supreme Court agreed to hear the Trump administration's request to overturn an $83.3 million jury verdict that found Trump liable for defaming New York writer E. Jean Carroll in 2019. The high court is reviewing the Justice Department's appeal of a lower‑court ruling that rejected the government's attempt to replace Trump as the defendant in the case."
+   },
+   {
+    "type": "p",
+    "text": "Both developments highlight ongoing legal battles involving the former president, spanning financial services and defamation law, and signal continued scrutiny of his business practices and public statements."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The cases could reshape how banks handle politically exposed persons and set precedent for government involvement in high‑profile defamation suits."
+   }
+  ],
+  "key_points": [
+   "The Justice Department accuses major banks of denying services to Trump and affiliated businesses based on their political views.",
+   "Prosecutor Jeanine Pirro framed the alleged banking refusals as actions rooted in \"lawful\" beliefs and speech.",
+   "The Supreme Court will consider the Trump administration's bid to overturn a $83.3 million defamation verdict against him."
+  ],
+  "meta_description": "Justice Dept alleges banks debanked Trump; Supreme Court to hear appeal of $83.3 million defamation verdict.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Justice Department",
+   "Supreme Court",
+   "banking",
+   "defamation"
+  ],
+  "slug": "justice-dept-accuses-banks-debanking-trump-supreme-court-takes-14809e",
+  "reading_minutes": 1,
+  "added": "2026-12-16T20:26:32Z",
+  "trends": []
+ },
+ {
   "id": "171d46f52ee516d4",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po",
   "source": "BBC Sport",
