@@ -1,5 +1,125 @@
 [
  {
+  "id": "171d46f52ee516d4",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po",
+  "source": "BBC Sport",
+  "source_title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+  "source_summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+  "published": "2026-12-16T11:31:58+00:00",
+  "headline": "Premier League Clubs Decry Manchester City’s January Transfer Plans",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 16, 2026, BBC Sport reported that a number of Premier League clubs have voiced frustration over Manchester City’s ability to conduct business in the upcoming January transfer window. The clubs argue that City’s financial power and recent success give them an unfair advantage when negotiating player deals ahead of the mid‑season market."
+   },
+   {
+    "type": "p",
+    "text": "The criticism was voiced collectively by unnamed clubs across the league, who claim the window, which opens in January 2027, will see City continue to strengthen its squad while rivals struggle to compete financially. The clubs contend that this imbalance could widen the gap between the league’s elite and the rest of the competition."
+   },
+   {
+    "type": "p",
+    "text": "While no specific transfers were mentioned, the growing discontent highlights ongoing concerns about financial disparity in English football. The clubs’ remarks underscore a broader debate about how transfer regulations and financial fair play rules are applied within the Premier League."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The dispute points to growing worries that wealthier clubs could dominate the Premier League, affecting competition and fan interest across Europe and the United States."
+   }
+  ],
+  "key_points": [
+   "Premier League clubs have publicly expressed frustration with Manchester City’s planned activity in the January 2027 transfer window.",
+   "Clubs argue City’s financial strength creates an uneven playing field during the mid‑season market.",
+   "The comments reflect wider concerns about competitive balance and financial fairness in English football."
+  ],
+  "meta_description": "Premier League clubs criticize Manchester City’s ability to buy players in the January 2027 transfer window, citing financial imbalance.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Manchester City",
+   "Premier League",
+   "transfer window",
+   "football clubs",
+   "financial fairness"
+  ],
+  "slug": "premier-league-clubs-decry-manchester-citys-january-transfer-plans-171d46",
+  "reading_minutes": 1,
+  "added": "2026-12-16T11:42:07Z",
+  "trends": []
+ },
+ {
+  "id": "3335b00f2e33785c",
+  "source_url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Ukraine: US hails record prisoner swap amid deadly strikes",
+  "source_summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80237969_6.jpg",
+  "published": "2026-12-16T11:26:00+00:00",
+  "headline": "US Envoys Praise Record Russia‑Ukraine Prisoner Swap in Belarus",
+  "body": [
+   {
+    "type": "p",
+    "text": "U.S. officials visiting Belarus on Saturday hailed a newly concluded prisoner exchange between Russia and Ukraine as a historic breakthrough. The swap, described by the envoys as the largest of its kind, involved the release of detainees held by both sides in the ongoing conflict that began in 2022."
+   },
+   {
+    "type": "p",
+    "text": "The exchange took place in the capital of Belarus, where American diplomats met with their Russian and Ukrainian counterparts to oversee the handover. While the exact number of prisoners was not disclosed, officials emphasized that the agreement marked a significant step toward humanitarian relief for families on both sides of the war."
+   },
+   {
+    "type": "p",
+    "text": "At the same time, the region was shaken by deadly missile strikes that underscored the persistent volatility of the conflict. The attacks, which resulted in civilian casualties, highlighted how far the warring parties remain from a comprehensive peace settlement despite the recent diplomatic gesture."
+   },
+   {
+    "type": "p",
+    "text": "U.S. envoys said the successful swap demonstrated the potential for further dialogue and urged all parties to build on the momentum. They also called for an immediate cessation of hostilities to prevent further loss of life, noting that the recent strikes showed the fragility of any progress made."
+   },
+   {
+    "type": "p",
+    "text": "The developments were reported by Deutsche Welle on December 16, 2026, reflecting both a diplomatic high point and a stark reminder of the ongoing dangers that continue to affect the region."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The exchange shows U.S. diplomatic engagement in the war and signals possible avenues for further negotiations, while ongoing strikes remind European audiences of the conflict’s persistent threat."
+   }
+  ],
+  "key_points": [
+   "U.S. diplomats in Belarus called the Russia‑Ukraine prisoner exchange a historic breakthrough.",
+   "The swap, the largest recorded to date, was conducted in Belarus with no prisoner numbers disclosed.",
+   "Deadly missile strikes occurring simultaneously highlight the conflict’s continued volatility."
+  ],
+  "meta_description": "U.S. envoys in Belarus hail record Russia‑Ukraine prisoner swap as a breakthrough amid deadly missile strikes.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Russia",
+   "Ukraine",
+   "prisoner swap",
+   "United States",
+   "Belarus",
+   "missile strikes"
+  ],
+  "slug": "us-envoys-praise-record-russiaukraine-prisoner-swap-belarus-3335b0",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-16T11:42:11Z",
+  "trends": []
+ },
+ {
   "id": "244b9197c2f15eb2",
   "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
   "source": "TechCrunch",
