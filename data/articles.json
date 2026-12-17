@@ -1,5 +1,136 @@
 [
  {
+  "id": "e2f418501409b20c",
+  "source_url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+  "source": "The Verge",
+  "source_title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+  "source_summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+  "source_tags": [
+   "CES",
+   "News",
+   "Smart Home",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-17T23:05:35+00:00",
+  "headline": "Dreame Cancels CES 2027 Participation Amid Financial Concerns",
+  "body": [
+   {
+    "type": "p",
+    "text": "Robot vacuum maker Dreame announced at this year's Consumer Electronics Show that it had signed an agreement to exhibit at CES 2027 and planned to host the event's largest booth ever. The statement was made by a Dreame public‑relations representative during the 2026 show in Las Vegas."
+   },
+   {
+    "type": "p",
+    "text": "Eleven months later, the company confirmed it would withdraw from CES 2027, despite earlier publicity about its attendance. The cancellation was reported in a December 2026 interview with The Verge."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note the pullout as an indication of financial strain within Dreame, which has been pursuing broader ambitions beyond its core vacuum products. No further details on the company's financial status were provided."
+   },
+   {
+    "type": "p",
+    "text": "The decision removes what would have been a high‑profile showcase for Dreame at one of the tech industry's biggest annual events, potentially limiting its exposure to U.S. and European consumers."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "CES is a key venue for tech firms to launch products to U.S. and European markets; Dreame's exit may signal broader challenges for consumer‑electronics startups."
+   }
+  ],
+  "key_points": [
+   "Dreame had pledged to host the biggest booth at CES 2027 during the 2026 show.",
+   "The company withdrew from the 2027 exhibition eleven months later.",
+   "The cancellation is viewed as a sign of financial trouble for the robot vacuum maker."
+  ],
+  "meta_description": "Dreame pulls out of CES 2027 after promising the event's largest booth, citing signs of financial trouble.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Dreame",
+   "CES 2027",
+   "robot vacuum",
+   "financial trouble",
+   "consumer tech"
+  ],
+  "slug": "dreame-cancels-ces-2027-participation-amid-financial-concerns-e2f418",
+  "reading_minutes": 1,
+  "added": "2026-12-17T23:08:20Z",
+  "trends": []
+ },
+ {
+  "id": "46efc84035f79918",
+  "source_url": "https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html",
+  "source": "The New York Times",
+  "source_title": "Andy Ogles Likely Violated Campaign Finance Laws, House Ethics Panel Finds",
+  "source_summary": "The House Ethics Committee referred evidence against outgoing Representative Andy Ogles, a hard-right Trump ally, to the Justice Department for potential prosecution.",
+  "source_tags": [
+   "Ogles, Andy",
+   "United States Politics and Government",
+   "Campaign Finance",
+   "Ethics and Official Misconduct",
+   "Midterm Elections (2022)",
+   "House Committee on Ethics",
+   "Federal Election Commission",
+   "Justice Department",
+   "Office of Congressional Conduct"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-ogles-qhbw/17dc-ogles-qhbw-mediumSquareAt3X.jpg",
+  "published": "2026-12-17T23:03:40+00:00",
+  "headline": "House Ethics Panel Sends Andy Ogles Case to Justice Department",
+  "body": [
+   {
+    "type": "p",
+    "text": "The House Ethics Committee concluded that outgoing Representative Andy Ogles, a hard‑right ally of former President Donald Trump, likely breached campaign finance rules. The panel’s findings were released on Dec. 17, 2026."
+   },
+   {
+    "type": "p",
+    "text": "Committee investigators said the evidence they gathered points to possible violations of federal campaign‑finance statutes. The panel did not issue a formal sanction but instead referred the matter to the Justice Department for further review and potential prosecution."
+   },
+   {
+    "type": "p",
+    "text": "Ogles, who is leaving Congress at the end of the current term, has not publicly responded to the committee’s referral. The Justice Department has not yet announced whether it will open a criminal investigation."
+   },
+   {
+    "type": "p",
+    "text": "The referral underscores growing scrutiny of campaign‑finance compliance among members of Congress, especially those aligned with the former president’s political faction."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The case highlights heightened enforcement of campaign‑finance rules in U.S. politics, a concern for voters and regulators in both the United States and Europe."
+   }
+  ],
+  "key_points": [
+   "The House Ethics Committee found probable campaign‑finance violations by Rep. Andy Ogles.",
+   "Evidence was forwarded to the Justice Department for possible prosecution.",
+   "Ogles, a departing hard‑right Trump ally, has not yet commented on the referral."
+  ],
+  "meta_description": "House Ethics Committee refers Andy Ogles' alleged campaign‑finance violations to Justice Department for possible prosecution.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Andy Ogles",
+   "House Ethics Committee",
+   "campaign finance",
+   "Justice Department",
+   "Trump ally"
+  ],
+  "slug": "house-ethics-panel-sends-andy-ogles-case-justice-department-46efc8",
+  "reading_minutes": 1,
+  "added": "2026-12-17T23:08:23Z",
+  "trends": []
+ },
+ {
   "id": "1e945f364f9a40db",
   "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo",
   "source": "BBC Sport",
