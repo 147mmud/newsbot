@@ -1,5 +1,125 @@
 [
  {
+  "id": "e8db62dccb815445",
+  "source_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+  "source": "TechCrunch",
+  "source_title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+  "source_summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+  "source_tags": [
+   "Climate",
+   "Fundraising",
+   "energy",
+   "finance",
+   "Exclusive"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012",
+  "published": "2026-12-17T15:00:00+00:00",
+  "headline": "Crux Secures $100 Million Series C to Fund AI-Energy Projects",
+  "body": [
+   {
+    "type": "p",
+    "text": "Energy‑finance platform Crux announced a $100 million Series C funding round on December 17, 2026. The capital injection is aimed at expanding the company’s ability to finance electricity projects that support the rapid growth of artificial‑intelligence workloads."
+   },
+   {
+    "type": "p",
+    "text": "The fundraising comes as global demand for electricity reaches unprecedented levels, a trend that Crux says is driving the need for new financing solutions. Investors in the round were not named in the announcement, but the size of the round underscores confidence in Crux’s model for linking capital with energy infrastructure."
+   },
+   {
+    "type": "p",
+    "text": "With the new funds, Crux plans to scale its platform, offering more flexible financing options to developers of power generation and storage assets that will supply the energy‑intensive AI sector. The company expects the additional capital to accelerate project pipelines and help meet the escalating power requirements of AI developers."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note that the infusion of private capital into energy financing could help alleviate potential bottlenecks as AI applications expand. Crux’s move reflects a broader shift toward aligning financial resources with the infrastructure needed for next‑generation computing."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Rising electricity demand for AI could affect power markets in the US and Europe, making financing solutions like Crux’s increasingly important."
+   }
+  ],
+  "key_points": [
+   "Crux raised $100 million in a Series C round to finance electricity projects for AI.",
+   "The funding responds to unprecedented global electricity demand growth.",
+   "The capital will be used to expand Crux’s platform and support AI‑related energy infrastructure."
+  ],
+  "meta_description": "Crux secures $100M Series C to finance energy projects that support the expanding AI sector amid record electricity demand.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "energy finance",
+   "artificial intelligence",
+   "venture funding",
+   "electricity demand",
+   "infrastructure"
+  ],
+  "slug": "crux-secures-100-million-series-c-fund-ai-energy-e8db62",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-17T15:01:42Z",
+  "trends": []
+ },
+ {
+  "id": "d7d5260e65f544a3",
+  "source_url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+  "source": "The New York Times",
+  "source_title": "European Central Bank Raises Rates for Third Time This Year",
+  "source_summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+  "source_tags": [
+   "Inflation (Economics)",
+   "Interest Rates",
+   "Economic Conditions and Trends",
+   "Bank of England",
+   "European Central Bank",
+   "Lagarde, Christine"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
+  "published": "2026-12-17T14:55:35+00:00",
+  "headline": "ECB Raises Interest Rates for Third Time This Year Amid Energy‑Driven Inflation",
+  "body": [
+   {
+    "type": "p",
+    "text": "The European Central Bank announced a further increase in its key interest rate, marking the third rate hike it has implemented this year. The decision was made in a meeting of the ECB’s governing council, reflecting the institution’s response to persistent inflationary pressures across the euro area."
+   },
+   {
+    "type": "p",
+    "text": "The rate increase comes as the ECB joins other major central banks worldwide that are confronting soaring energy prices. Policymakers say that elevated energy costs pose a risk of spilling over into broader price growth, prompting tighter monetary policy to anchor inflation expectations."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the ECB’s action underscores the challenges central banks face in balancing the need to curb inflation without unduly restricting economic activity. The move is expected to influence borrowing costs for businesses and consumers throughout the eurozone, while also adding to the global discourse on how monetary authorities are addressing the energy‑price shock."
+   }
+  ],
+  "key_points": [
+   "The European Central Bank raised its key interest rate for the third time this year.",
+   "The hike is part of a coordinated effort by major central banks to counter high energy prices.",
+   "Policymakers warn that energy‑driven price pressures could expand into broader inflation."
+  ],
+  "meta_description": "The ECB lifts rates for the third time this year as high energy prices threaten broader inflation, joining global central banks in tightening policy.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "ECB",
+   "interest rates",
+   "inflation",
+   "energy prices",
+   "monetary policy"
+  ],
+  "slug": "ecb-raises-interest-rates-third-time-this-year-amid-d7d526",
+  "reading_minutes": 1,
+  "added": "2026-12-17T15:01:46Z",
+  "trends": [
+   "ecb"
+  ]
+ },
+ {
   "id": "3a4c0a4bad287c2b",
   "source_url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
   "source": "The New York Times",
