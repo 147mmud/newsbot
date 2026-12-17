@@ -1,5 +1,132 @@
 [
  {
+  "id": "3a4c0a4bad287c2b",
+  "source_url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+  "source": "The New York Times",
+  "source_title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+  "source_summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Veterans",
+   "Federal Budget (US)",
+   "Democratic Party",
+   "House of Representatives",
+   "Republican Party",
+   "Senate",
+   "Veterans Affairs Department",
+   "Bilirakis, Gus (1963- )",
+   "Blumenthal, Richard"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
+  "published": "2026-12-17T07:40:31+00:00",
+  "headline": "Congress Passes Bill Granting Full Retirement Pay to Combat‑Injured Veterans",
+  "body": [
+   {
+    "type": "p",
+    "text": "The U.S. House of Representatives approved legislation that would provide combat‑injured veterans with their full retirement pay, ending a protracted funding dispute. The measure cleared the chamber on Thursday after lawmakers reached a bipartisan agreement."
+   },
+   {
+    "type": "p",
+    "text": "The bill, aimed at ensuring that veterans who sustained injuries in combat receive the same retirement benefits as their peers, was the product of intense negotiations between members of both parties. Lawmakers said the compromise addressed concerns about budget impacts while honoring the service of injured veterans."
+   },
+   {
+    "type": "p",
+    "text": "Supporters of the legislation highlighted the importance of recognizing the sacrifices of combat‑injured service members, while critics warned about the potential fiscal implications. The vote marked the latest step in the bill’s legislative journey, with further action required in the Senate before it can become law."
+   },
+   {
+    "type": "p",
+    "text": "The passage follows a broader debate in Congress over defense‑related spending and veterans’ benefits, reflecting ongoing efforts to balance fiscal responsibility with commitments to those who have served."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Ensuring full retirement benefits for combat‑injured veterans addresses a key veterans’ issue in the U.S. and signals bipartisan support for military personnel, a topic of interest to European allies."
+   }
+  ],
+  "key_points": [
+   "The House approved a bill that would give combat‑injured veterans full retirement pay.",
+   "The legislation passed after a bipartisan deal resolved a bitter funding fight.",
+   "The bill now moves to the Senate for further consideration."
+  ],
+  "meta_description": "The House passed a bipartisan bill to grant full retirement pay to combat‑injured veterans after a heated funding debate.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Veterans Affairs",
+   "Congress",
+   "Legislation",
+   "Defense Spending",
+   "Bipartisan Deal"
+  ],
+  "slug": "congress-passes-bill-granting-full-retirement-pay-combatinjured-veterans-3a4c0a",
+  "reading_minutes": 1,
+  "added": "2026-12-17T07:49:08Z",
+  "trends": [
+   "trump veto"
+  ]
+ },
+ {
+  "id": "173b696c59b59b86",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+  "source": "BBC News",
+  "source_title": "Trump vetoes Epstein files bill minutes before deadline",
+  "source_summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+  "published": "2026-12-17T07:32:21+00:00",
+  "headline": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump signed a veto on the Epstein files bill on December 17, 2026, just minutes before the legislative deadline expired. The measure, passed by Congress, required the release of additional documents related to the late financier Jeffrey Epstein."
+   },
+   {
+    "type": "p",
+    "text": "The veto means the bill will not become law automatically, but lawmakers retain the option to override the president's objection. An override would require a two‑thirds majority in both the House of Representatives and the Senate."
+   },
+   {
+    "type": "p",
+    "text": "Supporters of the bill argue that the undisclosed files are essential for public transparency and ongoing investigations, while critics contend that the president's action respects ongoing legal processes. The timing of the veto has sparked debate about the balance of executive power and congressional oversight."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The decision highlights tensions between the executive branch and Congress over access to high‑profile investigative records, a issue of interest to both US and European audiences."
+   }
+  ],
+  "key_points": [
+   "President Trump vetoed the Epstein files bill minutes before the deadline on Dec. 17, 2026.",
+   "The bill would have mandated the release of additional Epstein‑related documents.",
+   "Congress can still enact the law if it secures a two‑thirds vote to override the veto."
+  ],
+  "meta_description": "President Trump vetoed the Epstein files bill minutes before the deadline; Congress can still override the veto with a two‑thirds vote.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "veto",
+   "Epstein files",
+   "Congress",
+   "legislation"
+  ],
+  "slug": "trump-vetoes-epstein-files-bill-minutes-before-deadline-173b69",
+  "reading_minutes": 1,
+  "added": "2026-12-17T07:49:12Z",
+  "trends": [
+   "trump veto"
+  ]
+ },
+ {
   "id": "fee296bf719f510a",
   "source_url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
   "source": "TechCrunch",
