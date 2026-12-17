@@ -1,5 +1,127 @@
 [
  {
+  "id": "fee296bf719f510a",
+  "source_url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+  "source": "TechCrunch",
+  "source_title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+  "source_summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+  "source_tags": [
+   "Hardware"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200",
+  "published": "2026-12-17T01:25:21+00:00",
+  "headline": "Apple Vision Pro Seen as Dead Product by Retail Staff, Only Three Stores Still Stock It",
+  "body": [
+   {
+    "type": "p",
+    "text": "Apple retail employees are describing the company’s high‑end mixed‑reality headset, the Vision Pro, as feeling like a \"dead product,\" according to a TechCrunch report published on December 17, 2026."
+   },
+   {
+    "type": "p",
+    "text": "The article notes that out of Apple’s 269 global retail locations, merely three continue to carry the Vision Pro on their shelves, highlighting a dramatic decline in in‑store availability since the device’s launch."
+   },
+   {
+    "type": "p",
+    "text": "Staff members cited low customer interest and sluggish sales as reasons for the limited stocking, suggesting that the headset has failed to generate the demand Apple anticipated."
+   },
+   {
+    "type": "p",
+    "text": "The report does not provide specific sales figures or official statements from Apple, but the observation from frontline employees points to a broader challenge for the tech giant in moving premium hardware beyond its initial hype."
+   },
+   {
+    "type": "p",
+    "text": "Analysts and observers may view the situation as an indicator of the mixed‑reality market’s difficulty in gaining traction, especially when a product as expensive as the Vision Pro struggles to find a sustainable retail presence."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The limited availability of Vision Pro signals potential challenges for Apple’s hardware diversification and may affect investors and consumers tracking premium tech trends."
+   }
+  ],
+  "key_points": [
+   "Apple retail staff describe the Vision Pro as feeling like a dead product.",
+   "Only three of Apple’s 269 stores still stock the headset.",
+   "Low consumer demand appears to be driving the reduced in‑store availability."
+  ],
+  "meta_description": "Apple retail staff say Vision Pro feels like a dead product, with only three of 269 stores still stocking it, highlighting low demand.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Apple",
+   "Vision Pro",
+   "Retail",
+   "Mixed Reality",
+   "Hardware Sales"
+  ],
+  "slug": "apple-vision-pro-seen-dead-product-retail-staff-only-fee296",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-17T01:33:55Z",
+  "trends": []
+ },
+ {
+  "id": "c0280ae54e4fb496",
+  "source_url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+  "source": "The New York Times",
+  "source_title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+  "source_summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Water Pollution",
+   "Air Pollution",
+   "Clean Water Act",
+   "Clean Air Act",
+   "Regulation and Deregulation of Industry",
+   "Suits and Litigation (Civil)",
+   "Fines (Penalties)",
+   "Government Revenue from Legal Settlements",
+   "Oil Spills"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
+  "published": "2026-12-17T01:16:25+00:00",
+  "headline": "Trump Administration Cuts Enforcement of Air and Water Pollution Laws",
+  "body": [
+   {
+    "type": "p",
+    "text": "The federal government is now bringing far fewer lawsuits against companies accused of violating core environmental statutes such as the Clean Air Act and the Clean Water Act. The decline in legal action has been observed throughout the Trump administration, which has prioritized a lighter regulatory approach toward polluters.\n\nAccording to the recent report, the reduction in enforcement has allowed firms linked to toxic gas emissions and diesel fuel leaks to avoid the penalties that previously accompanied such violations. The shift reflects a broader policy change that emphasizes deregulation and reduced oversight of industrial pollution sources.\n\nThe trend has raised concerns among observers who note that the weakening of legal accountability could undermine long‑standing protections for air and water quality. While the article does not provide specific case numbers, it highlights a notable drop in the number of prosecutions compared with earlier periods, suggesting a systematic retreat from rigorous environmental enforcement under the current administration."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Reduced enforcement may lead to higher levels of air and water pollution, affecting public health and environmental quality in the United States and abroad."
+   }
+  ],
+  "key_points": [
+   "The Trump administration has significantly reduced the number of lawsuits against companies violating the Clean Air and Clean Water Acts.",
+   "Polluters linked to toxic gas releases and diesel leaks are facing fewer legal penalties.",
+   "The decline in enforcement marks a shift toward deregulation of environmental protections."
+  ],
+  "meta_description": "Under Trump, the U.S. government is pursuing far fewer cases against companies breaking Clean Air and Water laws, easing penalties for polluters.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "environmental policy",
+   "Trump administration",
+   "Clean Air Act",
+   "Clean Water Act",
+   "pollution enforcement"
+  ],
+  "slug": "trump-administration-cuts-enforcement-air-water-pollution-laws-c0280a",
+  "reading_minutes": 1,
+  "added": "2026-12-17T01:34:00Z",
+  "trends": []
+ },
+ {
   "id": "cf4b89f6c141c750",
   "source_url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
   "source": "TechCrunch",
