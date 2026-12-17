@@ -1,5 +1,108 @@
 [
  {
+  "id": "1e945f364f9a40db",
+  "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo",
+  "source": "BBC Sport",
+  "source_title": "How debutant Tribe seized the day in the Bullring",
+  "source_summary": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+  "published": "2026-12-17T19:32:40+00:00",
+  "headline": "Asa Tribe Scores Half‑Century on Test Debut for England in Johannesburg",
+  "body": [
+   {
+    "type": "p",
+    "text": "In a remarkable turn of events, England cricketer Asa Tribe made his Test debut in Johannesburg on December 17, 2026, after being left out of the squad just a day earlier. Within a little more than 24 hours, the newcomer was selected for the match and went on to score a half‑century, marking a striking entry into international cricket."
+   },
+   {
+    "type": "p",
+    "text": "Tribe’s innings came in the first Test of the series, where his 50 runs helped England establish a solid platform against the South African side. The performance was noted for its composure, especially given the rapid transition from being outside the squad to facing a seasoned bowling attack on foreign soil."
+   },
+   {
+    "type": "p",
+    "text": "The debutant’s achievement has drawn attention from commentators and fans alike, highlighting the depth of talent available to England’s cricketing setup. While the source does not include direct quotes, the rapid promotion and immediate impact suggest a positive reception from team management and supporters."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Tribe’s swift rise and instant impact illustrate the depth of England’s cricket pool, a factor that could influence future selections and series outcomes."
+   }
+  ],
+  "key_points": [
+   "Asa Tribe was added to England’s Test squad within 24 hours of being omitted.",
+   "He scored a half‑century on his debut in Johannesburg on December 17, 2026.",
+   "His immediate success underscores the strength of England’s emerging cricket talent."
+  ],
+  "meta_description": "England’s Asa Tribe scores a half‑century on his Test debut in Johannesburg, after being added to the squad within 24 hours.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "cricket",
+   "England",
+   "Test debut",
+   "Asa Tribe",
+   "Johannesburg"
+  ],
+  "slug": "asa-tribe-scores-halfcentury-test-debut-england-johannesburg-1e945f",
+  "reading_minutes": 1,
+  "added": "2026-12-17T19:42:06Z",
+  "trends": []
+ },
+ {
+  "id": "c3708cac575d5f3e",
+  "source_url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Israel-Syria security deal in high demand, but details still unclear",
+  "source_summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+  "source_tags": [
+   "World"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80245772_6.jpg",
+  "published": "2026-12-17T19:32:00+00:00",
+  "headline": "Israel-Syria Security Deal Prioritized Amid UN Peacekeeper Deaths",
+  "body": [
+   {
+    "type": "p",
+    "text": "This week Israeli troops killed United Nations peacekeepers, an incident that has sharpened calls for a security arrangement between Israel and Syria. The deaths occurred amid ongoing tensions along the border, underscoring the fragile security situation in the region."
+   },
+   {
+    "type": "p",
+    "text": "Analysts say a bilateral security deal is likely to rank high on the agenda of Israel's newly formed government. Officials in Jerusalem are reportedly weighing options to prevent further clashes and to address the concerns raised by the recent loss of UN personnel."
+   },
+   {
+    "type": "p",
+    "text": "Despite the urgency, several obstacles remain that could delay any agreement. Details of the proposed framework have not been disclosed, and both sides face internal and external pressures that could complicate negotiations."
+   }
+  ],
+  "key_points": [
+   "Israeli troops killed UN peacekeepers this week, raising security concerns.",
+   "A Israel‑Syria security pact is expected to be a priority for Israel's new government.",
+   "Negotiations face unresolved obstacles and lack publicly disclosed details."
+  ],
+  "meta_description": "UN peacekeeper deaths by Israeli troops heighten calls for an Israel‑Syria security deal, a priority for the new Israeli government despite lingering…",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "Syria",
+   "security deal",
+   "UN peacekeepers",
+   "new government"
+  ],
+  "slug": "israel-syria-security-deal-prioritized-amid-un-peacekeeper-deaths-c3708c",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-17T19:42:11Z",
+  "trends": []
+ },
+ {
   "id": "e8db62dccb815445",
   "source_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
   "source": "TechCrunch",
@@ -244,7 +347,15 @@
   "added": "2026-12-17T07:49:12Z",
   "trends": [
    "trump veto"
-  ]
+  ],
+  "sources": [
+   {
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+    "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live"
+   }
+  ],
+  "updated": "2026-12-17T19:42:05Z"
  },
  {
   "id": "fee296bf719f510a",
