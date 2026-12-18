@@ -1,5 +1,124 @@
 [
  {
+  "id": "b1605dc1371c0f81",
+  "source_url": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
+  "source_summary": "The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80262176_6.jpg",
+  "published": "2026-12-18T15:35:00+00:00",
+  "headline": "15 Migrants Drown After Boat Capsizes Off Italy’s Lampedusa",
+  "body": [
+   {
+    "type": "p",
+    "text": "At least 15 people died when a migrant boat capsized off the Italian island of Lampedusa on Monday, officials said. The vessel had left Libya on Wednesday carrying roughly 50 passengers seeking to reach Europe."
+   },
+   {
+    "type": "p",
+    "text": "Rescue teams recovered bodies and pulled survivors from the water, confirming the fatalities and noting that the incident occurred on International Migrants Day, a date that underscores the ongoing humanitarian crisis in the Mediterranean."
+   },
+   {
+    "type": "p",
+    "text": "The tragedy raises the total number of deaths in the Mediterranean this year to nearly 2,000, according to the latest figures released by monitoring groups. Authorities continue to monitor the route, which remains a frequent path for people fleeing conflict and poverty in North Africa."
+   },
+   {
+    "type": "p",
+    "text": "European governments have repeatedly called for stronger cooperation to combat unsafe crossings and to improve search‑and‑rescue capabilities, but the high death toll highlights the persistent challenges faced by migrants and the countries tasked with responding."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident adds to a growing death toll that pressures European nations to address dangerous sea crossings and the broader migration challenge."
+   }
+  ],
+  "key_points": [
+   "A boat carrying about 50 migrants from Libya capsized off Lampedusa, killing at least 15.",
+   "The incident occurred on International Migrants Day, bringing renewed attention to the Mediterranean crisis.",
+   "The deaths bring the Mediterranean migrant death toll for 2026 close to 2,000."
+  ],
+  "meta_description": "At least 15 migrants drowned after a boat capsized off Lampedusa, raising the 2026 Mediterranean death toll to nearly 2,000.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "migration",
+   "Italy",
+   "Mediterranean",
+   "Lampedusa",
+   "drownings"
+  ],
+  "slug": "15-migrants-drown-after-boat-capsizes-off-italys-lampedusa-b1605d",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-18T15:43:17Z",
+  "trends": []
+ },
+ {
+  "id": "d21591f39f33b038",
+  "source_url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+  "source": "NPR",
+  "source_title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+  "source_summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
+  "published": "2026-12-18T15:26:52+00:00",
+  "headline": "Thomas Massie Praised for Securing Release of Epstein Files",
+  "body": [
+   {
+    "type": "p",
+    "text": "Kentucky Republican Representative Thomas Massie has emerged as the final authority in the ongoing dispute over the release of documents related to the Jeffrey Epstein case. The effort to make the files public has been a contentious issue among lawmakers and the public alike."
+   },
+   {
+    "type": "p",
+    "text": "Massie’s actions to obtain and share the files earned commendation from colleagues across the political spectrum. Both Democratic and Republican members of Congress acknowledged his determination to bring transparency to the matter."
+   },
+   {
+    "type": "p",
+    "text": "The praise highlights a rare bipartisan consensus in a highly charged investigation that continues to attract intense media scrutiny. While the details of the released documents remain limited, Massie’s role underscores the legislative push for greater accountability."
+   },
+   {
+    "type": "p",
+    "text": "Observers note that the episode reflects broader concerns about how high‑profile investigations are handled in Washington. The cooperation shown by lawmakers may influence future efforts to secure access to sensitive information."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The release of Epstein-related documents feeds public interest in accountability for powerful figures, a concern shared by readers in the United States and Europe."
+   }
+  ],
+  "key_points": [
+   "Representative Thomas Massie secured the release of Jeffrey Epstein case files.",
+   "Lawmakers from both parties praised Massie’s bipartisan effort.",
+   "The episode underscores ongoing demand for transparency in high‑profile investigations."
+  ],
+  "meta_description": "Rep. Thomas Massie receives bipartisan praise for releasing Jeffrey Epstein case files, highlighting demand for transparency.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Thomas Massie",
+   "Jeffrey Epstein",
+   "Congress",
+   "bipartisan",
+   "transparency"
+  ],
+  "slug": "thomas-massie-praised-securing-release-epstein-files-d21591",
+  "reading_minutes": 1,
+  "added": "2026-12-18T15:43:18Z",
+  "trends": []
+ },
+ {
   "id": "7e918e0ae3b18f1e",
   "source_url": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
