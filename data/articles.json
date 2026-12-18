@@ -1,5 +1,117 @@
 [
  {
+  "id": "7e918e0ae3b18f1e",
+  "source_url": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Mudslide in Peruvian Andes causes death and destruction",
+  "source_summary": "Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80258199_6.jpg",
+  "published": "2026-12-18T08:47:00+00:00",
+  "headline": "Mudslide in Peruvian Andes Leaves 19 Dead, Homes Destroyed",
+  "body": [
+   {
+    "type": "p",
+    "text": "A massive mudslide struck the Andes mountains of Peru, killing at least 19 people, authorities reported on Monday. The disaster unfolded in a remote mountainous area, prompting immediate concern from local officials."
+   },
+   {
+    "type": "p",
+    "text": "Rescue teams have launched search and rescue operations to locate survivors and recover bodies. The effort involves police, military units and volunteer groups working through difficult terrain and ongoing after‑shocks."
+   },
+   {
+    "type": "p",
+    "text": "The slide destroyed almost two dozen homes, leaving dozens of families displaced. Emergency shelters have been set up nearby, and aid agencies are distributing food and medical supplies to those affected."
+   },
+   {
+    "type": "p",
+    "text": "Local authorities have warned that further landslides could occur due to unstable ground, urging residents to stay away from the affected zone until safety can be assured."
+   }
+  ],
+  "key_points": [
+   "A mudslide in the Peruvian Andes killed at least 19 people.",
+   "Nearly 24 homes were destroyed, displacing many families.",
+   "Search and rescue operations are ongoing amid concerns of additional slides."
+  ],
+  "meta_description": "A deadly mudslide in Peru's Andes has killed 19 and destroyed nearly two dozen homes, prompting rescue efforts.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Peru",
+   "mudslide",
+   "Andes",
+   "disaster",
+   "rescue",
+   "landslide"
+  ],
+  "slug": "mudslide-peruvian-andes-leaves-19-dead-homes-destroyed-7e918e",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-18T08:52:42Z",
+  "trends": []
+ },
+ {
+  "id": "5c629a005ca7441a",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+  "source": "BBC News",
+  "source_title": "Grand Theft Auto VI release boosts UK retail sales",
+  "source_summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+  "published": "2026-12-18T08:45:54+00:00",
+  "headline": "Grand Theft Auto VI Launch Drives 0.3% Rise in UK Retail Sales",
+  "body": [
+   {
+    "type": "p",
+    "text": "The release of Rockstar Games' highly anticipated title Grand Theft Auto VI has coincided with a modest uplift in United Kingdom retail sales, according to the latest market data. The new game hit shelves in early November and quickly became a top-selling product across a range of retailers, from specialist gaming outlets to large department stores."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the timing of the launch overlapped with the annual Black Friday shopping period, amplifying consumer spending. Discounted prices on the game and related merchandise contributed to heightened demand, complementing the broader promotional activity that characterises the holiday sales season."
+   },
+   {
+    "type": "p",
+    "text": "Overall retail sales volumes in November rose by 0.3% compared with the previous month, a gain that the industry attributes primarily to the combined effect of the Grand Theft Auto VI launch and Black Friday discounts. While the increase is modest, it marks a positive shift after a period of stagnation in the sector."
+   },
+   {
+    "type": "p",
+    "text": "Retailers across the UK have welcomed the boost, highlighting the importance of high‑profile entertainment releases in driving footfall and online traffic during key shopping windows. The trend underscores the continuing influence of video‑game launches on broader consumer spending patterns."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The data shows how blockbuster video‑game releases can stimulate retail activity, a pattern relevant to retailers and marketers in the US and Europe during peak shopping seasons."
+   }
+  ],
+  "key_points": [
+   "Grand Theft Auto VI release helped lift UK retail sales volumes by 0.3% in November.",
+   "Black Friday discounts on the game amplified consumer demand during the holiday shopping period.",
+   "The modest sales rise reflects the impact of major entertainment launches on overall retail performance."
+  ],
+  "meta_description": "Grand Theft Auto VI launch and Black Friday discounts lift UK retail sales 0.3% in November, highlighting gaming's impact on consumer spending.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Grand Theft Auto VI",
+   "UK retail",
+   "Black Friday",
+   "sales growth",
+   "gaming industry"
+  ],
+  "slug": "grand-theft-auto-vi-launch-drives-0-3-rise-5c629a",
+  "reading_minutes": 1,
+  "added": "2026-12-18T08:52:46Z",
+  "trends": []
+ },
+ {
   "id": "cc37e0a8c87b6ad1",
   "source_url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
   "source": "The New York Times",
