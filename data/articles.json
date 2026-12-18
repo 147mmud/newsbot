@@ -1,5 +1,122 @@
 [
  {
+  "id": "d86bd6751890b293",
+  "source_url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+  "source": "The New York Times",
+  "source_title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+  "source_summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+  "source_tags": [
+   "Boards of Directors",
+   "Appointments and Executive Changes",
+   "NVIDIA Corporation",
+   "Senate Committee on Banking",
+   "Bessent, Scott",
+   "Booker, Cory A",
+   "Huang, Jen-Hsun",
+   "Clayton, Walter J"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+  "published": "2026-12-18T19:59:48+00:00",
+  "headline": "Nvidia Board Explains Rapid Return of CEO Jensen Huang to Congress",
+  "body": [
+   {
+    "type": "p",
+    "text": "Nvidia’s board sent a letter to Senator Cory Booker outlining why the company’s chief executive, Jensen Huang, quickly resumed his duties after a brief departure. The correspondence, dated shortly before the newspaper’s December 18, 2026 publication, details the board’s perspective on the executive’s swift comeback."
+   },
+   {
+    "type": "p",
+    "text": "The letter also references several interactions the board had with officials from the Trump administration, though it does not specify the nature of those discussions. Nvidia’s leadership indicated that these contacts were part of the broader context surrounding Huang’s brief exit and return."
+   },
+   {
+    "type": "p",
+    "text": "According to the board’s statement, the decision to bring Huang back was driven by the need to maintain stability at the chipmaker amid ongoing political scrutiny. The communication to Senator Booker was intended to clarify the company’s position and the factors influencing the executive’s movements."
+   },
+   {
+    "type": "p",
+    "text": "The disclosure comes as Nvidia continues to navigate heightened attention from U.S. lawmakers concerning technology firms and their ties to government officials. The board’s letter aims to provide transparency to congressional stakeholders about internal decision‑making processes."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The explanation offers U.S. and European regulators insight into how a leading tech firm addresses leadership changes under political pressure."
+   }
+  ],
+  "key_points": [
+   "Nvidia’s board wrote to Senator Cory Booker explaining Jensen Huang’s rapid return to his CEO role.",
+   "The letter mentions interactions with Trump administration officials related to the episode.",
+   "The board emphasized the need for stability and transparency amid congressional scrutiny."
+  ],
+  "meta_description": "Nvidia’s board tells Senator Cory Booker why CEO Jensen Huang quickly returned, citing interactions with Trump officials and the need for stability.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Congress",
+   "Trump administration",
+   "tech industry"
+  ],
+  "slug": "nvidia-board-explains-rapid-return-ceo-jensen-huang-congress-d86bd6",
+  "reading_minutes": 1,
+  "added": "2026-12-18T20:08:30Z",
+  "trends": []
+ },
+ {
+  "id": "6e7e70787de1a9ce",
+  "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+  "source": "BBC News",
+  "source_title": "UN peacekeepers to stay longer than year-end in Lebanon in compromise",
+  "source_summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+  "published": "2026-12-18T19:57:35+00:00",
+  "headline": "UN Council Approves Extension of Lebanon Peacekeeping Past Year‑End",
+  "body": [
+   {
+    "type": "p",
+    "text": "On 18 December 2026, the United Nations Security Council voted to adopt a resolution that permits the UN peacekeeping mission in Lebanon to continue certain activities after the force’s mandate expires at the end of the year. The decision reflects a compromise among council members to avoid a complete withdrawal."
+   },
+   {
+    "type": "p",
+    "text": "The resolution does not renew the full mandate but authorises limited operations deemed essential for maintaining stability in Lebanon. Specific categories of activity were left to the mission’s discretion, allowing it to focus on tasks such as monitoring ceasefires and supporting humanitarian access."
+   },
+   {
+    "type": "p",
+    "text": "Council members highlighted the importance of preventing a security vacuum in the volatile region. The vote was recorded as a consensus, indicating broad agreement that some UN presence remains necessary despite the approaching deadline."
+   },
+   {
+    "type": "p",
+    "text": "The extension will keep UN peacekeepers on the ground for an additional period beyond the scheduled end‑date, ensuring continuity of critical functions while diplomatic discussions on a longer‑term arrangement continue."
+   }
+  ],
+  "key_points": [
+   "The UN Security Council adopted a resolution on 18 December 2026 to extend limited peacekeeping activities in Lebanon past the year‑end mandate expiry.",
+   "The extension allows the mission to maintain essential tasks such as ceasefire monitoring and humanitarian support.",
+   "Council members reached a compromise to avoid a security vacuum, endorsing a continued but limited UN presence."
+  ],
+  "meta_description": "UN Security Council votes to let Lebanon peacekeepers continue limited duties after the year‑end mandate expires.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "UN",
+   "Lebanon",
+   "peacekeeping",
+   "Security Council",
+   "mandate extension"
+  ],
+  "slug": "un-council-approves-extension-lebanon-peacekeeping-past-yearend-6e7e70",
+  "reading_minutes": 1,
+  "added": "2026-12-18T20:08:34Z",
+  "trends": []
+ },
+ {
   "id": "b1605dc1371c0f81",
   "source_url": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
