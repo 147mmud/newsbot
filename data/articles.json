@@ -1,5 +1,145 @@
 [
  {
+  "id": "2cdcfbd5f187b6d6",
+  "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "source": "TechCrunch",
+  "source_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "source_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "source_tags": [
+   "AI",
+   "Security",
+   "TC",
+   "Venture",
+   "a16z"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+  "published": "2026-12-18T23:43:27+00:00",
+  "headline": "Andreessen Horowitz’s Martin Casado Says AI Security Isn’t a Major Fear",
+  "body": [
+   {
+    "type": "p",
+    "text": "Martin Casado, a leading AI investor at venture firm Andreessen Horowitz, told TechCrunch on Dec. 18, 2026 that, despite a long list of concerns about artificial intelligence, cybersecurity does not rank among his top worries."
+   },
+   {
+    "type": "p",
+    "text": "Casado, who is widely regarded as a star partner at a16z, explained that while he monitors a range of AI‑related risks, the potential for a security apocalypse does not keep him up at night. He emphasized that other issues, such as AI‑driven misinformation and economic disruption, occupy more of his attention."
+   },
+   {
+    "type": "p",
+    "text": "The interview highlighted Casado’s broader perspective on AI governance, noting that his confidence in existing security frameworks and industry practices underpins his view. He suggested that the sector’s focus on robust defenses makes a catastrophic AI security scenario unlikely."
+   },
+   {
+    "type": "p",
+    "text": "TechCrunch reported the comments as part of a broader conversation about the future of AI risk management, underscoring the divergent opinions among investors and experts about which threats merit the most scrutiny."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Investors and policymakers in the US and Europe track AI risk assessments to shape regulation and funding priorities."
+   }
+  ],
+  "key_points": [
+   "Martin Casado of Andreessen Horowitz says cybersecurity is not his biggest AI concern.",
+   "He cites other AI risks, such as misinformation and economic impact, as more pressing.",
+   "Casado believes current security measures reduce the likelihood of an AI security apocalypse."
+  ],
+  "meta_description": "Andreessen Horowitz AI investor Martin Casado says cybersecurity isn’t his top AI fear, focusing on other risks instead.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "cybersecurity",
+   "Andreessen Horowitz",
+   "Martin Casado",
+   "technology risk"
+  ],
+  "slug": "andreessen-horowitzs-martin-casado-says-ai-security-isnt-major-2cdcfb",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-18T23:49:05Z",
+  "trends": []
+ },
+ {
+  "id": "6c515bc887740d89",
+  "source_url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+  "source": "The New York Times",
+  "source_title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+  "source_summary": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Nvidia Security Controversy",
+   "Artificial Intelligence",
+   "Computer Chips",
+   "Embargoes and Sanctions",
+   "NVIDIA Corporation",
+   "National Security Council",
+   "Huang, Jen-Hsun",
+   "Huang, Alice (Technology Executive)",
+   "Raimondo, Gina M"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
+  "published": "2026-12-18T23:41:05+00:00",
+  "headline": "Jensen Huang’s Aggressive Push Against U.S. Chip Export Controls",
+  "body": [
+   {
+    "type": "p",
+    "text": "New reporting reveals that Nvidia CEO Jensen Huang mounted a vigorous campaign against export controls on semiconductor sales during the Biden administration, echoing earlier efforts he made under President Trump."
+   },
+   {
+    "type": "p",
+    "text": "According to the account, Huang lobbied Washington officials and leveraged his company’s influence to argue that tighter restrictions on chip shipments to China would harm U.S. competitiveness and innovation."
+   },
+   {
+    "type": "p",
+    "text": "The campaign unfolded amid growing bipartisan concerns about national security and the strategic importance of advanced chips, with Huang positioning Nvidia’s products as essential to both civilian and defense applications."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note that Huang’s actions reflect a broader pattern of tech executives seeking to shape policy on export rules, balancing security arguments with commercial interests."
+   },
+   {
+    "type": "p",
+    "text": "The revelations add a new layer to the ongoing debate over how the United States should regulate high‑technology exports to rival nations."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The effort underscores how leading tech firms can affect U.S. export policy, impacting both security strategy and the competitiveness of American semiconductor companies."
+   }
+  ],
+  "key_points": [
+   "Nvidia CEO Jensen Huang actively lobbied against export controls on chips during the Biden era.",
+   "His campaign mirrored earlier efforts to influence policy under President Trump.",
+   "The push highlights tension between national security concerns and U.S. tech industry interests."
+  ],
+  "meta_description": "Nvidia's Jensen Huang led a strong campaign against U.S. chip export controls during the Biden administration, echoing earlier Trump-era lobbying.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "export controls",
+   "semiconductors",
+   "U.S. policy"
+  ],
+  "slug": "jensen-huangs-aggressive-push-against-u-s-chip-export-6c515b",
+  "reading_minutes": 1,
+  "added": "2026-12-18T23:49:09Z",
+  "trends": [
+   "jensen huang"
+  ]
+ },
+ {
   "id": "d86bd6751890b293",
   "source_url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
   "source": "The New York Times",
