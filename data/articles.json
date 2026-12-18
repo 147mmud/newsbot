@@ -1,5 +1,127 @@
 [
  {
+  "id": "cc37e0a8c87b6ad1",
+  "source_url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+  "source": "The New York Times",
+  "source_title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+  "source_summary": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
+  "source_tags": [
+   "Turning Point USA",
+   "Vance, J D",
+   "Epstein, Jeffrey E (1953- )",
+   "Trump, Donald J",
+   "Kirk, Charlie (1993- )"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
+  "published": "2026-12-18T02:30:34+00:00",
+  "headline": "Trump Clashes With Party at Turning Point Convention Over Epstein Files",
+  "body": [
+   {
+    "type": "p",
+    "text": "The annual Turning Point gathering opened its first day on Monday, aiming to bring together Republican leaders and activists for a unified message."
+   },
+   {
+    "type": "p",
+    "text": "Instead, the event quickly turned into a showdown as President Donald Trump engaged in a public dispute with members of his own party."
+   },
+   {
+    "type": "p",
+    "text": "The conflict centered on the release and handling of the Epstein files, a topic that sparked heated debate among attendees."
+   },
+   {
+    "type": "p",
+    "text": "Observers noted that the expected tone of party unity was replaced by internal criticism, highlighting growing tensions within the GOP at the convention."
+   }
+  ],
+  "key_points": [
+   "The Turning Point convention’s opening day was intended to promote Republican unity.",
+   "President Trump entered a public dispute with party members over the Epstein files.",
+   "The disagreement underscored rising intra‑party tensions at the event."
+  ],
+  "meta_description": "Trump’s dispute with GOP members over Epstein files dominates the first day of the Turning Point convention, shifting focus from unity.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Turning Point",
+   "Republicans",
+   "Epstein files",
+   "GOP conflict"
+  ],
+  "slug": "trump-clashes-with-party-turning-point-convention-over-epstein-cc37e0",
+  "reading_minutes": 1,
+  "added": "2026-12-18T02:36:23Z",
+  "trends": []
+ },
+ {
+  "id": "1c761df2af9880b6",
+  "source_url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+  "source": "The New York Times",
+  "source_title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+  "source_summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+  "source_tags": [
+   "Amnesties, Commutations and Pardons",
+   "False Arrests, Convictions and Imprisonments",
+   "Securities and Commodities Violations",
+   "Frauds and Swindling",
+   "Justice Department",
+   "Theranos Inc",
+   "Holmes, Elizabeth (1984- )"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
+  "published": "2026-12-18T02:23:35+00:00",
+  "headline": "Elizabeth Holmes Seeks to Vacate 2022 Theranos Fraud Conviction",
+  "body": [
+   {
+    "type": "p",
+    "text": "Entrepreneur Elizabeth Holmes, the founder of the blood‑testing startup Theranos, has filed a legal motion asking a court to set aside her criminal conviction. The filing seeks to overturn the verdict that found her guilty of four counts of defrauding investors."
+   },
+   {
+    "type": "p",
+    "text": "Holmes was convicted in 2022 on those four investor‑fraud charges, a case that drew extensive media attention and highlighted concerns about startup accountability. The conviction stemmed from allegations that she misled investors about the capabilities of Theranos’s technology and its financial health."
+   },
+   {
+    "type": "p",
+    "text": "The new motion, submitted this week, argues for a reversal of the 2022 judgment. While the filing does not disclose the specific legal arguments, it represents Holmes’s latest effort to challenge the outcome of the high‑profile trial."
+   },
+   {
+    "type": "p",
+    "text": "Legal analysts note that overturning a conviction of this nature is uncommon, and the court’s response will be closely watched by both the business community and investors. The case continues to serve as a cautionary tale about due diligence and transparency in emerging tech ventures."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The case underscores the importance of investor scrutiny and corporate honesty, issues that resonate with U.S. and European markets."
+   }
+  ],
+  "key_points": [
+   "Elizabeth Holmes filed a motion to vacate her 2022 fraud conviction.",
+   "She was convicted on four counts of defrauding investors in the Theranos case.",
+   "The motion revives legal debate over the high‑profile startup fraud trial."
+  ],
+  "meta_description": "Elizabeth Holmes has filed a motion to overturn her 2022 conviction for defrauding investors in the Theranos scandal.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Elizabeth Holmes",
+   "Theranos",
+   "fraud conviction",
+   "investor fraud",
+   "legal motion"
+  ],
+  "slug": "elizabeth-holmes-seeks-vacate-2022-theranos-fraud-conviction-1c761d",
+  "reading_minutes": 1,
+  "added": "2026-12-18T02:36:28Z",
+  "trends": []
+ },
+ {
   "id": "e2f418501409b20c",
   "source_url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
   "source": "The Verge",
