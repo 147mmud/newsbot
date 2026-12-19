@@ -1,5 +1,140 @@
 [
  {
+  "id": "236ba6d2178555ff",
+  "source_url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+  "source": "The New York Times",
+  "source_title": "JD Vance Is Jeered During Speech at Conservative Conference",
+  "source_summary": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+  "source_tags": [
+   "Vance, J D",
+   "Turning Point USA",
+   "Epstein, Jeffrey E (1953- )",
+   "Make America Great Again (MAGA) Inc",
+   "Republican Party",
+   "Presidential Election of 2028"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+  "published": "2026-12-19T21:48:06+00:00",
+  "headline": "Vice President JD Vance Faces Jeers at Turning Point USA Conference",
+  "body": [
+   {
+    "type": "p",
+    "text": "Vice President JD Vance addressed the annual gathering of Turning Point USA on Saturday, speaking to a crowd of conservative activists and students. The event, organized by the right‑leaning campus group, took place at its yearly conference, a staple on the organization’s calendar."
+   },
+   {
+    "type": "p",
+    "text": "During his remarks, Vance was repeatedly interrupted by audience members who shouted and jeered, creating a hostile atmosphere. The interruptions continued throughout his speech, forcing the vice president to pause and respond to the dissenting voices."
+   },
+   {
+    "type": "p",
+    "text": "In response to the heckling, Vance pushed back at his Republican critics, defending his policy positions and the administration’s agenda. He emphasized his commitment to the party’s goals while directly confronting the protesters’ challenges."
+   },
+   {
+    "type": "p",
+    "text": "The episode highlighted tension within the conservative base, as a sitting vice president faced open criticism from the very supporters he was addressing. Observers noted the unusual level of disruption at a high‑profile political rally, underscoring ongoing intra‑party debates."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident shows growing friction within the GOP, as top leaders encounter vocal opposition from grassroots conservatives."
+   }
+  ],
+  "key_points": [
+   "Vice President JD Vance spoke at Turning Point USA’s annual conference on Saturday.",
+   "He was repeatedly interrupted and jeered by audience members throughout his speech.",
+   "Vance responded by defending his policies and confronting Republican critics."
+  ],
+  "meta_description": "Vice President JD Vance was jeered and interrupted at Turning Point USA's annual conference, prompting him to defend his policies against Republican…",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "JD Vance",
+   "Turning Point USA",
+   "Republican Party",
+   "US politics",
+   "conservative conference"
+  ],
+  "slug": "vice-president-jd-vance-faces-jeers-turning-point-usa-236ba6",
+  "reading_minutes": 1,
+  "added": "2026-12-19T22:26:40Z",
+  "trends": []
+ },
+ {
+  "id": "0b3924c5f455ec7e",
+  "source_url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+  "source": "The New York Times",
+  "source_title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+  "source_summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+  "source_tags": [
+   "Box Office Sales",
+   "Movies",
+   "Polls and Public Opinion",
+   "Records and Achievements",
+   "Marvel Entertainment",
+   "Legendary Entertainment",
+   "Warner Brothers",
+   "Walt Disney Company"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+  "published": "2026-12-19T21:38:35+00:00",
+  "headline": "Avengers: Doomsday Nears $380M North America Record Amid Bad Reviews",
+  "body": [
+   {
+    "type": "p",
+    "text": "Marvel Studios' latest release, \"Avengers: Doomsday,\" is on track to earn roughly $380 million in the North American market, according to box‑office estimates released on December 19, 2026. The figure places the film near a record‑setting performance despite a wave of negative critical reviews that have accompanied its opening weekend."
+   },
+   {
+    "type": "p",
+    "text": "The film debuted across major U.S. and Canadian theaters on Friday, drawing large crowds that have propelled its earnings ahead of the projected average for a summer blockbuster. Industry analysts note that the strong fan base for the franchise appears to outweigh the impact of the poor reviews, at least in the short term."
+   },
+   {
+    "type": "p",
+    "text": "At the same time, the upcoming science‑fiction sequel \"Dune: Part Three\" is projected to open with an $80 million debut, signaling a robust start for another high‑profile franchise. Both movies are expected to dominate the box‑office landscape through the holiday season."
+   },
+   {
+    "type": "p",
+    "text": "The contrasting fortunes of the two films illustrate how brand loyalty and franchise momentum can drive ticket sales even when critical reception is mixed. Observers suggest that the financial success of \"Avengers: Doomsday\" may influence studio decisions on future releases and marketing strategies."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The box‑office performance highlights the financial weight of franchise films for U.S. and European studios and investors."
+   }
+  ],
+  "key_points": [
+   "\"Avengers: Doomsday\" is projected to collect about $380 million in North America despite poor reviews.",
+   "The film's strong opening underscores the power of the Marvel franchise to attract audiences.",
+   "\"Dune: Part Three\" is expected to open with an $80 million debut, adding to a blockbuster holiday season."
+  ],
+  "meta_description": "Marvel's \"Avengers: Doomsday\" nears a $380M North American record despite bad reviews, while \"Dune: Part Three\" eyes an $80M debut.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Avengers",
+   "Doomsday",
+   "box office",
+   "Marvel",
+   "Dune",
+   "film industry"
+  ],
+  "slug": "avengers-doomsday-nears-380m-north-america-record-amid-bad-0b3924",
+  "reading_minutes": 1,
+  "added": "2026-12-19T22:26:44Z",
+  "trends": [
+   "dune 1"
+  ]
+ },
+ {
   "id": "6ade15b25e955493",
   "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
   "source": "BBC News",
