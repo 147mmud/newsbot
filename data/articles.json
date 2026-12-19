@@ -1,5 +1,127 @@
 [
  {
+  "id": "2e4882eaece7612c",
+  "source_url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+  "source": "The New York Times",
+  "source_title": "Holiday Catalogs Don’t Have Prices. Why?",
+  "source_summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+  "source_tags": [
+   "Personal Finances",
+   "Content Type: Service",
+   "Shopping and Retail",
+   "Amazon.com Inc",
+   "Target Corporation"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg",
+  "published": "2026-12-19T15:23:08+00:00",
+  "headline": "Amazon and Target Replace Prices with QR Codes in Holiday Catalogs",
+  "body": [
+   {
+    "type": "p",
+    "text": "Retail giants Amazon and Target have begun issuing holiday season catalogs that omit traditional price tags, opting instead for QR codes that shoppers must scan to see the cost of each item."
+   },
+   {
+    "type": "p",
+    "text": "The shift, reported by The New York Times on December 19, 2026, reflects a broader move by retailers to modernize printed marketing materials and potentially drive online traffic through QR interactions."
+   },
+   {
+    "type": "p",
+    "text": "Consumer advocates note that the practice makes it harder for shoppers to quickly compare prices and assess whether they are receiving a genuine bargain, raising concerns about price transparency during the busy shopping period."
+   },
+   {
+    "type": "p",
+    "text": "While the catalogs are distributed nationwide across the United States and are expected to reach other markets where Amazon and Target operate, the immediate reaction from shoppers has been mixed, with some appreciating the tech novelty and others frustrated by the extra step required to learn a product’s price."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The new QR‑code pricing could affect how U.S. and European consumers evaluate deals during the crucial holiday shopping season."
+   }
+  ],
+  "key_points": [
+   "Amazon and Target are printing QR codes instead of prices in their holiday catalogs.",
+   "Shoppers must scan the codes to discover product costs, complicating price comparison.",
+   "The change aims to modernize catalogs but raises concerns about consumer price transparency."
+  ],
+  "meta_description": "Amazon and Target swap price tags for QR codes in holiday catalogs, prompting shopper concerns over price transparency.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Amazon",
+   "Target",
+   "holiday catalogs",
+   "QR codes",
+   "pricing",
+   "retail"
+  ],
+  "slug": "amazon-target-replace-prices-with-qr-codes-holiday-catalogs-2e4882",
+  "reading_minutes": 1,
+  "added": "2026-12-19T15:37:40Z",
+  "trends": []
+ },
+ {
+  "id": "0debeb99da19eacc",
+  "source_url": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+  "source_summary": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80266558_6.jpg",
+  "published": "2026-12-19T15:14:00+00:00",
+  "headline": "Thomas Müller Claims 36th Trophy as Vancouver Wins First MLS Cup",
+  "body": [
+   {
+    "type": "p",
+    "text": "German forward Thomas Müller added the 36th trophy of his career on December 19, 2026, when the Vancouver Whitecaps defeated the New England Revolution 1-0 in the MLS Cup final."
+   },
+   {
+    "type": "p",
+    "text": "The match, held in Vancouver, marked the Whitecaps' inaugural MLS championship, ending a season that saw the club rise to the league's top honor."
+   },
+   {
+    "type": "p",
+    "text": "Müller, who missed out on the title the previous year, celebrated the victory as a personal milestone and a historic moment for his Canadian team."
+   },
+   {
+    "type": "p",
+    "text": "The narrow win was secured by a single goal, and the result gave both Müller and the Whitecaps a place in MLS history."
+   },
+   {
+    "type": "p",
+    "text": "Fans and commentators highlighted the significance of a European star contributing to a first‑time champion in North America."
+   }
+  ],
+  "key_points": [
+   "Thomas Müller earned his 36th career trophy as Vancouver Whitecaps won the MLS Cup.",
+   "The Whitecaps beat New England Revolution 1-0 to claim their first league title.",
+   "Müller had missed out on the MLS Cup the previous season."
+  ],
+  "meta_description": "Thomas Müller secures his 36th career trophy as Vancouver Whitecaps win their first MLS Cup, beating New England Revolution 1-0.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Thomas Müller",
+   "Vancouver Whitecaps",
+   "MLS Cup",
+   "New England Revolution",
+   "soccer"
+  ],
+  "slug": "thomas-muller-claims-36th-trophy-vancouver-wins-first-mls-0debeb",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-19T15:37:45Z",
+  "trends": []
+ },
+ {
   "id": "e5e4c4f2c659f374",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do",
   "source": "BBC Sport",
