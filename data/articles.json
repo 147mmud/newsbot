@@ -1,5 +1,107 @@
 [
  {
+  "id": "6ade15b25e955493",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+  "source": "BBC News",
+  "source_title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+  "source_summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+  "published": "2026-12-19T19:07:20+00:00",
+  "headline": "Anglo American Chile Copper Mine Shut for 10 Days After Spill",
+  "body": [
+   {
+    "type": "p",
+    "text": "Chile's environmental watchdog has ordered a temporary shutdown of an Anglo American copper mine located east of Santiago. The regulator mandated a 10‑day halt to operations after a spill was reported at the site."
+   },
+   {
+    "type": "p",
+    "text": "The directive, issued on December 19, 2026, requires the mine to cease all work for the specified period while authorities assess the incident. The suspension applies to the entire operation at the mine."
+   },
+   {
+    "type": "p",
+    "text": "Anglo American has been instructed to comply with the order and to cooperate with the environmental agency during the investigation. No further details about the cause of the spill or its environmental impact were provided in the announcement."
+   }
+  ],
+  "key_points": [
+   "Chile's environmental regulator ordered a 10‑day shutdown of Anglo American's copper mine east of Santiago.",
+   "The suspension follows a spill at the mine, prompting the watchdog's intervention.",
+   "The mine must halt all activities while authorities investigate the incident."
+  ],
+  "meta_description": "Chile's environmental regulator has ordered Anglo American's copper mine east of Santiago to stop work for 10 days following a spill.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Anglo American",
+   "Chile",
+   "copper mine",
+   "environmental spill",
+   "shutdown"
+  ],
+  "slug": "anglo-american-chile-copper-mine-shut-10-days-after-6ade15",
+  "reading_minutes": 1,
+  "added": "2026-12-19T19:21:19Z",
+  "trends": []
+ },
+ {
+  "id": "b1ec2102713bb351",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo",
+  "source": "BBC Sport",
+  "source_title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+  "source_summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
+  "published": "2026-12-19T19:06:55+00:00",
+  "headline": "Fulham Manager Arbeloa Slams Refereeing After 3-0 Loss to Leeds",
+  "body": [
+   {
+    "type": "p",
+    "text": "Fulham manager Alvaro Arbeloa voiced his frustration following his team's 3-0 defeat to Leeds in a Premier League match on December 19, 2026. The loss highlighted a series of contentious decisions by the match officials, which Arbeloa described with sarcasm."
+   },
+   {
+    "type": "p",
+    "text": "In his post‑match comments, Arbeloa said the Premier League now boasts \"the best referees in the galaxy,\" a remark that underscored his displeasure with the officiating. He did not name specific incidents, but the tone suggested he believed the decisions had a material impact on the result."
+   },
+   {
+    "type": "p",
+    "text": "Arbeloa's comments add to a growing chorus of criticism from clubs and managers who feel refereeing standards are influencing outcomes in the top flight. The remarks were recorded by BBC Sport on the evening of the match."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Refereeing controversies can shape public perception of league fairness and influence future rule reviews across major European competitions."
+   }
+  ],
+  "key_points": [
+   "Fulham lost 3-0 to Leeds in a Premier League game on December 19, 2026.",
+   "Manager Alvaro Arbeloa sarcastically called the league's referees \"the best referees in the galaxy\" after the defeat.",
+   "His comments reflect ongoing concerns about officiating decisions affecting match results."
+  ],
+  "meta_description": "Fulham boss Alvaro Arbeloa criticises Premier League refereeing after a 3-0 loss to Leeds, calling officials \"the best referees in the galaxy\".",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Fulham",
+   "Leeds",
+   "Premier League",
+   "refereeing",
+   "Alvaro Arbeloa"
+  ],
+  "slug": "fulham-manager-arbeloa-slams-refereeing-after-3-0-loss-b1ec21",
+  "reading_minutes": 1,
+  "added": "2026-12-19T19:21:23Z",
+  "trends": [
+   "leeds vs fulham"
+  ]
+ },
+ {
   "id": "2e4882eaece7612c",
   "source_url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
   "source": "The New York Times",
