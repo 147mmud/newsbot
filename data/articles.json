@@ -1,5 +1,142 @@
 [
  {
+  "id": "c80a7b45b7d6db62",
+  "source_url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+  "source": "The New York Times",
+  "source_title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+  "source_summary": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Refugees and Displaced Persons",
+   "Somali-Americans",
+   "Homeland Security Department",
+   "State Department",
+   "Rubio, Marco",
+   "Omar, Ilhan",
+   "Trump, Donald J",
+   "Somalia",
+   "Minnesota"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
+  "published": "2026-12-19T04:05:07+00:00",
+  "headline": "State Department Plans Deportation of Over 4,400 Somali Refugees",
+  "body": [
+   {
+    "type": "p",
+    "text": "The U.S. State Department announced a plan to deport more than 4,400 Somali nationals who are in the country without green cards, labeling them as a security threat. The move was reported on December 19, 2026."
+   },
+   {
+    "type": "p",
+    "text": "The individuals targeted by the proposal are Somali refugees who have not obtained permanent resident status. According to the department, their lack of legal status makes them vulnerable to removal under existing immigration law."
+   },
+   {
+    "type": "p",
+    "text": "The policy change could result in the forced departure of thousands of Somalis from the United States. Officials cited concerns about national security as the primary justification for the action."
+   },
+   {
+    "type": "p",
+    "text": "No further details about implementation timelines or appeals processes were provided in the announcement. The proposal adds to ongoing debates over immigration enforcement and refugee protection in the United States."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The decision highlights a tightening of U.S. immigration enforcement, a topic of interest to American and European audiences monitoring refugee policies."
+   }
+  ],
+  "key_points": [
+   "The State Department is moving to deport over 4,400 Somali refugees without green cards.",
+   "Officials describe the group as a security threat and cite immigration law as the basis for removal.",
+   "The plan could force thousands of Somalis to leave the United States."
+  ],
+  "meta_description": "U.S. State Department seeks to deport more than 4,400 Somali refugees without green cards, calling them a security threat.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Somali refugees",
+   "deportation",
+   "U.S. State Department",
+   "immigration policy",
+   "national security"
+  ],
+  "slug": "state-department-plans-deportation-over-4-400-somali-refugees-c80a7b",
+  "reading_minutes": 1,
+  "added": "2026-12-19T04:59:07Z",
+  "trends": []
+ },
+ {
+  "id": "777574819b50648b",
+  "source_url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+  "source": "The New York Times",
+  "source_title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+  "source_summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+  "source_tags": [
+   "Airlines and Airplanes",
+   "Air Traffic Control",
+   "Artificial Intelligence",
+   "Bedford, Bryan",
+   "Federal Aviation Administration"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
+  "published": "2026-12-19T03:21:01+00:00",
+  "headline": "FAA Leaders Discuss Shifting High‑Altitude Air Traffic Oversight to AI",
+  "body": [
+   {
+    "type": "p",
+    "text": "At a recent gathering of air‑traffic management officials, a senior representative of the Federal Aviation Administration outlined a plan to rely on artificial intelligence for routine oversight of high‑altitude flights, reserving human controllers for exceptional cases only."
+   },
+   {
+    "type": "p",
+    "text": "The initiative, described in a closed‑door session with industry leaders, aims to automate portions of the air‑traffic control system that handle aircraft cruising above typical en‑route altitudes, with the goal of improving efficiency and reducing workload for human controllers."
+   },
+   {
+    "type": "p",
+    "text": "According to the senior FAA official, the approach would not eliminate human involvement entirely but would limit it to situations that fall outside normal operational parameters, thereby creating a hybrid model of AI‑assisted supervision."
+   },
+   {
+    "type": "p",
+    "text": "The discussion reflects a broader trend within the agency to explore advanced technologies for air‑space management, though specific timelines or implementation details were not disclosed during the meeting."
+   },
+   {
+    "type": "p",
+    "text": "While the meeting was private, the information signals a potential shift in how the United States and its international partners might manage increasingly congested skies, especially as global air traffic continues to grow."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Adopting AI in air‑traffic control could reshape safety protocols and operational costs for the U.S. and European aviation sectors."
+   }
+  ],
+  "key_points": [
+   "A senior FAA official proposes using AI for routine high‑altitude air‑traffic oversight, with human controllers intervening only by exception.",
+   "The plan was presented in a private meeting with air‑traffic industry leaders.",
+   "The initiative seeks to boost efficiency while maintaining human control for atypical situations."
+  ],
+  "meta_description": "FAA officials propose AI to handle routine high‑altitude air‑traffic duties, keeping human controllers for exceptional cases.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "FAA",
+   "air traffic control",
+   "artificial intelligence",
+   "aviation safety",
+   "technology policy"
+  ],
+  "slug": "faa-leaders-discuss-shifting-highaltitude-air-traffic-oversight-ai-777574",
+  "reading_minutes": 1,
+  "added": "2026-12-19T04:59:11Z",
+  "trends": []
+ },
+ {
   "id": "2cdcfbd5f187b6d6",
   "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
   "source": "TechCrunch",
@@ -373,7 +510,15 @@
   "slug": "thomas-massie-praised-securing-release-epstein-files-d21591",
   "reading_minutes": 1,
   "added": "2026-12-18T15:43:18Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say"
+   }
+  ],
+  "updated": "2026-12-19T04:59:06Z"
  },
  {
   "id": "7e918e0ae3b18f1e",
