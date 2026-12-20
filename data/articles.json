@@ -1,5 +1,69 @@
 [
  {
+  "id": "d7c302b4a5802542",
+  "slug": "john-mcentee-sparks-controversy-turning-point-usa-festival-d7c302",
+  "headline": "John McEntee Sparks Controversy at Turning Point USA Festival",
+  "source_title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+  "source": "The New York Times",
+  "source_url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+  "published": "2026-12-20T21:08:29+00:00",
+  "category": "politics",
+  "added": "2026-12-20T21:29:31Z",
+  "dup_of": "236ba6d2178555ff",
+  "dup_slug": "vice-president-jd-vance-faces-jeers-turning-point-usa-236ba6",
+  "index": false
+ },
+ {
+  "id": "95de50571a86bb34",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
+  "source": "BBC Sport",
+  "source_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+  "source_summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+  "published": "2026-12-20T21:04:39+00:00",
+  "headline": "United Bottom on Christmas Day but Pochettino Calls Setback Temporary",
+  "body": [
+   {
+    "type": "p",
+    "text": "Manchester United find themselves at the foot of the Premier League table on Christmas Day 2026, marking the club's first appearance at the bottom of the top flight on that date since 1936."
+   },
+   {
+    "type": "p",
+    "text": "Head coach Mauricio Pochettino and team captain Bruno Fernandes have both expressed confidence that the club will avoid relegation despite the historic low position."
+   },
+   {
+    "type": "p",
+    "text": "The duo described the current situation as a \"disaster\" but emphasized it is only a temporary phase, suggesting that the team's performance will improve in the remaining fixtures."
+   },
+   {
+    "type": "p",
+    "text": "United's supporters and the broader football community will be watching closely as the season progresses, with the club aiming to climb out of the relegation zone before the campaign concludes."
+   }
+  ],
+  "key_points": [
+   "Manchester United sit bottom of the Premier League on Christmas Day 2026, a first since 1936.",
+   "Manager Mauricio Pochettino and captain Bruno Fernandes remain confident the club will avoid relegation.",
+   "Both label the current position a temporary disaster and expect the team to recover."
+  ],
+  "meta_description": "Manchester United sit bottom of the Premier League on Christmas Day, but manager Mauricio Pochettino says the setback is only temporary.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Manchester United",
+   "Premier League",
+   "Mauricio Pochettino",
+   "Bruno Fernandes",
+   "relegation"
+  ],
+  "slug": "united-bottom-christmas-day-but-pochettino-calls-setback-temporary-95de50",
+  "reading_minutes": 1,
+  "added": "2026-12-20T21:29:36Z",
+  "trends": []
+ },
+ {
   "id": "9809aa5c6466063c",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
   "source": "BBC Sport",
@@ -532,7 +596,15 @@
   "slug": "vice-president-jd-vance-faces-jeers-turning-point-usa-236ba6",
   "reading_minutes": 1,
   "added": "2026-12-19T22:26:40Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+    "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming"
+   }
+  ],
+  "updated": "2026-12-20T21:29:31Z"
  },
  {
   "id": "0b3924c5f455ec7e",
@@ -1233,7 +1305,15 @@
   "added": "2026-12-18T23:49:09Z",
   "trends": [
    "jensen huang"
-  ]
+  ],
+  "sources": [
+   {
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "title": "US Senate passes new chip export controls"
+   }
+  ],
+  "updated": "2026-12-20T21:29:30Z"
  },
  {
   "id": "d86bd6751890b293",
@@ -77144,7 +77224,9 @@
   "added": "2026-10-20T23:21:47Z",
   "dup_of": "86eca914e9ea46e5",
   "dup_slug": "china-condemns-u-s-ban-deepseek-ai-government-use-86eca9",
-  "index": false
+  "index": false,
+  "image": "https://i.guim.co.uk/img/media/ff56adda8d2036864bd8acbab63b940473b58dca/415_0_4936_3950/master/4936.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b273721a53411fab813b05db5450d993",
+  "img_checked": 2
  },
  {
   "id": "6559d9cb2b558fef",
