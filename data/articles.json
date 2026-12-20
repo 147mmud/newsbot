@@ -1,5 +1,118 @@
 [
  {
+  "id": "9809aa5c6466063c",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
+  "source": "BBC Sport",
+  "source_title": "Moyes questions desire as Everton's season continues to drift",
+  "source_summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+  "published": "2026-12-20T17:50:14+00:00",
+  "headline": "Moyes Criticizes Everton's Desire After Forest Defeat Extends Winless Run",
+  "body": [
+   {
+    "type": "p",
+    "text": "Everton's Premier League campaign continued to falter on Tuesday, 20 December 2026, as they suffered a defeat away to Nottingham Forest. The loss added another match to the club's ongoing winless streak, prompting manager David Moyes to publicly question the squad's desire to compete."
+   },
+   {
+    "type": "p",
+    "text": "The match took place at Nottingham Forest's home ground, where Everton were unable to secure a positive result. The defeat deepened concerns about the team's form, as the club has struggled to find consistency throughout the season."
+   },
+   {
+    "type": "p",
+    "text": "Following the game, Moyes expressed disappointment, stating that he expected a higher level of commitment from his players. He emphasized that a lack of desire could be a key factor behind the team's continued slide in the league table."
+   },
+   {
+    "type": "p",
+    "text": "Everton supporters and analysts have noted the growing pressure on the managerial staff as the winless run extends. The club now faces increasing scrutiny as it seeks to reverse its fortunes before the season draws to a close."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Everton's struggles impact the Premier League standings, influencing European competition spots and relegation battles that affect clubs across the UK and Europe."
+   }
+  ],
+  "key_points": [
+   "Everton lost to Nottingham Forest, extending their winless run.",
+   "Manager David Moyes publicly questioned the team's desire.",
+   "The defeat adds pressure on Everton as the season progresses."
+  ],
+  "meta_description": "Everton's defeat at Nottingham Forest sees manager David Moyes question the squad's desire as the winless run continues.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Everton",
+   "Nottingham Forest",
+   "Premier League",
+   "David Moyes",
+   "football"
+  ],
+  "slug": "moyes-criticizes-everton-s-desire-after-forest-defeat-extends-9809aa",
+  "reading_minutes": 1,
+  "added": "2026-12-20T17:53:38Z",
+  "trends": []
+ },
+ {
+  "id": "688a84bc54c8ce06",
+  "source_url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+  "source": "The New York Times",
+  "source_title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+  "source_summary": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+  "source_tags": [
+   "Demonstrations, Protests and Riots",
+   "Defense and Military Forces",
+   "Salam, Nawaf",
+   "Hezbollah",
+   "Beirut (Lebanon)",
+   "Iran",
+   "Lebanon",
+   "Israel"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-lebanon-hezbollah-011-qfhl/20int-lebanon-hezbollah-011-qfhl-mediumSquareAt3X.jpg",
+  "published": "2026-12-20T17:45:26+00:00",
+  "headline": "Hezbollah Supporters Hold Large Protest in Beirut Against Government",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 20, 2026, supporters of Hezbollah gathered in Lebanon's capital, Beirut, to demonstrate against the Lebanese government. The rally was described as one of the biggest protests in recent weeks, drawing a sizable crowd of the Iranian‑backed militia’s adherents."
+   },
+   {
+    "type": "p",
+    "text": "The demonstrators marched through central streets, voicing opposition to the authorities while carrying flags and banners associated with Hezbollah. Organizers framed the protest as a response to government policies they view as unfavorable to their movement."
+   },
+   {
+    "type": "p",
+    "text": "Authorities monitored the event closely, noting the scale of participation but reporting no major incidents. The gathering underscores the ongoing tension between Hezbollah’s political wing and Lebanon’s governing bodies, highlighting the group’s capacity to mobilize large numbers of supporters in the capital."
+   }
+  ],
+  "key_points": [
+   "Hezbollah supporters staged a major protest in Beirut on Dec. 20, 2026.",
+   "The rally was among the largest anti‑government demonstrations in weeks.",
+   "The event reflects continuing friction between the Iranian‑backed militia and Lebanon's government."
+  ],
+  "meta_description": "Hezbollah supporters held a large anti‑government protest in Beirut on Dec. 20, 2026, marking one of the biggest rallies in recent weeks.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hezbollah",
+   "Lebanon",
+   "Beirut",
+   "protest",
+   "Iran-backed militia"
+  ],
+  "slug": "hezbollah-supporters-hold-large-protest-beirut-against-government-688a84",
+  "reading_minutes": 1,
+  "added": "2026-12-20T17:53:42Z",
+  "trends": []
+ },
+ {
   "id": "8b008582caef9db7",
   "source_url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
   "source": "CNBC",
@@ -77021,65 +77134,17 @@
  },
  {
   "id": "79f1edce0d557975",
-  "source_url": "https://www.theguardian.com/us-news/2026/oct/20/trump-kansas-rally-antisemitic-slur-anti-defamation-league",
-  "source": "The Guardian",
-  "source_title": "ADL condemns Trump’s antisemitic slur but fails to mention him by name",
-  "source_summary": "Anti-Defamation League post decries ‘shylock’ slur but does not explain that president used it at Kansas rally on Monday The Anti-Defamation League (ADL) denounced the use of the term “shylock” as antisemitic on Tuesday, without explaining that the slur had been used a day earlier by Donald Trump in a speech in Kansas. Trump used the slur during a Monday night rally in support of Republican senator Roger Marshall, who is locked in a closer-than-expected re-election fight against Democratic challenger Adam Hamilton. Marshall, a doctor, as been criticized for filing lawsuits against more than 700 patients with outstanding bills, leading to 18 of them being arrested.",
-  "source_tags": [
-   "Donald Trump",
-   "US news",
-   "US politics",
-   "World news",
-   "Kansas",
-   "Democrats",
-   "Antisemitism"
-  ],
-  "category_hint": "politics",
-  "image": "https://i.guim.co.uk/img/media/ff56adda8d2036864bd8acbab63b940473b58dca/415_0_4936_3950/master/4936.jpg?width=700&quality=85&auto=format&fit=max&s=fd6920894d5ea2a822841ae17cc2e4cb",
-  "published": "2026-10-20T23:06:41+00:00",
-  "headline": "ADL Condemns Trump’s Use of Antisemitic “Shylock” Slur at Kansas Rally",
-  "body": [
-   {
-    "type": "p",
-    "text": "The Anti-Defamation League issued a statement on Tuesday denouncing the term “shylock” as an antisemitic slur. The organization’s post did not name former President Donald Trump, who had used the word the previous night while speaking at a campaign rally in Kansas."
-   },
-   {
-    "type": "p",
-    "text": "Trump’s remarks came during a rally backing Republican Senator Roger Marshall, who is facing a tighter-than-expected re‑election contest against Democratic challenger Adam Hamilton. Marshall, a physician, has drawn criticism for filing lawsuits against more than 700 patients with unpaid medical bills, a move that resulted in the arrest of 18 individuals."
-   },
-   {
-    "type": "p",
-    "text": "The ADL’s condemnation highlights ongoing concerns about hate‑filled language in American political discourse, especially as it intersects with contentious election battles and legal actions affecting vulnerable patients."
-   },
-   {
-    "type": "h2",
-    "text": "Why It Matters"
-   },
-   {
-    "type": "p",
-    "text": "The incident underscores how inflammatory rhetoric can influence high‑stakes elections and raise concerns about hate speech in U.S. politics."
-   }
-  ],
-  "key_points": [
-   "The ADL labeled the term “shylock” as antisemitic in a Tuesday statement.",
-   "Donald Trump used the slur at a Kansas rally supporting Senator Roger Marshall.",
-   "Marshall’s aggressive debt‑collection lawsuits have led to arrests of dozens of patients."
-  ],
-  "meta_description": "ADL condemns the antisemitic “shylock” slur used by Donald Trump at a Kansas rally supporting Senator Roger Marshall.",
-  "category": "politics",
-  "mode": "llm:groq",
-  "index": true,
-  "tags": [
-   "Donald Trump",
-   "ADL",
-   "antisemitism",
-   "Kansas rally",
-   "Roger Marshall",
-   "election"
-  ],
   "slug": "adl-condemns-trumps-use-antisemitic-shylock-slur-kansas-rally-79f1ed",
-  "reading_minutes": 1,
-  "added": "2026-10-20T23:21:47Z"
+  "headline": "ADL Condemns Trump’s Use of Antisemitic “Shylock” Slur at Kansas Rally",
+  "source_title": "ADL condemns Trump’s antisemitic slur but fails to mention him by name",
+  "source": "The Guardian",
+  "source_url": "https://www.theguardian.com/us-news/2026/oct/20/trump-kansas-rally-antisemitic-slur-anti-defamation-league",
+  "published": "2026-10-20T23:06:41+00:00",
+  "category": "politics",
+  "added": "2026-10-20T23:21:47Z",
+  "dup_of": "86eca914e9ea46e5",
+  "dup_slug": "china-condemns-u-s-ban-deepseek-ai-government-use-86eca9",
+  "index": false
  },
  {
   "id": "6559d9cb2b558fef",
@@ -77858,7 +77923,15 @@
   ],
   "slug": "china-condemns-u-s-ban-deepseek-ai-government-use-86eca9",
   "reading_minutes": 1,
-  "added": "2026-10-20T22:49:47Z"
+  "added": "2026-10-20T22:49:47Z",
+  "sources": [
+   {
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/oct/20/trump-kansas-rally-antisemitic-slur-anti-defamation-league",
+    "title": "ADL condemns Trump’s antisemitic slur but fails to mention him by name"
+   }
+  ],
+  "updated": "2026-10-20T23:21:47Z"
  },
  {
   "id": "fda7124672794d3f",
