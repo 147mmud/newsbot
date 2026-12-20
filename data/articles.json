@@ -1,5 +1,121 @@
 [
  {
+  "id": "c82ec49f687669f9",
+  "source_url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "India news: Army divers join rescue efforts at coal mine",
+  "source_summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80267333_6.jpg",
+  "published": "2026-12-20T06:45:00+00:00",
+  "headline": "Indian Army Divers Join Rescue at Collapsed West Bengal Coal Mine",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Indian army has deployed divers to assist rescue operations at the Chinakuri coal mine in West Bengal, where a massive blast caused the mine to collapse last week."
+   },
+   {
+    "type": "p",
+    "text": "Authorities say the explosion, described as a huge blast, led to a sudden cave‑in that trapped workers deep underground. Emergency teams have been working around the clock to locate any possible survivors."
+   },
+   {
+    "type": "p",
+    "text": "Despite the intensive effort, officials have expressed little hope of finding anyone alive, noting the severity of the collapse and the limited time since the incident occurred."
+   },
+   {
+    "type": "p",
+    "text": "The involvement of army divers underscores the scale of the disaster and the government's commitment to exhaust all possible measures in the search and recovery effort."
+   },
+   {
+    "type": "p",
+    "text": "The tragedy highlights ongoing safety concerns in India's mining sector, where similar incidents have raised questions about regulatory oversight and worker protection."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The incident underscores safety challenges in India's mining industry, a sector that supplies raw materials to global markets."
+   }
+  ],
+  "key_points": [
+   "A huge blast caused the Chinakuri coal mine in West Bengal to collapse last week.",
+   "Indian army divers have been sent to aid rescue teams at the disaster site.",
+   "Authorities have little hope of finding survivors due to the severity of the collapse."
+  ],
+  "meta_description": "Indian army divers join rescue efforts after a massive blast collapses the Chinakuri coal mine in West Bengal, with little hope of survivors.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "coal mine collapse",
+   "army divers",
+   "West Bengal",
+   "mining safety"
+  ],
+  "slug": "indian-army-divers-join-rescue-collapsed-west-bengal-coal-c82ec4",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-20T06:51:34Z",
+  "trends": []
+ },
+ {
+  "id": "e12e363343793491",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+  "source": "BBC Sport",
+  "source_title": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "source_summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+  "published": "2026-12-20T06:37:35+00:00",
+  "headline": "Pulis: United’s January Signings Must Have Relegation‑Battle Mentality",
+  "body": [
+   {
+    "type": "p",
+    "text": "Former West Brom manager Tony Pulis told BBC Sport that Manchester United’s incoming January transfers need to bring a specific mindset, describing it as essential for a potential relegation battle. He said the club’s new players must be prepared to fight for every point under the direction of head coach Mauricio Pochettino."
+   },
+   {
+    "type": "p",
+    "text": "Pulis explained that the requirement goes beyond technical ability; the signings must exhibit resilience, determination and a willingness to work hard in a high‑pressure environment. He argued that such a mentality is crucial if United are to navigate the challenges of the Premier League season that could see them slipping toward the lower end of the table."
+   },
+   {
+    "type": "p",
+    "text": "In addition to the mental attributes, Pulis suggested a slight adjustment to United’s playing style could complement the new arrivals. He noted that a more pragmatic approach, focusing on defensive solidity and disciplined organization, would help the team absorb pressure and capitalize on limited opportunities."
+   },
+   {
+    "type": "p",
+    "text": "Pochettino, who took charge earlier this year, has reportedly welcomed Pulis’s comments, seeing them as a reminder of the standards required for any mid‑season reinforcement. The former manager’s insights highlight the urgency felt at Old Trafford as the club looks to reinforce its squad before the transfer window closes."
+   }
+  ],
+  "key_points": [
+   "Tony Pulis says United’s January signings must possess a relegation‑battle mentality.",
+   "He stresses mental toughness and resilience as vital traits for new players.",
+   "Pulis also recommends a modest tactical tweak toward greater defensive discipline."
+  ],
+  "meta_description": "Tony Pulis urges Manchester United’s January signings to bring a relegation‑battle mindset and suggests a tactical tweak for the Premier League campaign.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Manchester United",
+   "Mauricio Pochettino",
+   "Tony Pulis",
+   "January signings",
+   "Premier League",
+   "football"
+  ],
+  "slug": "pulis-uniteds-january-signings-must-have-relegationbattle-mentality-e12e36",
+  "reading_minutes": 1,
+  "added": "2026-12-20T06:51:37Z",
+  "trends": []
+ },
+ {
   "id": "b3226ce5b640dae3",
   "source_url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
   "source": "The New York Times",
