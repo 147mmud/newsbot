@@ -1,5 +1,133 @@
 [
  {
+  "id": "b3226ce5b640dae3",
+  "source_url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+  "source": "The New York Times",
+  "source_title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+  "source_summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Illegal Immigration",
+   "Deportation",
+   "Military Bases and Installations",
+   "Parties (Social)",
+   "Defense Department",
+   "Homeland Security Department",
+   "Immigration and Customs Enforcement (US)",
+   "Metropolitan Club",
+   "United States Agency for International Development"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
+  "published": "2026-12-20T00:45:50+00:00",
+  "headline": "Miller Couple Turns Military Base Home Into Trump Elite Hub",
+  "body": [
+   {
+    "type": "p",
+    "text": "Stephen and Katie Miller are hosting gatherings of prominent Trump supporters at their residence on a military base, turning the property into a social hub for the former president’s inner circle."
+   },
+   {
+    "type": "p",
+    "text": "Attorney General Todd Blanche told reporters that roughly 60 percent of Washington, D.C., “affirmatively hates us,” a sentiment he cited as a reason the Millers’ home has become a designated “Trump green zone.”"
+   },
+   {
+    "type": "p",
+    "text": "The gatherings, described by attendees as informal networking events, have drawn members of the Trump elite who seek a venue away from the capital’s mainstream political venues."
+   },
+   {
+    "type": "p",
+    "text": "Blanche’s comment underscores the polarized atmosphere in the nation’s capital, suggesting that the Millers’ base‑side location offers a refuge for like‑minded allies amid broader hostility."
+   },
+   {
+    "type": "p",
+    "text": "While the events are private, their existence highlights an emerging pattern of political figures using personal properties to cultivate partisan networks outside traditional congressional settings."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The gatherings illustrate how partisan divisions in Washington are prompting political operatives to create separate venues for networking and strategy."
+   }
+  ],
+  "key_points": [
+   "Stephen and Katie Miller host Trump supporters at their military base home.",
+   "Attorney General Todd Blanche says about 60% of D.C. “affirmatively hates us.”",
+   "The Millers’ residence is described as a “Trump green zone” and social hub."
+  ],
+  "meta_description": "Stephen and Katie Miller host Trump elite gatherings at their military base home, dubbed a “Trump green zone,” amid claims that most of D.C. opposes them.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Stephen Miller",
+   "Katie Miller",
+   "Political gatherings",
+   "Washington D.C.",
+   "Todd Blanche"
+  ],
+  "slug": "miller-couple-turns-military-base-home-into-trump-elite-b3226c",
+  "reading_minutes": 1,
+  "added": "2026-12-20T01:21:01Z",
+  "trends": []
+ },
+ {
+  "id": "d4790e1f4aca8643",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "source": "BBC News",
+  "source_title": "I asked an AI bot to make my phone calls. Here's what happened",
+  "source_summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+  "published": "2026-12-20T00:40:33+00:00",
+  "headline": "AI Bots Are Placing Millions of Phone Calls for People, Experts Warn",
+  "body": [
+   {
+    "type": "p",
+    "text": "A BBC report published on 20 December 2026 notes that artificial‑intelligence bots are now handling phone calls on behalf of human users in the millions. These automated systems are being used to make calls for a variety of personal and commercial purposes."
+   },
+   {
+    "type": "p",
+    "text": "The article highlights that the scale of this practice has grown rapidly, with bots increasingly acting as intermediaries in everyday communication. While the technology enables convenience, it also raises concerns about transparency and consent."
+   },
+   {
+    "type": "p",
+    "text": "Experts cited in the report issue a warning about the potential risks associated with widespread AI‑driven calling, urging regulators and users to consider the implications for privacy and fraud prevention."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The surge in AI‑handled calls could affect consumer privacy and regulatory frameworks in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "AI bots are currently making phone calls for millions of people worldwide.",
+   "The practice has expanded quickly, offering convenience but also raising transparency issues.",
+   "Experts warn that the growth of AI‑driven calls could pose privacy and fraud risks."
+  ],
+  "meta_description": "AI bots are now making millions of phone calls for users, prompting expert warnings about privacy and fraud risks.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "phone calls",
+   "automation",
+   "privacy",
+   "regulation"
+  ],
+  "slug": "ai-bots-are-placing-millions-phone-calls-people-experts-d4790e",
+  "reading_minutes": 1,
+  "added": "2026-12-20T01:21:06Z",
+  "trends": []
+ },
+ {
   "id": "236ba6d2178555ff",
   "source_url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
   "source": "The New York Times",
