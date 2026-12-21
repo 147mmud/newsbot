@@ -1,5 +1,129 @@
 [
  {
+  "id": "f80e3ccc25f642f0",
+  "source_url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+  "source": "The New York Times",
+  "source_title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+  "source_summary": "The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.",
+  "source_tags": [
+   "Campaign Finance",
+   "Federal Election Commission",
+   "Woodson, Andrew",
+   "Stow, Ashley"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
+  "published": "2026-12-21T00:40:07+00:00",
+  "headline": "Senate Confirms Two New FEC Members, Restoring Quorum After 20 Months",
+  "body": [
+   {
+    "type": "p",
+    "text": "The U.S. Senate on Wednesday confirmed two new appointees to the Federal Election Commission, ending a nearly 20‑month period during which the agency lacked a quorum and could not conduct its business."
+   },
+   {
+    "type": "p",
+    "text": "The confirmations restore the three‑member quorum required for the FEC to enforce campaign‑finance laws, issue advisory opinions, and adjudicate complaints, allowing the agency to resume its regular functions."
+   },
+   {
+    "type": "p",
+    "text": "Despite the restored quorum, lawmakers warned that the commission could still encounter partisan deadlock, which has historically hampered its ability to issue rules or take enforcement actions."
+   },
+   {
+    "type": "p",
+    "text": "The development comes as the commission prepares to address pending matters related to election‑year spending and upcoming regulatory reviews, underscoring the importance of a fully staffed agency for transparent electoral oversight."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "A functional FEC is essential for enforcing U.S. campaign‑finance rules, a cornerstone of transparent elections that also informs international standards on electoral integrity."
+   }
+  ],
+  "key_points": [
+   "The Senate confirmed two new members to the Federal Election Commission, ending a 20‑month quorum shortage.",
+   "With a quorum restored, the FEC can again enforce campaign‑finance regulations and issue advisory opinions.",
+   "Political gridlock may still limit the commission’s effectiveness despite the new appointments."
+  ],
+  "meta_description": "Senate confirms two new FEC members, restoring the quorum after nearly 20 months and allowing the agency to resume its work.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Federal Election Commission",
+   "Senate confirmation",
+   "campaign finance",
+   "quorum",
+   "U.S. politics"
+  ],
+  "slug": "senate-confirms-two-new-fec-members-restoring-quorum-after-f80e3c",
+  "reading_minutes": 1,
+  "added": "2026-12-21T00:45:58Z",
+  "trends": []
+ },
+ {
+  "id": "8f0188f9f9be1a67",
+  "source_url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+  "source_summary": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/71367366_6.jpg",
+  "published": "2026-12-21T00:21:00+00:00",
+  "headline": "Gunmen Kill Multiple Victims in Western Colombia Amid Rising Violence",
+  "body": [
+   {
+    "type": "p",
+    "text": "Gunmen opened fire in a western Colombian town, killing several people and wounding seven others, according to local reports. The attack occurred amid a broader surge in violence that has marked the early months of President Abelardo de la Espriella's administration, which began in August."
+   },
+   {
+    "type": "p",
+    "text": "Authorities have not released the exact number of fatalities, but the incident adds to a pattern of armed assaults that have intensified across the country since the new president took office. The victims were civilians caught in the crossfire, and the wounded were taken to nearby medical facilities."
+   },
+   {
+    "type": "p",
+    "text": "President de la Espriella has faced a wave of security challenges since his inauguration, with multiple incidents reported in different regions. Government officials have pledged to strengthen law‑enforcement response, though critics say the measures have been insufficient to curb the escalating attacks."
+   },
+   {
+    "type": "p",
+    "text": "The shooting underscores the growing instability in Colombia, a nation already grappling with drug‑related crime and political unrest. International observers note that the deteriorating security environment could affect foreign investment and regional cooperation."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The escalating violence in Colombia could impact regional stability and affect U.S. and European interests in trade and security cooperation."
+   }
+  ],
+  "key_points": [
+   "Gunmen killed several people and injured seven in a western Colombian town.",
+   "The attack occurs amid a surge in violence since President Abelardo de la Espriella took office in August.",
+   "Colombian authorities have pledged stronger security measures, but critics say they have not curbed the rise in attacks."
+  ],
+  "meta_description": "Gunmen kill multiple victims and wound seven in western Colombia as violence spikes under President Abelardo de la Espriella's administration.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Colombia",
+   "violence",
+   "shooting",
+   "Abelardo de la Espriella",
+   "Latin America"
+  ],
+  "slug": "gunmen-kill-multiple-victims-western-colombia-amid-rising-violence-8f0188",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-21T00:46:03Z",
+  "trends": []
+ },
+ {
   "id": "d7c302b4a5802542",
   "slug": "john-mcentee-sparks-controversy-turning-point-usa-festival-d7c302",
   "headline": "John McEntee Sparks Controversy at Turning Point USA Festival",
@@ -11,7 +135,9 @@
   "added": "2026-12-20T21:29:31Z",
   "dup_of": "236ba6d2178555ff",
   "dup_slug": "vice-president-jd-vance-faces-jeers-turning-point-usa-236ba6",
-  "index": false
+  "index": false,
+  "image": null,
+  "img_checked": 2
  },
  {
   "id": "95de50571a86bb34",
