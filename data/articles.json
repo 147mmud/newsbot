@@ -1,5 +1,140 @@
 [
  {
+  "id": "73718ec6f837737c",
+  "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "source": "The Verge",
+  "source_title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "source_summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+  "source_tags": [
+   "AI",
+   "News",
+   "Nvidia",
+   "Policy",
+   "Politics",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-21T23:05:26+00:00",
+  "headline": "Congress Sends Three Chip Export Bills to President Trump After Nvidia Scandal",
+  "body": [
+   {
+    "type": "p",
+    "text": "In the final weeks of 2026, the U.S. House of Representatives voted unanimously, 331-0, to forward a package of three chip export control bills to President Donald Trump. The legislation package, approved on Monday, reflects a bipartisan response to a recent security scandal involving Nvidia."
+   },
+   {
+    "type": "p",
+    "text": "The bill bundle includes the AI OVERWATCH Act, the MATCH Act, and a third measure referred to simply as the Chip Act. All three proposals aim to tighten controls on the export of advanced semiconductor technology amid concerns raised by the Nvidia incident."
+   },
+   {
+    "type": "p",
+    "text": "Lawmakers described the unanimous vote as a rare show of unity, emphasizing the urgency of safeguarding critical chip technology from potential misuse. The bills now await the president’s signature, signaling a possible shift in U.S. policy toward stricter export regulations for high‑performance chips."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The legislation could reshape how American semiconductor firms, including AI leaders, ship advanced chips abroad, affecting global tech supply chains."
+   }
+  ],
+  "key_points": [
+   "The House approved three chip export control bills with a 331-0 vote.",
+   "The package, including the AI OVERWATCH Act and MATCH Act, targets export security after a Nvidia scandal.",
+   "President Donald Trump now has the bills on his desk for potential signature."
+  ],
+  "meta_description": "Congress unanimously passed three chip export control bills after a Nvidia security scandal, now awaiting President Trump's approval.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Nvidia",
+   "chip exports",
+   "Congress",
+   "AI legislation",
+   "export controls"
+  ],
+  "slug": "congress-sends-three-chip-export-bills-president-trump-after-73718e",
+  "reading_minutes": 1,
+  "added": "2026-12-21T23:11:25Z",
+  "trends": []
+ },
+ {
+  "id": "79fb69fc230bad23",
+  "source_url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+  "source": "The New York Times",
+  "source_title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+  "source_summary": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+  "source_tags": [
+   "Artificial Intelligence",
+   "Computer Chips",
+   "United States Politics and Government",
+   "Law and Legislation",
+   "Regulation and Deregulation of Industry",
+   "International Trade and World Market",
+   "Nvidia Security Controversy",
+   "Trump, Donald J",
+   "Huang, Jen-Hsun",
+   "House of Representatives"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
+  "published": "2026-12-21T23:01:35+00:00",
+  "headline": "House Unanimously Votes to Tighten Chip Export Restrictions",
+  "body": [
+   {
+    "type": "p",
+    "text": "On Thursday, the U.S. House of Representatives approved a 331‑0 resolution to strengthen export controls on advanced semiconductors. The measure, passed without dissent, signals a unified congressional stance on tightening the flow of chip technology abroad."
+   },
+   {
+    "type": "p",
+    "text": "Lawmakers expressed growing alarm that Chinese companies have been able to sidestep existing U.S. restrictions to obtain the high‑performance chips needed for training artificial‑intelligence models. The vote reflects concerns that current controls are insufficient to prevent the transfer of critical components to foreign AI developers."
+   },
+   {
+    "type": "p",
+    "text": "The resolution calls for stricter licensing requirements and expanded enforcement mechanisms aimed at closing loopholes that have allowed Chinese firms to acquire U.S.‑origin chips through indirect channels. Sponsors of the bill said the action is intended to protect national security and preserve the United States’ technological edge."
+   },
+   {
+    "type": "p",
+    "text": "While the House acted unanimously, the text does not specify immediate implementation steps or the timeline for new regulations. Industry observers note that the move could reshape global supply chains for semiconductor equipment and affect companies that rely on Chinese markets."
+   },
+   {
+    "type": "p",
+    "text": "The decision arrives amid broader geopolitical tensions over technology and trade, underscoring Congress’s resolve to confront perceived threats to U.S. leadership in AI and advanced manufacturing."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Limiting chip exports aims to curb Chinese access to AI‑training hardware, affecting global tech competition and supply chains."
+   }
+  ],
+  "key_points": [
+   "The House voted 331‑0 to tighten export restrictions on advanced chips.",
+   "Congress is concerned Chinese firms are bypassing U.S. controls to fuel AI development.",
+   "The resolution seeks stricter licensing and enforcement to close existing loopholes."
+  ],
+  "meta_description": "The U.S. House unanimously approved tighter chip export controls to stop Chinese firms from bypassing restrictions for AI training.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "chip export",
+   "China",
+   "AI",
+   "Congress",
+   "semiconductor",
+   "trade"
+  ],
+  "slug": "house-unanimously-votes-tighten-chip-export-restrictions-79fb69",
+  "reading_minutes": 1,
+  "added": "2026-12-21T23:11:29Z",
+  "trends": []
+ },
+ {
   "id": "2b1588654a36013c",
   "source_url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
   "source": "The New York Times",
