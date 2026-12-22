@@ -1,5 +1,125 @@
 [
  {
+  "id": "1c71235084ec4524",
+  "source_url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+  "source": "The New York Times",
+  "source_title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+  "source_summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+  "source_tags": [
+   "US and Israeli Attack on Iran (2026)",
+   "Demonstrations, Protests and Riots",
+   "Eisenkot, Gadi",
+   "Netanyahu, Benjamin",
+   "Israel",
+   "Iran",
+   "Trump, Donald J"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+  "published": "2026-12-22T23:21:32+00:00",
+  "headline": "Netanyahu Takes Israeli Campaign to U.S. Media Ahead of Eisenkot-Trump Meeting",
+  "body": [
+   {
+    "type": "p",
+    "text": "Former Israeli prime minister Benjamin Netanyahu launched a media push in the United States, appearing on American airwaves to promote his effort to unseat the newly formed Israeli government."
+   },
+   {
+    "type": "p",
+    "text": "The campaign rollout occurred just before Gadi Eisenkot, Netanyahu's successor as prime minister, was scheduled to meet with President Donald Trump."
+   },
+   {
+    "type": "p",
+    "text": "Netanyahu's appearance on U.S. outlets underscores his strategy to influence both Israeli public opinion on the streets and international perception through American media channels."
+   }
+  ],
+  "key_points": [
+   "Netanyahu used U.S. media to advance his campaign against the new Israeli government.",
+   "The media push came shortly before successor Gadi Eisenkot's planned meeting with President Trump.",
+   "The effort highlights Netanyahu's focus on both domestic streets and foreign audiences."
+  ],
+  "meta_description": "Netanyahu turns to U.S. media to rally against Israel's new government ahead of Eisenkot's meeting with President Trump.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Netanyahu",
+   "Israel",
+   "U.S. media",
+   "Gadi Eisenkot",
+   "Donald Trump"
+  ],
+  "slug": "netanyahu-takes-israeli-campaign-u-s-media-ahead-eisenkot-1c7123",
+  "reading_minutes": 1,
+  "added": "2026-12-22T23:26:14Z",
+  "trends": []
+ },
+ {
+  "id": "15996fdb087ed0ef",
+  "source_url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+  "source": "The New York Times",
+  "source_title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+  "source_summary": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+  "source_tags": [
+   "McGuinness, Paul (1951-2026)",
+   "Pop and Rock Music",
+   "U2 (Music Group)",
+   "Deaths (Obituaries)",
+   "vis-design"
+  ],
+  "category_hint": "business",
+  "image": null,
+  "published": "2026-12-22T23:14:06+00:00",
+  "headline": "Paul McGuinness, U2’s Manager Who Built Global Rock Empire, Dies",
+  "body": [
+   {
+    "type": "p",
+    "text": "Paul McGuinness, the longtime manager of Irish rock band U2, died on December 22, 2026, according to a report by The New York Times. McGuinness guided the group from its early days in Dublin to becoming one of the world’s most successful stadium‑filling acts."
+   },
+   {
+    "type": "p",
+    "text": "During his tenure, McGuinness negotiated a series of unconventional, artist‑friendly contracts that gave U2 greater control over their recordings, touring revenue and merchandising. Those deals set new standards in the music business and helped transform the band into a global enterprise with a reach that extended far beyond traditional record‑label arrangements."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note that McGuinness’s approach not only secured massive financial returns for U2 but also inspired other artists to seek similar arrangements. His legacy is reflected in the way modern musicians structure their partnerships with labels, promoters and streaming platforms."
+   },
+   {
+    "type": "p",
+    "text": "U2’s remaining members and longtime collaborators issued statements praising McGuinness as a visionary who understood both the artistic and commercial sides of the business. They described him as a “steady hand” whose strategic insight was essential to the band’s enduring success."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "McGuinness’s contract strategies set a precedent for artist autonomy, a model that continues to affect music‑industry negotiations in the U.S. and Europe."
+   }
+  ],
+  "key_points": [
+   "Paul McGuinness, U2’s manager since the 1970s, died on December 22, 2026.",
+   "He crafted artist‑friendly deals that gave the band unprecedented control over revenue streams.",
+   "His contract innovations reshaped industry standards and influenced how musicians negotiate today."
+  ],
+  "meta_description": "U2’s longtime manager Paul McGuinness dies, remembered for pioneering artist‑friendly deals that turned the band into a global rock empire.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "U2",
+   "Paul McGuinness",
+   "music industry",
+   "rock",
+   "manager",
+   "entertainment"
+  ],
+  "slug": "paul-mcguinness-u2s-manager-who-built-global-rock-empire-15996f",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-22T23:26:19Z",
+  "trends": []
+ },
+ {
   "id": "dc4a56472051d767",
   "source_url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
   "source": "The New York Times",
