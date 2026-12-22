@@ -1,5 +1,124 @@
 [
  {
+  "id": "c9512424b11b80e2",
+  "source_url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+  "source": "The New York Times",
+  "source_title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+  "source_summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+  "source_tags": [
+   "US and Israeli Attack on Iran (2026)",
+   "Defense and Military Forces",
+   "Islamic Revolutionary Guards Corps",
+   "Khamenei, Mojtaba (1969- )",
+   "Iran"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
+  "published": "2026-12-22T03:33:19+00:00",
+  "headline": "Iranian Military Redirects Oil Wealth to Build War Arsenal",
+  "body": [
+   {
+    "type": "p",
+    "text": "An analysis of Iran’s public finances shows that the country’s armed forces have systematically appropriated oil revenues to fund a growing weapons program. The study, published by the New York Times on Dec. 22, 2026, traces how generations of military leaders have diverted the nation’s oil wealth into an arsenal designed to secure their own survival."
+   },
+   {
+    "type": "p",
+    "text": "The report details a pattern of spending that prioritizes weapons procurement, research and development, and the maintenance of a large standing force, while ordinary Iranians bear the economic burden. Household incomes have been squeezed as oil-derived funds are channeled away from public services and infrastructure."
+   },
+   {
+    "type": "p",
+    "text": "According to the analysis, the military’s control over oil income has created a self‑sustaining war machine, insulating senior generals from political accountability. The authors argue that this financial strategy ensures the armed forces can operate independently of civilian oversight."
+   },
+   {
+    "type": "p",
+    "text": "The findings come amid ongoing regional tensions and highlight the domestic cost of Iran’s defense priorities. While the article does not provide specific figures, it emphasizes that the ordinary population is financing the military’s expansive capabilities through reduced public spending and higher living costs."
+   }
+  ],
+  "key_points": [
+   "Iran’s military has redirected oil revenues to fund a large weapons arsenal.",
+   "Generational spending patterns have insulated senior generals from civilian control.",
+   "Ordinary Iranians face economic strain as public funds are diverted to defense."
+  ],
+  "meta_description": "Analysis reveals Iran's military has seized oil wealth to build a war machine, leaving ordinary citizens to bear the economic cost.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Iran",
+   "military spending",
+   "oil revenue",
+   "defense budget",
+   "economy"
+  ],
+  "slug": "iranian-military-redirects-oil-wealth-build-war-arsenal-c95124",
+  "reading_minutes": 1,
+  "added": "2026-12-22T04:03:32Z",
+  "trends": []
+ },
+ {
+  "id": "b09918d89a4d6358",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+  "source": "BBC News",
+  "source_title": "US passes bill to ban prediction market bets on death and war",
+  "source_summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+  "published": "2026-12-22T02:55:57+00:00",
+  "headline": "US Congress Passes Bill Banning Death and War Prediction Bets",
+  "body": [
+   {
+    "type": "p",
+    "text": "The United States Congress has approved legislation that prohibits prediction market platforms from offering bets tied to outcomes involving death or armed conflict. The bill, passed this week, marks a new regulatory step aimed at curbing controversial wagering activities."
+   },
+   {
+    "type": "p",
+    "text": "The measure targets online prediction markets that allow users to place wagers on future events, specifically banning contracts that would profit from the occurrence of fatalities or war-related developments. Lawmakers cited growing concerns over the ethical implications of such bets."
+   },
+   {
+    "type": "p",
+    "text": "The legislative action follows heightened scrutiny of prediction platforms after reports emerged that participants had successfully cashed in on bets linked to contentious subjects. Critics argue that allowing wagers on human tragedy normalizes a disturbing market dynamic."
+   },
+   {
+    "type": "p",
+    "text": "Supporters of the bill argue that the ban aligns with broader efforts to protect public sensibilities and prevent the monetization of suffering. They contend that the new rules will deter platforms from facilitating such wagers and reinforce societal standards."
+   },
+   {
+    "type": "p",
+    "text": "Industry observers note that the ban may prompt prediction market operators to reassess their product offerings and compliance frameworks. The move also signals a willingness by U.S. policymakers to intervene in emerging digital gambling sectors."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The ban reflects growing regulatory attention to digital gambling and may influence similar measures in Europe, where prediction markets also operate."
+   }
+  ],
+  "key_points": [
+   "U.S. Congress passed a bill banning prediction market bets on death and war.",
+   "The legislation responds to scrutiny after users profited from controversial wagers.",
+   "The ban aims to prevent monetization of human tragedy and reshape market practices."
+  ],
+  "meta_description": "U.S. lawmakers approve a bill banning prediction market bets on death and war amid rising scrutiny of controversial wagering.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "prediction markets",
+   "legislation",
+   "gambling",
+   "war",
+   "death",
+   "US Congress"
+  ],
+  "slug": "us-congress-passes-bill-banning-death-war-prediction-bets-b09918",
+  "reading_minutes": 1,
+  "added": "2026-12-22T04:03:36Z",
+  "trends": []
+ },
+ {
   "id": "73718ec6f837737c",
   "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
   "source": "The Verge",
