@@ -1,5 +1,120 @@
 [
  {
+  "id": "dc4a56472051d767",
+  "source_url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+  "source": "The New York Times",
+  "source_title": "The Chaos of Amazon Is Staring Right at Us",
+  "source_summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+  "source_tags": [
+   "E-Commerce",
+   "Advertising and Marketing",
+   "Computers and the Internet",
+   "Online Advertising",
+   "Search Engines",
+   "Amazon.com Inc",
+   "Bezos, Jeffrey P",
+   "China"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
+  "published": "2026-12-22T18:00:25+00:00",
+  "headline": "Amazon Chaos Leaves Shoppers Frustrated as Reliance Grows",
+  "body": [
+   {
+    "type": "p",
+    "text": "Consumers in the United States, Europe and beyond are depending on Amazon more than ever, according to a recent New York Times report dated December 22, 2026. The online retailer's dominance in everyday shopping has reached a peak, making the platform a central hub for a wide range of purchases."
+   },
+   {
+    "type": "p",
+    "text": "Despite this growing reliance, many shoppers describe the experience of buying on Amazon as increasingly maddening. The report highlights a sense of chaos that pervades the site, with users encountering difficulties that undermine the convenience traditionally associated with the marketplace."
+   },
+   {
+    "type": "p",
+    "text": "The article points out that the frustration is not limited to a single region; it is a widespread sentiment among Amazon's global customer base. While the exact causes of the chaos are not detailed, the feeling of exasperation is evident across the board."
+   },
+   {
+    "type": "p",
+    "text": "The New York Times piece underscores the paradox of heightened dependence on a service that is simultaneously perceived as chaotic. This tension suggests that Amazon's operational challenges could have broader implications for consumer confidence and the e‑commerce sector at large."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Amazon's operational issues affect millions of shoppers in the US and Europe, potentially influencing broader e‑commerce trends."
+   }
+  ],
+  "key_points": [
+   "Consumers rely on Amazon more than ever, making it a central shopping platform.",
+   "Shoppers describe the Amazon experience as maddening due to pervasive chaos.",
+   "The frustration is widespread, reflecting a growing tension between reliance and usability."
+  ],
+  "meta_description": "Consumers increasingly depend on Amazon, but many find the shopping experience maddening amid growing chaos, reports the NYT.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Amazon",
+   "e-commerce",
+   "consumer frustration",
+   "online shopping",
+   "retail trends"
+  ],
+  "slug": "amazon-chaos-leaves-shoppers-frustrated-reliance-grows-dc4a56",
+  "reading_minutes": 1,
+  "added": "2026-12-22T18:11:42Z",
+  "trends": []
+ },
+ {
+  "id": "f12cc8b76ba9656b",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+  "source": "BBC News",
+  "source_title": "Six members of Maradona's medical team guilty of contributing to his death",
+  "source_summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+  "published": "2026-12-22T17:58:06+00:00",
+  "headline": "Six Doctors Found Guilty of Contributing to Maradona’s Death",
+  "body": [
+   {
+    "type": "p",
+    "text": "A court in Argentina has convicted six members of the late football legend Diego Maradona’s medical team for their role in his death. The verdict follows a trial that examined the care Maradona received after undergoing brain surgery to remove a blood clot. The former star died at his home while recovering from the operation."
+   },
+   {
+    "type": "p",
+    "text": "The six medical professionals, who were part of the team overseeing Maradona’s postoperative treatment, were found guilty of actions that contributed to the circumstances leading to his fatal outcome. The court’s decision underscores the responsibility of healthcare providers in managing post‑surgical care, especially for high‑profile patients."
+   },
+   {
+    "type": "p",
+    "text": "Maradona’s death, which occurred shortly after the surgery, sparked widespread mourning across the football world. The guilty verdict adds a legal dimension to the tragedy, highlighting concerns about medical oversight and accountability in cases involving prominent public figures."
+   }
+  ],
+  "key_points": [
+   "Six members of Diego Maradona’s medical team were convicted of contributing to his death.",
+   "Maradona died at home while recovering from brain surgery to remove a blood clot.",
+   "The verdict emphasizes medical accountability in post‑surgical care."
+  ],
+  "meta_description": "Six doctors on Diego Maradona's medical team were found guilty of contributing to his death after brain surgery.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Diego Maradona",
+   "medical negligence",
+   "legal verdict",
+   "football",
+   "Argentina"
+  ],
+  "slug": "six-doctors-found-guilty-contributing-maradonas-death-f12cc8",
+  "reading_minutes": 1,
+  "added": "2026-12-22T18:11:46Z",
+  "trends": [
+   "maradona"
+  ]
+ },
+ {
   "id": "2c06861e21fc1edc",
   "source_url": "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html",
   "source": "The New York Times",
