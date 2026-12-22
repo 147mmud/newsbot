@@ -1,5 +1,149 @@
 [
  {
+  "id": "2c06861e21fc1edc",
+  "source_url": "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html",
+  "source": "The New York Times",
+  "source_title": "Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week",
+  "source_summary": "Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.",
+  "source_tags": [
+   "Weather",
+   "Rain",
+   "Floods",
+   "Snow and Snowstorms",
+   "Christmas",
+   "Cold and Cold Spells",
+   "Delays (Transportation)",
+   "Coastal Areas",
+   "United States"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21WEA-holidayforecast-gcfq/21WEA-holidayforecast-gcfq-mediumSquareAt3X.jpg",
+  "published": "2026-12-22T11:25:24+00:00",
+  "headline": "Snow and Rain Threaten Christmas Travel Across U.S. This Week",
+  "body": [
+   {
+    "type": "p",
+    "text": "A mix of snow and rain is set to impact holiday travel for millions of Americans as Christmas week begins, according to the latest weather outlook. The Pacific Northwest will see the first wave of precipitation, bringing slippery roads and potential flight delays in cities such as Seattle and Portland."
+   },
+   {
+    "type": "p",
+    "text": "Meteorologists warn that the wet conditions could spread eastward, with an additional storm system expected to affect the East Coast later in the week. Travelers heading to major hubs like New York, Boston and Washington, D.C. may encounter slower airport operations and congested highways as the storm moves inland."
+   },
+   {
+    "type": "p",
+    "text": "Transportation officials are urging passengers to monitor updates from airlines and road agencies, and to consider flexible travel plans. Some airlines have already begun adjusting schedules, while state departments of transportation are deploying extra crews to clear snow and manage traffic flow."
+   },
+   {
+    "type": "p",
+    "text": "The timing coincides with the peak holiday travel period, when families traditionally journey to reunite for Christmas celebrations. The combined effect of weather disruptions on both coasts could strain travel infrastructure and increase the risk of missed connections or delayed arrivals."
+   },
+   {
+    "type": "p",
+    "text": "Travel experts advise travelers to allow extra time for departures, keep an eye on real‑time weather alerts, and stay in contact with carriers for the latest information as the storms develop throughout the week."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Holiday travel is a major economic and social event in the U.S. and Europe, and weather‑related delays can affect millions of passengers and logistics chains."
+   }
+  ],
+  "key_points": [
+   "Snow and rain are forecast for the Pacific Northwest at the start of Christmas week.",
+   "An additional storm may bring travel delays to the East Coast later in the week.",
+   "Airlines and road agencies are urging travelers to monitor conditions and plan for possible disruptions."
+  ],
+  "meta_description": "Snow and rain threaten to disrupt Christmas travel across the U.S., with storms hitting the Pacific Northwest and East Coast this week.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "travel",
+   "weather",
+   "Christmas",
+   "United States",
+   "Pacific Northwest",
+   "East Coast"
+  ],
+  "slug": "snow-rain-threaten-christmas-travel-across-u-s-this-2c0686",
+  "reading_minutes": 1,
+  "added": "2026-12-22T11:27:03Z",
+  "trends": [
+   "denver weather"
+  ]
+ },
+ {
+  "id": "f4f87b9e1a4f15fa",
+  "source_url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+  "source": "The Guardian",
+  "source_title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+  "source_summary": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave” elections handed control of Congress – and many state legislative houses – to Democrats ? “I don’t have the words to adequately convey the size of my ‘yes’,” the 53-year-old cable news host, prolific book author, podcaster and documentary producer told the Guardian in a recent interview.",
+  "source_tags": [
+   "Rachel Maddow",
+   "MS Now",
+   "Donald Trump",
+   "Trump administration",
+   "TV news",
+   "Business",
+   "US television industry",
+   "Media",
+   "US politics",
+   "US news"
+  ],
+  "category_hint": "politics",
+  "image": "https://i.guim.co.uk/img/media/6bdef8a0be447f24d319202a2e4c797efe38c9eb/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=516782399c864499290030da0c92b774",
+  "published": "2026-12-22T11:00:02+00:00",
+  "headline": "Rachel Maddow Optimistic After Democratic Wins, Calls Trump Lame Duck",
+  "body": [
+   {
+    "type": "p",
+    "text": "Veteran broadcaster Rachel Maddow told The Guardian she feels a strong sense of optimism about the United States after the November elections, which gave Democrats control of Congress and a majority of state legislative chambers. The 53‑year‑old host said she cannot fully express the magnitude of her \"yes\" to the results."
+   },
+   {
+    "type": "p",
+    "text": "Maddow, who also hosts the MSNBC program \"Maddow Now,\" highlighted that the incoming lame‑duck period for former President Donald Trump will be a pivotal moment for the country and for her own work. She described Trump’s remaining time in office as \"critical\" for shaping the political landscape."
+   },
+   {
+    "type": "p",
+    "text": "In the interview, Maddow mentioned she continues to field fan questions through Q&A sessions despite dealing with a bad back, and she remains focused on long‑term goals, looking ahead to 2027 with confidence. She added that she remains \"fundamentally bored\" by Trump, indicating a lack of personal intrigue in his actions."
+   },
+   {
+    "type": "p",
+    "text": "The broadcaster’s upbeat outlook reflects a broader sentiment among Democrats who view the recent electoral gains as a mandate for policy initiatives. Maddow’s comments also underscore the media’s role in interpreting the transition period as a chance for substantive change."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The shift to Democratic control in Congress and many states could affect US policy directions that impact transatlantic partners."
+   }
+  ],
+  "key_points": [
+   "Rachel Maddow says the November Democratic victories give her a strong sense of optimism.",
+   "She calls Donald Trump's lame‑duck period a critical time for the nation and her reporting.",
+   "Despite a bad back, Maddow continues fan Q&A sessions and looks forward to 2027."
+  ],
+  "meta_description": "Rachel Maddow expresses optimism after Democratic wins, calling Trump's lame‑duck period critical, while noting her ongoing fan Q&As and back issues.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Rachel Maddow",
+   "Democratic victories",
+   "Trump",
+   "US elections",
+   "media commentary"
+  ],
+  "slug": "rachel-maddow-optimistic-after-democratic-wins-calls-trump-lame-f4f87b",
+  "reading_minutes": 1,
+  "added": "2026-12-22T11:27:07Z",
+  "trends": []
+ },
+ {
   "id": "c9512424b11b80e2",
   "source_url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
   "source": "The New York Times",
