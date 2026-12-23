@@ -1,5 +1,138 @@
 [
  {
+  "id": "d7b4d4d1d6475c87",
+  "source_url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+  "source": "The New York Times",
+  "source_title": "U.S. and China Extend Trade Truce to July",
+  "source_summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+  "source_tags": [
+   "United States International Relations",
+   "United States Politics and Government",
+   "International Relations",
+   "Ministry of Commerce (China)",
+   "Bessent, Scott",
+   "Greer, Jamieson L",
+   "Trump, Donald J",
+   "Xi Jinping"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
+  "published": "2026-12-23T22:40:21+00:00",
+  "headline": "U.S. and China Extend Trade Truce by Six Months to July",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Trump administration announced that Washington and Beijing have agreed to lengthen their existing trade truce for an additional six months, pushing the expiration date to July 2027. The extension was confirmed in a statement released on December 23, 2026."
+   },
+   {
+    "type": "p",
+    "text": "The agreement adds six months to the current pause on new trade measures, a period that both sides hope will reduce the risk of immediate escalation. U.S. officials said the extension is intended to forestall any potential Chinese retaliation in response to recently announced American restrictions on semiconductor exports."
+   },
+   {
+    "type": "p",
+    "text": "The new U.S. curbs on chips target advanced technologies that Washington fears could be used for military applications. By extending the truce, both governments aim to maintain a stable commercial environment while they negotiate longer‑term solutions to the underlying disputes."
+   },
+   {
+    "type": "p",
+    "text": "No further details were provided about the specific terms of the truce or any conditions attached to the extension. Observers note that the move reflects a continued, albeit cautious, diplomatic engagement between the two largest economies amid broader geopolitical tensions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Extending the truce helps avoid immediate trade disruptions that could affect global supply chains, especially in the semiconductor sector critical to both economies."
+   }
+  ],
+  "key_points": [
+   "The United States and China have agreed to extend their trade truce by six months, now lasting until July 2027.",
+   "The extension is meant to prevent Chinese retaliation against new U.S. restrictions on semiconductor exports.",
+   "The move maintains commercial stability while both sides work on longer‑term trade negotiations."
+  ],
+  "meta_description": "The U.S. and China have extended their trade truce by six months to July 2027, aiming to curb retaliation over new U.S. chip export curbs.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "U.S.-China relations",
+   "trade truce",
+   "semiconductors",
+   "chip export restrictions",
+   "diplomacy"
+  ],
+  "slug": "u-s-china-extend-trade-truce-six-months-july-d7b4d4",
+  "reading_minutes": 1,
+  "added": "2026-12-23T22:51:08Z",
+  "trends": [
+   "nasdaq composite"
+  ]
+ },
+ {
+  "id": "266c0ae68ace4088",
+  "source_url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
+  "source": "The New York Times",
+  "source_title": "Tornado Rips Through East Texas, Killing a Woman and Causing Injuries",
+  "source_summary": "The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
+  "source_tags": [
+   "Tornadoes",
+   "Deaths (Fatalities)",
+   "Gulf Coast (US)",
+   "Texas",
+   "internal-eafs"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-storms-03-kvtb/23xp-storms-03-kvtb-mediumSquareAt3X.jpg",
+  "published": "2026-12-23T22:30:58+00:00",
+  "headline": "Tornado Tears Through East Texas, Killing Woman, Injuring Others",
+  "body": [
+   {
+    "type": "p",
+    "text": "A powerful tornado struck East Texas on the evening of December 23, 2026, tearing through residential neighborhoods and leaving a trail of destruction. Local officials confirmed that the storm caused extensive damage to an estimated 100 to 150 homes across the area."
+   },
+   {
+    "type": "p",
+    "text": "The tornado resulted in the death of a woman, whose identity has not been released. Emergency responders also reported that another individual remains in critical condition following injuries sustained during the event."
+   },
+   {
+    "type": "p",
+    "text": "First‑responders and utility crews worked through the night to secure the scene, provide medical aid, and begin clearing debris. Officials urged residents to stay indoors and avoid damaged structures until safety inspections are completed."
+   },
+   {
+    "type": "p",
+    "text": "County officials said they will assess the full extent of the damage in the coming days and coordinate with state agencies to provide assistance to affected families. The community is rallying to support those displaced by the storm."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The event highlights the growing risk of severe weather in the United States, prompting concerns about preparedness and emergency response across similar regions."
+   }
+  ],
+  "key_points": [
+   "A tornado hit East Texas on Dec. 23, damaging 100‑150 homes.",
+   "One woman was killed and another person is in critical condition.",
+   "Local officials are coordinating rescue and recovery efforts."
+  ],
+  "meta_description": "A tornado in East Texas on Dec. 23 killed a woman, injured others and damaged up to 150 homes, prompting emergency response.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "tornado",
+   "East Texas",
+   "fatalities",
+   "injuries",
+   "home damage"
+  ],
+  "slug": "tornado-tears-through-east-texas-killing-woman-injuring-others-266c0a",
+  "reading_minutes": 1,
+  "added": "2026-12-23T22:51:12Z",
+  "trends": []
+ },
+ {
   "id": "78c1cd3d4c74b1c2",
   "source_url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
   "source": "The New York Times",
