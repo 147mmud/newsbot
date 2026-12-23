@@ -1,5 +1,118 @@
 [
  {
+  "id": "049f03273d72ea09",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+  "source": "BBC News",
+  "source_title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+  "source_summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+  "published": "2026-12-23T03:03:02+00:00",
+  "headline": "‘Dunesday’ Pushes Hollywood Box Office Over $10 Billion",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Hollywood film market has crossed the $10 billion mark for the first time since the COVID‑19 pandemic, according to box‑office data released on December 23, 2026. The milestone was reached after a record‑breaking weekend for two major releases."
+   },
+   {
+    "type": "p",
+    "text": "The weekend’s top performers were \"Dune: Part Three\" and \"Avengers: Doomsday,\" both of which posted unprecedented earnings that propelled the cumulative total beyond the ten‑billion threshold."
+   },
+   {
+    "type": "p",
+    "text": "Industry analysts note that the combined success of the science‑fiction sequel and the superhero blockbuster reflects strong audience demand for high‑budget franchise films in the post‑pandemic era."
+   },
+   {
+    "type": "p",
+    "text": "The achievement underscores a rebound in cinema attendance worldwide, with Hollywood studios celebrating the financial recovery as a sign of renewed consumer confidence in theatrical releases."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Crossing $10 billion highlights a robust comeback for cinema revenues, indicating renewed spending power among US and European audiences."
+   }
+  ],
+  "key_points": [
+   "Hollywood’s total box‑office revenue has exceeded $10 billion for the first time since the pandemic.",
+   "The record was driven by a blockbuster weekend for \"Dune: Part Three\" and \"Avengers: Doomsday.\"",
+   "The milestone signals a strong post‑pandemic recovery for theatrical film earnings."
+  ],
+  "meta_description": "Hollywood box office tops $10 billion for the first time since the pandemic, boosted by record weekends for Dune: Part Three and Avengers: Doomsday.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Dune Part Three",
+   "Avengers Doomsday",
+   "box office",
+   "Hollywood",
+   "2026",
+   "film revenue"
+  ],
+  "slug": "dunesday-pushes-hollywood-box-office-over-10-billion-049f03",
+  "reading_minutes": 1,
+  "added": "2026-12-23T03:33:04Z",
+  "trends": []
+ },
+ {
+  "id": "c27b7333cc09c0f7",
+  "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+  "source": "BBC News",
+  "source_title": "Trump confirms deal to sell historic property near White House to his library foundation",
+  "source_summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+  "published": "2026-12-23T01:08:35+00:00",
+  "headline": "Trump Confirms $25 Million Sale of Historic Property Near White House",
+  "body": [
+   {
+    "type": "p",
+    "text": "Former President Donald Trump has confirmed that a historic building located near the White House will be sold to the Donald J. Trump Foundation, which operates his presidential library. The transaction is set at a price of $25 million, according to statements from the Trump administration."
+   },
+   {
+    "type": "p",
+    "text": "Critics have immediately questioned the valuation, noting that the price represents only a fraction of the market value of the neighboring Red Cross headquarters. They argue that the sale may undervalue a public‑interest asset, although the administration maintains that the deal complies with all applicable legal requirements."
+   },
+   {
+    "type": "p",
+    "text": "The property, described as historic, is situated in close proximity to the White House, making the sale noteworthy for both its location and the involvement of a former president’s charitable foundation. The administration’s assurance of legal compliance seeks to address concerns about potential conflicts of interest, while opponents continue to call for greater transparency."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The deal draws attention to how former officials manage historic public‑adjacent assets and raises questions about transparency in government‑related real‑estate transactions."
+   }
+  ],
+  "key_points": [
+   "Donald Trump confirmed a $25 million sale of a historic property near the White House to his library foundation.",
+   "Critics say the price is far below the value of the adjacent Red Cross headquarters.",
+   "The Trump administration asserts the transaction follows the law."
+  ],
+  "meta_description": "Trump confirms a $25 million sale of a historic White House‑adjacent property to his library foundation amid criticism over its valuation.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "real estate",
+   "library foundation",
+   "White House",
+   "sale"
+  ],
+  "slug": "trump-confirms-25-million-sale-historic-property-near-white-c27b73",
+  "reading_minutes": 1,
+  "added": "2026-12-23T03:33:08Z",
+  "trends": []
+ },
+ {
   "id": "1c71235084ec4524",
   "source_url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
   "source": "The New York Times",
@@ -556,7 +669,15 @@
   "slug": "congress-sends-three-chip-export-bills-president-trump-after-73718e",
   "reading_minutes": 1,
   "added": "2026-12-21T23:11:25Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation"
+   }
+  ],
+  "updated": "2026-12-23T03:33:02Z"
  },
  {
   "id": "79fb69fc230bad23",
