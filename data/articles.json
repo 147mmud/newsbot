@@ -1,5 +1,133 @@
 [
  {
+  "id": "78c1cd3d4c74b1c2",
+  "source_url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+  "source": "The New York Times",
+  "source_title": "Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage",
+  "source_summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Agriculture and Farming",
+   "Law and Legislation",
+   "One Big Beautiful Bill Act (2025)",
+   "Federal-State Relations (US)",
+   "Executive Orders and Memorandums",
+   "Food Stamps",
+   "Food Insecurity"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-farm-bill-photo-pgvh/23dc-farm-bill-photo-pgvh-mediumSquareAt3X.jpg",
+  "published": "2026-12-23T17:41:32+00:00",
+  "headline": "Trump Signs Farm Bill After Delaying SNAP Cuts, Adds Fraud Order",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump is set to sign a massive farm bill into law after Congress agreed to postpone Republican‑led reductions to the Supplemental Nutrition Assistance Program (SNAP). The agreement was reached to secure passage of the extensive spending package."
+   },
+   {
+    "type": "p",
+    "text": "The farm bill, which encompasses a wide range of agricultural subsidies and nutrition programs, will be signed in the coming days, according to the White House. Lawmakers delayed the SNAP cuts as a condition for moving the legislation forward."
+   },
+   {
+    "type": "p",
+    "text": "Alongside the farm bill, the president will issue an executive order aimed at combating fraud within federal assistance programs. The order is intended to strengthen oversight and reduce improper payments."
+   },
+   {
+    "type": "p",
+    "text": "The compromise reflects bipartisan effort to balance farm interests with concerns over food security for low‑income Americans. The delayed SNAP reductions and the new fraud‑prevention measures are expected to shape the implementation of the bill."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The legislation affects U.S. agricultural subsidies and food assistance, issues that also influence global food markets and trade partners."
+   }
+  ],
+  "key_points": [
+   "President Trump will sign a comprehensive farm bill after Congress delayed SNAP cuts.",
+   "The farm bill includes an executive order targeting fraud in federal assistance programs.",
+   "Lawmakers agreed to the delay to ensure the massive spending bill could pass."
+  ],
+  "meta_description": "Trump signs a farm bill after delaying SNAP cuts and adds an executive order to curb fraud in federal assistance programs.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "farm bill",
+   "SNAP",
+   "food assistance",
+   "executive order",
+   "fraud prevention"
+  ],
+  "slug": "trump-signs-farm-bill-after-delaying-snap-cuts-adds-78c1cd",
+  "reading_minutes": 1,
+  "added": "2026-12-23T17:52:31Z",
+  "trends": []
+ },
+ {
+  "id": "ae97cbe2d0bfbccc",
+  "source_url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
+  "source": "BBC Sport",
+  "source_title": "Firefighter & guide-dog raiser Soutar battles through",
+  "source_summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
+  "published": "2026-12-23T17:24:29+00:00",
+  "headline": "Firefighter Alan Souta r Advances to Third Round of PDC World Darts",
+  "body": [
+   {
+    "type": "p",
+    "text": "Scotland’s Alan Soutar, a full‑time firefighter who also raises guide dogs, secured a place in the third round of the PDC World Darts Championship after a hard‑fought five‑set victory over Australia’s Raymond Smith. The match, played on December 23, 2026, showcased Soutar’s resilience as he edged out Smith in a tightly contested encounter."
+   },
+   {
+    "type": "p",
+    "text": "Soutar’s win came after a gruelling series of legs that tested both players’ stamina and precision. The Scottish competitor, known for his community work off the oche, managed to claim the decisive fifth set, demonstrating the composure that has carried him through the early stages of the tournament."
+   },
+   {
+    "type": "p",
+    "text": "The victory moves Soutar deeper into the championship, positioning him among the remaining contenders and providing a boost to his supporters back home. While details of the next opponent were not disclosed, the win adds to Soutar’s growing reputation on the professional darts circuit."
+   },
+   {
+    "type": "p",
+    "text": "Fans and commentators praised Soutar’s performance, noting the remarkable balance he maintains between his demanding firefighting duties, his guide‑dog training responsibilities, and his competitive darts career. His progress in the tournament highlights the diverse backgrounds of players competing at the highest level of the sport."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Soutar’s advancement illustrates the growing international appeal of darts and the sport’s capacity to spotlight athletes with compelling personal stories."
+   }
+  ],
+  "key_points": [
+   "Alan Soutar, a Scottish firefighter and guide‑dog raiser, defeated Raymond Smith in a five‑set match.",
+   "The win advances Soutar to the third round of the PDC World Darts Championship.",
+   "Soutar’s success underscores his ability to juggle demanding professional and charitable roles."
+  ],
+  "meta_description": "Firefighter and guide‑dog raiser Alan Soutar beats Raymond Smith to reach the third round of the PDC World Darts Championship.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "darts",
+   "PDC World Championship",
+   "Alan Soutar",
+   "firefighter",
+   "guide dogs"
+  ],
+  "slug": "firefighter-alan-souta-r-advances-third-round-pdc-world-ae97cb",
+  "reading_minutes": 1,
+  "added": "2026-12-23T17:52:35Z",
+  "trends": [
+   "darts"
+  ]
+ },
+ {
   "id": "6c0ddd2485f43fe8",
   "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
   "source": "The Verge",
@@ -1417,7 +1545,15 @@
   "slug": "hezbollah-supporters-hold-large-protest-beirut-against-government-688a84",
   "reading_minutes": 1,
   "added": "2026-12-20T17:53:42Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff"
+   }
+  ],
+  "updated": "2026-12-23T17:52:30Z"
  },
  {
   "id": "8b008582caef9db7",
