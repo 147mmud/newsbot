@@ -1,5 +1,113 @@
 [
  {
+  "id": "6c0ddd2485f43fe8",
+  "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "source": "The Verge",
+  "source_title": "This $99 phone has a vibe-codable OS",
+  "source_summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+  "source_tags": [
+   "AI",
+   "Gadgets",
+   "Mobile",
+   "News",
+   "Phones",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "published": "2026-12-23T10:39:56+00:00",
+  "headline": "Immortal Protocols Launches $99 Violet Phone with Vibe‑Code OS",
+  "body": [
+   {
+    "type": "p",
+    "text": "Immortal Protocols introduced the Violet Phone, a budget handset priced at $99, on December 23, 2026. The device runs VioletOS, an open‑source operating system that the company describes as “vibe‑codable,” allowing users to employ AI tools to create custom applications for most of the phone’s software."
+   },
+   {
+    "type": "p",
+    "text": "The Violet Phone is positioned as an alternative to mainstream platforms such as iOS, Android and Linux. By shipping with VioletOS pre‑installed, Immortal Protocols aims to give developers and consumers a more flexible, community‑driven environment where software can be tailored through AI‑assisted coding."
+   },
+   {
+    "type": "p",
+    "text": "The launch highlights a growing trend toward AI‑enabled personalization in mobile computing. While details on performance and availability were not provided, the $99 price point and open‑source model suggest Immortal Protocols is targeting cost‑conscious users who want greater control over their device’s functionality."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "A low‑cost, AI‑customizable phone could broaden access to open‑source mobile ecosystems for US and European consumers seeking alternatives to dominant operating systems."
+   }
+  ],
+  "key_points": [
+   "Immortal Protocols released the $99 Violet Phone running the open‑source VioletOS.",
+   "VioletOS is described as “vibe‑codable,” enabling AI‑assisted custom app development.",
+   "The phone is marketed as an alternative to iOS, Android and Linux platforms."
+  ],
+  "meta_description": "Immortal Protocols' $99 Violet Phone launches with open‑source VioletOS, offering AI‑driven custom app creation as an alternative to iOS and Android.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Violet Phone",
+   "VioletOS",
+   "Immortal Protocols",
+   "open-source",
+   "AI coding",
+   "mobile"
+  ],
+  "slug": "immortal-protocols-launches-99-violet-phone-with-vibecode-os-6c0ddd",
+  "reading_minutes": 1,
+  "added": "2026-12-23T10:58:42Z",
+  "trends": []
+ },
+ {
+  "id": "20574f73527b3c6d",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+  "source": "BBC News",
+  "source_title": "Pet owners given more information on vet costs as reforms kick in",
+  "source_summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+  "published": "2026-12-23T10:39:00+00:00",
+  "headline": "UK Large Veterinary Chains Must Publish Detailed Price Lists",
+  "body": [
+   {
+    "type": "p",
+    "text": "From today, major veterinary practices across the United Kingdom are required to display price lists for common treatments and provide clearer breakdowns of pet care plans, according to the new reforms announced by regulators."
+   },
+   {
+    "type": "p",
+    "text": "The rule applies specifically to large veterinary chains operating in England, Scotland, Wales and Northern Ireland, and it comes into effect as the BBC report was published on 23 December 2026. Practices must make the information publicly accessible, ensuring pet owners can see the cost of services such as vaccinations, dental cleanings and routine examinations."
+   },
+   {
+    "type": "p",
+    "text": "The move is intended to improve transparency in the pet care market, giving owners a better understanding of what they are paying for and allowing easier comparison between providers."
+   }
+  ],
+  "key_points": [
+   "UK regulators now mandate large veterinary chains to publish price lists for common treatments.",
+   "Veterinary practices must also provide clearer breakdowns of pet care plans.",
+   "The reforms take effect as of 23 December 2026, aiming to increase cost transparency for pet owners."
+  ],
+  "meta_description": "UK large veterinary chains must now publish price lists and detailed care plan breakdowns, boosting transparency for pet owners.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Veterinary",
+   "Pet Care",
+   "UK Regulations",
+   "Consumer Transparency",
+   "Animal Health"
+  ],
+  "slug": "uk-large-veterinary-chains-must-publish-detailed-price-lists-20574f",
+  "reading_minutes": 1,
+  "added": "2026-12-23T10:58:45Z",
+  "trends": []
+ },
+ {
   "id": "049f03273d72ea09",
   "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
   "source": "BBC News",
