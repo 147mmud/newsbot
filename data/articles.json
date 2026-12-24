@@ -1,5 +1,137 @@
 [
  {
+  "id": "1d3bb15e78b2b54a",
+  "source_url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+  "source": "The New York Times",
+  "source_title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+  "source_summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+  "source_tags": [
+   "United States International Relations",
+   "International Relations",
+   "US and Israeli Attack on Iran (2026)",
+   "Defense and Military Forces",
+   "Politics and Government",
+   "War and Armed Conflicts",
+   "Eisenkot, Gadi",
+   "Netanyahu, Benjamin",
+   "Trump, Donald J",
+   "Israel"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+  "published": "2026-12-24T02:24:32+00:00",
+  "headline": "Eisenkot Meets Trump, Signaling Shift From Netanyahu Era",
+  "body": [
+   {
+    "type": "p",
+    "text": "Prime Minister Gadi Eisenkot held his first in‑person meeting with U.S. President Donald Trump, marking a new diplomatic tone for Israel."
+   },
+   {
+    "type": "p",
+    "text": "The encounter, reported on December 24, 2026, contrasted sharply with the approach of Eisenkot's predecessor, Benjamin Netanyahu, according to the New York Times."
+   },
+   {
+    "type": "p",
+    "text": "Observers note that the direct dialogue suggests a potential reset in the bilateral relationship, though specific policy outcomes were not detailed in the report."
+   }
+  ],
+  "key_points": [
+   "Israeli Prime Minister Gadi Eisenkot met President Donald Trump in person for the first time.",
+   "The meeting highlighted a different diplomatic style than that of former Prime Minister Benjamin Netanyahu.",
+   "The New York Times described the encounter as a possible reset in U.S.-Israel relations."
+  ],
+  "meta_description": "Israeli PM Gadi Eisenkot's first face‑to‑face talks with President Trump signal a shift from Netanyahu's approach.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "United States",
+   "Gadi Eisenkot",
+   "Donald Trump",
+   "Diplomacy"
+  ],
+  "slug": "eisenkot-meets-trump-signaling-shift-from-netanyahu-era-1d3bb1",
+  "reading_minutes": 1,
+  "added": "2026-12-24T03:11:28Z",
+  "trends": [
+   "donald trump"
+  ]
+ },
+ {
+  "id": "8065dece99e304e3",
+  "source_url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+  "source": "The New York Times",
+  "source_title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+  "source_summary": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+  "source_tags": [
+   "Rare Earths",
+   "Factories and Manufacturing",
+   "Metals and Minerals",
+   "United States Politics and Government",
+   "Computer Chips",
+   "Center for Strategic and International Studies",
+   "MP Materials",
+   "Micron Technology Inc",
+   "Boise (Idaho)",
+   "Xi Jinping"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+  "published": "2026-12-24T01:57:22+00:00",
+  "headline": "U.S. Firms Push Domestic Rare Earth Supply as China Trade Tensions Rise",
+  "body": [
+   {
+    "type": "p",
+    "text": "Mining companies and manufacturers in the United States are intensifying efforts to develop domestic sources of rare earth minerals, a move driven by the ongoing trade sparring between the United States and China."
+   },
+   {
+    "type": "p",
+    "text": "The push for home‑grown critical minerals reflects a broader strategy to reduce reliance on Chinese supplies, which have long dominated the global market for these essential elements used in electronics, defense systems and clean‑energy technologies."
+   },
+   {
+    "type": "p",
+    "text": "Industry participants say the race to secure American rare earth production is accelerating in 2026, as firms seek to avoid potential disruptions that could arise from escalating U.S.-China trade disputes."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the heightened focus on domestic mining and processing capacity aims to safeguard supply chains, though the effort also entails navigating regulatory, environmental and investment challenges within the United States."
+   },
+   {
+    "type": "p",
+    "text": "The trend underscores a shifting landscape in which U.S. firms are positioning themselves to meet future demand for critical minerals while insulating themselves from geopolitical risks associated with China."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Reducing dependence on Chinese rare earths helps protect U.S. technology and defense supply chains amid trade tensions."
+   }
+  ],
+  "key_points": [
+   "U.S. mining firms and manufacturers are racing to develop domestic rare earth sources in 2026.",
+   "The initiative seeks to avoid entanglement in escalating U.S.-China trade disputes.",
+   "Domestic production is viewed as a way to secure supply chains for critical technologies."
+  ],
+  "meta_description": "U.S. firms accelerate domestic rare earth production to sidestep China trade disputes, aiming to secure critical mineral supplies.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "rare earths",
+   "critical minerals",
+   "U.S.-China trade",
+   "domestic mining",
+   "supply chain security"
+  ],
+  "slug": "u-s-firms-push-domestic-rare-earth-supply-china-8065de",
+  "reading_minutes": 1,
+  "added": "2026-12-24T03:11:33Z",
+  "trends": []
+ },
+ {
   "id": "d7b4d4d1d6475c87",
   "source_url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
   "source": "The New York Times",
