@@ -1,5 +1,132 @@
 [
  {
+  "id": "83354528fe413b93",
+  "source_url": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html",
+  "source": "The New York Times",
+  "source_title": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
+  "source_summary": "A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.",
+  "source_tags": [
+   "Rain",
+   "Wind",
+   "Christmas",
+   "Bergen County (NJ)",
+   "Boston (Mass)",
+   "christmas eve parades",
+   "East Coast (US)",
+   "Northeastern States (US)",
+   "New York City",
+   "Woodstock (NY)"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg",
+  "published": "2026-12-24T22:10:32+00:00",
+  "headline": "East Coast Christmas Eve Storm Cancels Services, Parades and Reenactment",
+  "body": [
+   {
+    "type": "p",
+    "text": "A powerful storm swept across the United States East Coast on Christmas Eve, bringing heavy rain and strong winds that disrupted a range of holiday activities. The weather system arrived on the evening of December 24, 2026, affecting communities from the Mid-Atlantic to New England."
+   },
+   {
+    "type": "p",
+    "text": "Church congregations were forced to postpone or cancel their Christmas Eve services as safety concerns grew with the worsening conditions. Organizers cited the risk of travel hazards and potential damage to historic church buildings as primary reasons for the cancellations."
+   },
+   {
+    "type": "p",
+    "text": "Public celebrations also suffered; several traditional parades scheduled for major cities were called off. Municipal officials warned that the storm's high winds and slick streets would make marching floats and spectator areas unsafe."
+   },
+   {
+    "type": "p",
+    "text": "A planned Revolutionary War reenactment, intended to commemorate historic events and attract history enthusiasts, was likewise scrapped. Event coordinators said the outdoor setting could not accommodate the severe weather without endangering participants and audiences."
+   },
+   {
+    "type": "p",
+    "text": "Emergency management agencies across the region issued advisories urging residents to stay indoors, avoid nonessential travel, and prepare for possible power outages. The storm’s impact highlighted the vulnerability of holiday gatherings to sudden weather disruptions."
+   }
+  ],
+  "key_points": [
+   "A Christmas Eve storm hit the East Coast on Dec. 24, 2026, prompting widespread cancellations.",
+   "Church services, city parades, and a Revolutionary War reenactment were among the events called off.",
+   "Authorities warned residents to stay indoors and prepare for possible power outages."
+  ],
+  "meta_description": "A Christmas Eve storm on the East Coast forced the cancellation of church services, parades and a Revolutionary War reenactment on Dec. 24, 2026.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "storm",
+   "East Coast",
+   "Christmas Eve",
+   "cancellations",
+   "weather"
+  ],
+  "slug": "east-coast-christmas-eve-storm-cancels-services-parades-reenactment-833545",
+  "reading_minutes": 1,
+  "added": "2026-12-24T22:13:31Z",
+  "trends": [
+   "circle k",
+   "shops open today",
+   "coffee shops open on christmas day"
+  ]
+ },
+ {
+  "id": "9c0dc24816d04cc4",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+  "source": "BBC News",
+  "source_title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+  "source_summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+  "source_tags": [],
+  "category_hint": "business",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+  "published": "2026-12-24T19:16:27+00:00",
+  "headline": "Canadian Banks Act to Calm Cash Shortage After Ottawa Cyber‑Attack Alert",
+  "body": [
+   {
+    "type": "p",
+    "text": "Major Canadian banks announced steps to address growing concerns over a cash shortage after the federal government warned residents to keep some cash on hand in case a cyber‑attack or digital outage disrupted online banking services."
+   },
+   {
+    "type": "p",
+    "text": "The advisory from Ottawa, issued earlier this week, prompted reports from Canadians experiencing difficulty withdrawing money from ATMs, prompting the banks to reassure the public that they are monitoring the situation and working to ensure sufficient cash availability."
+   },
+   {
+    "type": "p",
+    "text": "Bank representatives said they are coordinating with the central bank and retail outlets to replenish ATM supplies and encourage customers to use alternative payment methods where possible, while emphasizing that the warning was precautionary rather than indicative of an ongoing breach."
+   },
+   {
+    "type": "p",
+    "text": "The government’s cautionary message reflects heightened awareness of cyber‑threats to financial infrastructure, and the banks’ response aims to prevent panic and maintain confidence in the banking system during any potential digital disruption."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The episode highlights how cyber‑security risks can quickly affect everyday banking services, a concern shared by consumers and regulators in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Ottawa warned Canadians to keep cash on hand in case a cyber‑attack or digital outage hits online banking.",
+   "Some Canadians reported problems withdrawing cash from ATMs following the warning.",
+   "Canadian banks are taking measures to reassure the public and ensure adequate cash supply."
+  ],
+  "meta_description": "Canadian banks move to ease cash shortages after Ottawa warns of possible cyber‑attack disrupting online banking.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Canada",
+   "banks",
+   "cash shortage",
+   "cyber attack",
+   "digital banking"
+  ],
+  "slug": "canadian-banks-act-calm-cash-shortage-after-ottawa-cyberattack-9c0dc2",
+  "reading_minutes": 1,
+  "added": "2026-12-24T22:13:35Z",
+  "trends": []
+ },
+ {
   "id": "a9858620e385be6d",
   "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
   "source": "BBC News",
@@ -549,7 +676,15 @@
   "slug": "trump-signs-farm-bill-after-delaying-snap-cuts-adds-78c1cd",
   "reading_minutes": 1,
   "added": "2026-12-23T17:52:31Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+    "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill"
+   }
+  ],
+  "updated": "2026-12-24T22:13:30Z"
  },
  {
   "id": "ae97cbe2d0bfbccc",
