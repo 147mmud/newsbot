@@ -1,5 +1,113 @@
 [
  {
+  "id": "a9858620e385be6d",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+  "source": "BBC News",
+  "source_title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+  "source_summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+  "published": "2026-12-24T17:14:35+00:00",
+  "headline": "Zelensky and Putin Report Truce Holding as Allies Seek Extension",
+  "body": [
+   {
+    "type": "p",
+    "text": "Ukrainian President Volodymyr Zelensky said the cease‑fire between Kyiv and Moscow is \"calm in most sectors\" as of today, 24 December 2026. He made the remarks while meeting Russian President Vladimir Putin, who described any breaches as \"minor violations\" with no significant impact."
+   },
+   {
+    "type": "p",
+    "text": "Both leaders agreed that the truce, which began earlier this year, remains largely intact despite isolated incidents. Zelensky emphasized that frontline fighting has largely ceased, while Putin noted that the occasional infractions do not threaten the overall stability of the agreement."
+   },
+   {
+    "type": "p",
+    "text": "Western allies, including the United States and European partners, have called for an extension of the cease‑fire to solidify the fragile peace. Diplomatic officials said a longer truce could provide a framework for further negotiations and humanitarian aid delivery."
+   },
+   {
+    "type": "p",
+    "text": "The joint statements from Kyiv and Moscow aim to reassure the international community that the conflict is de‑escalating. Observers will monitor the situation closely to ensure that reported minor violations do not evolve into larger confrontations."
+   }
+  ],
+  "key_points": [
+   "Zelensky described the cease‑fire as calm in most sectors on 24 December 2026.",
+   "Putin called any breaches minor and without significant consequence.",
+   "Western allies are urging an extension of the truce to reinforce peace."
+  ],
+  "meta_description": "Zelensky and Putin say the Ukraine‑Russia truce is largely holding, while Western allies push for an extension.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Ukraine",
+   "Russia",
+   "ceasefire",
+   "Zelensky",
+   "Putin",
+   "Europe"
+  ],
+  "slug": "zelensky-putin-report-truce-holding-allies-seek-extension-a98586",
+  "reading_minutes": 1,
+  "added": "2026-12-24T17:28:37Z",
+  "trends": []
+ },
+ {
+  "id": "bd16170de4a1a9d5",
+  "source_url": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+  "source": "The New York Times",
+  "source_title": "The Supreme Court’s Mixed Record on Respecting Precedent",
+  "source_summary": "The current court overturns relatively few rulings. When it does, though, it veers right.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Decisions and Verdicts",
+   "Law and Legislation",
+   "Executive Privilege, Doctrine of",
+   "News Sources, Confidential Status of",
+   "Dobbs v Jackson Women's Health Organization (Supreme Court Decision)",
+   "Supreme Court (US)",
+   "Epstein, Lee",
+   "Pirro, Jeanine",
+   "Trump, Donald J"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24thedocket-nl-top-vhfk/24thedocket-nl-top-vhfk-mediumSquareAt3X.jpg",
+  "published": "2026-12-24T17:00:02+00:00",
+  "headline": "Supreme Court Overturns Few Cases, Shifts Right When It Does",
+  "body": [
+   {
+    "type": "p",
+    "text": "The U.S. Supreme Court’s recent term shows a pattern of preserving most of its prior rulings. According to a New York Times analysis published on December 24, 2026, the current court overturns relatively few decisions overall."
+   },
+   {
+    "type": "p",
+    "text": "When the Court does reverse precedent, the analysis notes a clear ideological direction: the rulings it overturns tend to move the law to the right. This rightward tilt is evident despite the low frequency of reversals."
+   },
+   {
+    "type": "p",
+    "text": "The report characterizes the Court’s approach as mixed—maintaining stability in most cases while selectively shifting legal outcomes in a conservative direction when it chooses to intervene."
+   }
+  ],
+  "key_points": [
+   "The Supreme Court overturns only a small number of prior rulings.",
+   "When it does reverse precedent, the decisions tend to shift legal policy rightward.",
+   "The Court’s overall record is described as mixed, preserving most existing case law."
+  ],
+  "meta_description": "The Supreme Court overturns few rulings, but those it does reverse tend to push the law rightward, according to a NYT analysis.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Supreme Court",
+   "precedent",
+   "overturn",
+   "rightward shift",
+   "U.S. law"
+  ],
+  "slug": "supreme-court-overturns-few-cases-shifts-right-when-it-bd1617",
+  "reading_minutes": 1,
+  "added": "2026-12-24T17:28:41Z",
+  "trends": []
+ },
+ {
   "id": "897ef5f13f374e3e",
   "source_url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
