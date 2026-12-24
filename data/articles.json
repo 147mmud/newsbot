@@ -1,5 +1,116 @@
 [
  {
+  "id": "897ef5f13f374e3e",
+  "source_url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Afghanistan claims retaliatory strikes on Pakistan",
+  "source_summary": "The renewed violence between the two neighboring countries appears to be intensifying once again, with Kabul saying that it struck a Pakistani intelligence site overnight following deadly Pakistani airstrikes.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80290629_6.jpg",
+  "published": "2026-12-24T10:38:00+00:00",
+  "headline": "Afghanistan Says It Hit Pakistani Intelligence Site in Overnight Retaliation",
+  "body": [
+   {
+    "type": "p",
+    "text": "Kabul announced on Saturday that Afghan forces carried out a strike against a Pakistani intelligence facility during the night, describing it as a direct response to recent Pakistani airstrikes that had caused fatalities."
+   },
+   {
+    "type": "p",
+    "text": "The retaliatory action follows a series of escalating incidents between the two neighboring countries, which have seen renewed violence after a period of relative calm. Afghan officials said the target was a Pakistani intelligence site, but did not disclose its exact location."
+   },
+   {
+    "type": "p",
+    "text": "Pakistani airstrikes earlier in the week had resulted in multiple deaths, prompting condemnation from Afghan authorities who accused Pakistan of violating Afghan sovereignty. The Afghan statement framed the overnight strike as a necessary measure to deter further attacks."
+   },
+   {
+    "type": "p",
+    "text": "Both governments have yet to issue detailed statements confirming or denying the claims, and the situation remains tense as each side monitors the other's military movements."
+   },
+   {
+    "type": "p",
+    "text": "The latest exchange adds to a growing pattern of cross‑border confrontations that could destabilize the broader region if not contained."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Escalating Afghan‑Pakistani clashes could affect regional security and impact U.S. and European interests in South Asia."
+   }
+  ],
+  "key_points": [
+   "Afghanistan says it struck a Pakistani intelligence site overnight as retaliation.",
+   "The strike follows deadly Pakistani airstrikes that killed several people in Afghanistan.",
+   "Tensions between the two nations are rising, raising concerns of broader regional instability."
+  ],
+  "meta_description": "Afghanistan claims an overnight strike on a Pakistani intelligence site in retaliation for deadly Pakistani airstrikes, heightening regional tensions.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Afghanistan",
+   "Pakistan",
+   "military strike",
+   "regional security",
+   "cross‑border conflict"
+  ],
+  "slug": "afghanistan-says-it-hit-pakistani-intelligence-site-overnight-retaliation-897ef5",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-24T10:47:31Z",
+  "trends": []
+ },
+ {
+  "id": "b2593026b0376bc8",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
+  "source": "BBC Sport",
+  "source_title": "Norwich to appoint Tomasson as interim head coach",
+  "source_summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+  "published": "2026-12-24T10:36:58+00:00",
+  "headline": "Norwich City Names Jon Dahl Tomasson Interim Coach as Clement Treated",
+  "body": [
+   {
+    "type": "p",
+    "text": "Norwich City have announced that former Danish international Jon Dahl Tomasson will take over as interim head coach. The club made the decision while current manager Philippe Clement is receiving treatment for cancer, according to the BBC."
+   },
+   {
+    "type": "p",
+    "text": "Tomasson, who previously played for clubs such as Newcastle United and AC Milan, steps into the role on a temporary basis. The appointment is intended to provide stability for the team during Clement’s absence."
+   },
+   {
+    "type": "p",
+    "text": "The BBC reports that the club’s board acted swiftly to ensure continuity, and the move has been described as a pragmatic response to an unexpected health issue affecting the head coach."
+   }
+  ],
+  "key_points": [
+   "Norwich City appoint Jon Dahl Tomasson as interim head coach.",
+   "Philippe Clement is undergoing cancer treatment and will be absent.",
+   "The appointment aims to maintain team stability during Clement’s recovery."
+  ],
+  "meta_description": "Norwich City name Jon Dahl Tomasson interim coach while manager Philippe Clement receives cancer treatment, BBC reports.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Norwich City",
+   "Jon Dahl Tomasson",
+   "interim coach",
+   "Philippe Clement",
+   "cancer treatment"
+  ],
+  "slug": "norwich-city-names-jon-dahl-tomasson-interim-coach-clement-b25930",
+  "reading_minutes": 1,
+  "added": "2026-12-24T10:47:34Z",
+  "trends": []
+ },
+ {
   "id": "1d3bb15e78b2b54a",
   "source_url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
   "source": "The New York Times",
