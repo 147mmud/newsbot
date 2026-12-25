@@ -1758,9 +1758,10 @@
  },
  "523aaf6037958263": {
   "link": "https://thepressandscore.com/news/pope-calls-christmas-peace-ukrainerussia-ceasefire-holds-523aaf/",
-  "status": "posting",
+  "note": "Graph API 400 code=190 This Page access token belongs to a Page that is not accessible.",
+  "status": "needs_review",
   "title": "Pope Calls for Christmas Peace as Ukraine‑Russia Ceasefire Holds",
-  "ts": "2026-12-25T09:35:42Z"
+  "ts": "2026-12-25T16:55:06Z"
  },
  "527b1ef2ed80979f": {
   "status": "bootstrap",
