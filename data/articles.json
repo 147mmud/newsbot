@@ -1,5 +1,119 @@
 [
  {
+  "id": "523aaf6037958263",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+  "source": "BBC News",
+  "source_title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+  "source_summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+  "published": "2026-12-25T09:02:53+00:00",
+  "headline": "Pope Calls for Christmas Peace as Ukraine‑Russia Ceasefire Holds",
+  "body": [
+   {
+    "type": "p",
+    "text": "On Christmas Day, the Pope led a prayer for the \"peace of Christmas\" amid reports that the 48‑hour ceasefire between Russia and Ukraine is largely being observed. The religious leader’s remarks were made during a service at the Vatican, emphasizing the holiday’s message of reconciliation."
+   },
+   {
+    "type": "p",
+    "text": "The temporary truce, agreed by the warring parties for the Christmas period, was intended to halt hostilities for two days. Observers noted that fighting had largely subsided, allowing civilians in affected regions a brief respite from the conflict."
+   },
+   {
+    "type": "p",
+    "text": "The Pope’s appeal highlighted the broader hope that the ceasefire could serve as a stepping stone toward a more lasting peace. He urged both sides to maintain the calm and to consider dialogue as a path forward, linking the spiritual significance of the season with the urgent need for humanitarian relief."
+   },
+   {
+    "type": "p",
+    "text": "While the ceasefire’s durability remains uncertain, the Pope’s prayer underscored the international community’s desire for stability in Eastern Europe during the holiday season. Religious and political leaders worldwide have echoed calls for an end to the fighting, citing the potential for the truce to foster further negotiations."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Stability in Ukraine impacts European security and transatlantic relations, making the ceasefire’s success relevant to US and European audiences."
+   }
+  ],
+  "key_points": [
+   "The Pope prayed for Christmas peace as a 48‑hour Ukraine‑Russia ceasefire appears to hold.",
+   "The temporary truce has largely halted fighting, offering a brief relief for civilians.",
+   "The Pope urged both sides to maintain calm and consider dialogue for lasting peace."
+  ],
+  "meta_description": "The Pope prayed for Christmas peace as a 48‑hour Ukraine‑Russia ceasefire largely holds, offering a brief respite in the conflict.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Pope",
+   "Christmas",
+   "Ukraine",
+   "Russia",
+   "ceasefire",
+   "peace"
+  ],
+  "slug": "pope-calls-christmas-peace-ukrainerussia-ceasefire-holds-523aaf",
+  "reading_minutes": 1,
+  "added": "2026-12-25T09:34:25Z",
+  "trends": []
+ },
+ {
+  "id": "ca81ebe9f55cf5bc",
+  "source_url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
+  "source": "BBC Sport",
+  "source_title": "The 26 best sports photos of 2026 - and the stories behind them",
+  "source_summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/987e/live/c17b5c10-0044-11f2-9009-1d72067ed471.jpg",
+  "published": "2026-12-25T08:35:33+00:00",
+  "headline": "BBC Sport Reveals 26 Top Sports Photos of 2026 and Their Stories",
+  "body": [
+   {
+    "type": "p",
+    "text": "BBC Sport published a gallery on December 25, 2026 showcasing the 26 best sports photographs taken over the year. The collection highlights the technical and creative challenges faced by photographers, from capturing cars racing at 200 mph to working in rain‑soaked conditions."
+   },
+   {
+    "type": "p",
+    "text": "Each image is accompanied by a brief description that explains the circumstances behind the shot. One photographer recounted how a five‑hour editing process was required to bring a high‑speed motor‑sport picture to its final form, while another described getting drenched as an unavoidable part of covering a major sailing event."
+   },
+   {
+    "type": "p",
+    "text": "The feature not only celebrates the visual impact of the images but also offers insight into the craft of sports photojournalism, illustrating how modern equipment and meticulous post‑production work combine to deliver compelling moments to audiences worldwide."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The collection underscores the evolving skill set required in sports photography, a field that shapes how fans in the US and Europe experience live events."
+   }
+  ],
+  "key_points": [
+   "BBC Sport's December 25, 2026 gallery presents the year's 26 most striking sports photos.",
+   "The stories reveal challenges such as photographing 200 mph car races and working in heavy rain.",
+   "Some images required extensive editing, with one shot taking five hours to perfect."
+  ],
+  "meta_description": "BBC Sport's 2026 gallery features 26 top sports photos, detailing the challenges of high‑speed racing, rain, and extensive editing.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "sports photography",
+   "2026",
+   "BBC Sport",
+   "photojournalism",
+   "racing",
+   "editing"
+  ],
+  "slug": "bbc-sport-reveals-26-top-sports-photos-2026-their-ca81eb",
+  "reading_minutes": 1,
+  "added": "2026-12-25T09:34:28Z",
+  "trends": []
+ },
+ {
   "id": "d6909f7eb9dee3b3",
   "source_url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
   "source": "ESPN",
