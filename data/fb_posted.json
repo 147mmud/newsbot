@@ -4784,9 +4784,10 @@
  },
  "d6909f7eb9dee3b3": {
   "link": "https://thepressandscore.com/news/eagles-take-lead-with-tank-bigsby-s-19-yard-d6909f/",
-  "status": "posting",
+  "note": "Graph API 400 code=190 This Page access token belongs to a Page that is not accessible.",
+  "status": "needs_review",
   "title": "Eagles Take Lead with Tank Bigsby's 19-Yard Touchdown Run",
-  "ts": "2026-12-25T02:43:40Z"
+  "ts": "2026-12-25T09:35:39Z"
  },
  "d6c0a0860e6d3ffc": {
   "status": "bootstrap",
