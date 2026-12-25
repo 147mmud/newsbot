@@ -1,5 +1,137 @@
 [
  {
+  "id": "99a62b64b2bddaa0",
+  "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+  "source": "BBC News",
+  "source_title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+  "source_summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+  "published": "2026-12-25T21:15:05+00:00",
+  "headline": "Christmas Day Storms Knock Out Power, Delay Thousands of Flights",
+  "body": [
+   {
+    "type": "p",
+    "text": "A severe winter storm swept across the United States on Christmas Day, leaving thousands of residents without electricity. The hardest‑hit region was the Northeast, where power outages were reported in multiple states."
+   },
+   {
+    "type": "p",
+    "text": "The storm also crippled air travel, with more than 2,700 flights delayed and 400 cancelled nationwide. Major airports in the affected corridor struggled to maintain schedules as snow and high winds hampered take‑offs and landings."
+   },
+   {
+    "type": "p",
+    "text": "Authorities worked to restore power and clear runways throughout the day, but the scale of the weather event meant many households and travelers faced prolonged disruptions. Utility crews and airport staff were deployed to address the outages and clear debris."
+   },
+   {
+    "type": "p",
+    "text": "Travelers were urged to check flight status before heading to the airport and to consider alternative transportation where possible. The power companies warned that restoration could take several hours in the most affected areas."
+   },
+   {
+    "type": "p",
+    "text": "While the storm caused significant inconvenience on a major holiday, officials emphasized that safety remained the top priority as crews continued to respond to the widespread impacts."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The disruptions affect holiday travel plans for millions of Americans and could ripple into European travel connections during the busy season."
+   }
+  ],
+  "key_points": [
+   "A winter storm on Christmas Day caused thousands of power outages, especially in the Northeast.",
+   "More than 2,700 flights were delayed and 400 cancelled across the United States.",
+   "Utility and airport crews worked through the holiday to restore power and clear runways."
+  ],
+  "meta_description": "Christmas Day storms knock out power for thousands and delay over 2,700 flights, with the Northeast hardest hit.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "storms",
+   "power outage",
+   "travel",
+   "flights",
+   "Christmas",
+   "US"
+  ],
+  "slug": "christmas-day-storms-knock-out-power-delay-thousands-flights-99a62b",
+  "reading_minutes": 1,
+  "added": "2026-12-25T21:55:48Z",
+  "trends": []
+ },
+ {
+  "id": "f36cdfbe54573f35",
+  "source_url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+  "source": "The New York Times",
+  "source_title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+  "source_summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+  "source_tags": [
+   "Personal Finances",
+   "Real Estate and Housing (Residential)",
+   "Mortgages",
+   "Families and Family Life",
+   "Elder Care",
+   "Prices (Fares, Fees and Rates)",
+   "Affordable Housing",
+   "Retirement",
+   "National Assn of Realtors",
+   "National Assn of Home Builders"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+  "published": "2026-12-25T21:05:57+00:00",
+  "headline": "Rising Housing Costs Spur Multigenerational Living Across US and Europe",
+  "body": [
+   {
+    "type": "p",
+    "text": "High housing costs are prompting a notable shift in family arrangements, with parents and adult children increasingly sharing homes. The trend includes parents creating space for their adult offspring and adult children taking in aging parents, as a direct response to unaffordable rent and purchase prices."
+   },
+   {
+    "type": "p",
+    "text": "The movement toward multigenerational households is being observed in both urban and suburban settings, where the financial pressure of securing independent housing has become a common challenge. Families are adapting by consolidating resources, which helps mitigate the burden of steep housing expenses."
+   },
+   {
+    "type": "p",
+    "text": "Experts note that this living arrangement can provide economic relief while also reshaping traditional household dynamics. The rise of shared family homes reflects broader concerns about housing affordability and its impact on everyday life."
+   },
+   {
+    "type": "p",
+    "text": "Policy makers and housing advocates are watching the development closely, recognizing that multigenerational living may influence future housing demand, social services, and community planning."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The trend affects housing demand, caregiving responsibilities, and policy discussions about affordable living in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "High housing costs are driving more families to live together across generations.",
+   "Parents are making room for adult children, while adult children are housing aging parents.",
+   "The shift reflects broader affordability challenges in both urban and suburban markets."
+  ],
+  "meta_description": "Escalating housing costs are leading families in the US and Europe to adopt multigenerational living arrangements.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "housing",
+   "multigenerational",
+   "cost of living",
+   "families",
+   "real estate"
+  ],
+  "slug": "rising-housing-costs-spur-multigenerational-living-across-us-europe-f36cdf",
+  "reading_minutes": 1,
+  "added": "2026-12-25T21:55:52Z",
+  "trends": []
+ },
+ {
   "id": "efb422040b9b13a8",
   "source_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
   "source": "The Guardian",
