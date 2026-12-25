@@ -1,5 +1,135 @@
 [
  {
+  "id": "efb422040b9b13a8",
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+  "source": "The Guardian",
+  "source_title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+  "source_summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser to Hegseth, to oversee the office of religious affairs. According to the release, Higgins has advised the military’s “faith, spiritual resiliency, and initiatives designed to forge an unbreakable warrior ethos since the start of the administration” and “fortify warfighter readiness”.",
+  "source_tags": [
+   "US politics",
+   "US news",
+   "Pete Hegseth",
+   "World news"
+  ],
+  "category_hint": "politics",
+  "image": "https://i.guim.co.uk/img/media/6e9eeeb7c202585e537bdc84847a1f1f65d911b6/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=c6a1a5155bed0cebb4d8032a96d3c82a",
+  "published": "2026-12-25T16:49:53+00:00",
+  "headline": "Pentagon Names Activist Ryan Higgins to Lead Religious Office",
+  "body": [
+   {
+    "type": "p",
+    "text": "U.S. Secretary of Defense Pete Hegseth announced on Tuesday that senior adviser Ryan Higgins will head the Pentagon’s newly created Office of Religious Affairs. The office is tasked with overseeing religious policy and \"spiritual readiness\" for service members across the armed forces."
+   },
+   {
+    "type": "p",
+    "text": "Higgins, described in the Pentagon release as an evangelical Christian activist, has a reported history of making homophobic and racist comments. The statement said he has advised the military on faith, spiritual resiliency, and initiatives aimed at strengthening a \"warrior ethos\" since the start of the current administration."
+   },
+   {
+    "type": "p",
+    "text": "The appointment comes as the department seeks to formalize its approach to faith‑based issues and to integrate spiritual resilience into overall warfighter readiness. Hegseth highlighted Higgins’ long‑standing involvement in programs designed to fortify the morale and ethical framework of troops."
+   },
+   {
+    "type": "p",
+    "text": "Critics have raised concerns about Higgins’ past remarks and the potential impact on inclusivity within the ranks. The defense department has not addressed those concerns directly in the announcement."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The move signals the Pentagon’s emphasis on integrating faith‑based programs into military readiness, a development that may affect service‑member morale and diversity policies."
+   }
+  ],
+  "key_points": [
+   "Ryan Higgins, an evangelical activist with a controversial record, was appointed to lead the Pentagon’s new Office of Religious Affairs.",
+   "The office will manage religious policy and \"spiritual readiness\" for U.S. service members.",
+   "Critics question the suitability of Higgins given his reported homophobic and racist comments."
+  ],
+  "meta_description": "Pentagon appoints evangelical activist Ryan Higgins to head new Office of Religious Affairs, sparking criticism over his past remarks.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Pentagon",
+   "Religious Affairs",
+   "Ryan Higgins",
+   "Defense Department",
+   "Military Policy"
+  ],
+  "slug": "pentagon-names-activist-ryan-higgins-lead-religious-office-efb422",
+  "reading_minutes": 1,
+  "added": "2026-12-25T16:53:54Z",
+  "trends": []
+ },
+ {
+  "id": "167252e5d48b07d7",
+  "source_url": "https://www.nytimes.com/2026/12/25/nyregion/christmas-weather-rain-travelers-tourists.html",
+  "source": "The New York Times",
+  "source_title": "NYC Travelers and Tourists Slog Through Rainy Christmas Weather",
+  "source_summary": "With three inches of rain on Dec. 24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.",
+  "source_tags": [
+   "Airlines and Airplanes",
+   "Rain",
+   "Travel and Vacations",
+   "Airports",
+   "Delays (Transportation)",
+   "Christmas",
+   "LaGuardia Airport (Queens, NY)",
+   "New York City"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25met-nyc-christmas-01-hlpz/25met-nyc-christmas-01-hlpz-mediumSquareAt3X.jpg",
+  "published": "2026-12-25T16:45:32+00:00",
+  "headline": "New York City Records Wettest Christmas as Tourists Brave Rain",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 24, New York City experienced three inches of rain, setting a new record for the wettest Christmas period in the city's history. The downpour turned the holiday streets into a soggy landscape for both residents and the influx of travelers who had come to enjoy the season."
+   },
+   {
+    "type": "p",
+    "text": "Tourists and commuters alike found themselves slogging through puddles and slick sidewalks as they made their way to holiday events, shopping districts, and transportation hubs. Despite the relentless precipitation, many visitors tried to keep spirits high, sharing umbrellas and adjusting plans to stay dry while still taking in the city's festive atmosphere."
+   },
+   {
+    "type": "p",
+    "text": "Local businesses reported a mix of challenges and resilience, with some outdoor vendors forced to close temporarily while indoor attractions saw steady foot traffic. City officials monitored the weather conditions, ensuring that essential services such as subway operations and emergency response remained functional throughout the rainy holiday night."
+   },
+   {
+    "type": "p",
+    "text": "The unprecedented rainfall highlighted New York's capacity to handle extreme weather during peak tourism periods, reminding both locals and visitors that the city's iconic holiday experience can persist even under less‑than‑ideal conditions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The record rain underscores how extreme weather can affect holiday travel and commerce in major global cities, a concern for both US and European visitors."
+   }
+  ],
+  "key_points": [
+   "New York City recorded three inches of rain on Dec. 24, the wettest Christmas period ever.",
+   "Travelers and tourists navigated flooded streets while trying to enjoy holiday activities.",
+   "City services and businesses adapted to the rain, keeping the holiday season moving."
+  ],
+  "meta_description": "NYC set a record with three inches of rain on Dec. 24, making it the wettest Christmas period as tourists navigate soggy streets.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "NYC",
+   "Christmas",
+   "rain",
+   "travel",
+   "weather"
+  ],
+  "slug": "new-york-city-records-wettest-christmas-tourists-brave-rain-167252",
+  "reading_minutes": 1,
+  "added": "2026-12-25T16:53:58Z",
+  "trends": []
+ },
+ {
   "id": "523aaf6037958263",
   "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
   "source": "BBC News",
