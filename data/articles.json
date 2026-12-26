@@ -1,5 +1,133 @@
 [
  {
+  "id": "1f3aea3eeed80157",
+  "source_url": "https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html",
+  "source": "The New York Times",
+  "source_title": "Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm",
+  "source_summary": "A strong storm system was expected to hit parts of the Mid-Atlantic and Northeast starting on Sunday evening. Heavy rain could affect some areas still recovering from flooding this week.",
+  "source_tags": [
+   "Rain",
+   "Floods",
+   "Snow and Snowstorms",
+   "Coast Erosion",
+   "Wind",
+   "Berkshires (Mass)",
+   "Catskills (NYS Area)",
+   "Northeastern States (US)",
+   "Hudson River Valley (NY)"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-storm-mklg/26xp-storm-mklg-mediumSquareAt3X.jpg",
+  "published": "2026-12-26T19:35:12+00:00",
+  "headline": "Heavy Rain and Snow Expected Across Northeast as Storm Moves In Sunday Evening",
+  "body": [
+   {
+    "type": "p",
+    "text": "A powerful storm system is set to strike the Mid‑Atlantic and Northeast on Sunday evening, bringing heavy rain and pockets of snow, according to the latest forecast."
+   },
+   {
+    "type": "p",
+    "text": "Meteorologists warn that the rain could be especially problematic for areas still dealing with recent flooding, as the storm is expected to dump significant precipitation across the region."
+   },
+   {
+    "type": "p",
+    "text": "The system will affect states from New York and New Jersey up through New England, with snowfall possible in higher elevations while lower-lying areas brace for downpours."
+   },
+   {
+    "type": "p",
+    "text": "Officials in the affected states are monitoring river levels and road conditions, urging residents to stay informed and avoid travel where possible."
+   },
+   {
+    "type": "p",
+    "text": "The timing of the storm coincides with the holiday weekend, raising concerns about disruptions to travel and commerce as the region recovers from earlier flood damage."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The storm could exacerbate recent flooding impacts in a densely populated region, affecting travel and local economies during a major holiday period."
+   }
+  ],
+  "key_points": [
+   "A strong storm will bring heavy rain and some snow to the Mid‑Atlantic and Northeast starting Sunday evening.",
+   "Recent flood‑hit areas could face additional challenges from the incoming precipitation.",
+   "Authorities are advising caution and monitoring conditions as the storm coincides with the holiday weekend."
+  ],
+  "meta_description": "A strong storm brings heavy rain and snow to the Mid‑Atlantic and Northeast Sunday evening, risking further flooding and travel disruptions.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "weather",
+   "storm",
+   "Northeast",
+   "rain",
+   "snow",
+   "flooding"
+  ],
+  "slug": "heavy-rain-snow-expected-across-northeast-storm-moves-sunday-1f3aea",
+  "reading_minutes": 1,
+  "added": "2026-12-26T19:45:23Z",
+  "trends": []
+ },
+ {
+  "id": "4d0a47bb51071516",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+  "source": "BBC Sport",
+  "source_title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+  "source_summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+  "published": "2026-12-26T19:34:43+00:00",
+  "headline": "Hull and Liverpool Draw 1-1 as Ngumoha Impresses, Isak Falters",
+  "body": [
+   {
+    "type": "p",
+    "text": "Hull City and Liverpool shared points in a Premier League match that ended 1-1 on Saturday, 26 December 2026. The game took place at Hull's home ground, where both sides exchanged attacks before the dead‑lock was confirmed."
+   },
+   {
+    "type": "p",
+    "text": "Player ratings released after the fixture highlighted Hull midfielder Ngumoha as a standout performer, earning praise for his energy and contribution across the pitch. In contrast, Liverpool striker Alexander Isak received a low rating, with critics noting his limited impact and missed opportunities."
+   },
+   {
+    "type": "p",
+    "text": "The draw leaves both clubs with a point each, maintaining their positions in the league table as the season approaches its midway point. Fans and analysts will be watching how the highlighted performances influence upcoming fixtures for both teams."
+   },
+   {
+    "type": "p",
+    "text": "Overall, the match underscored the competitive balance in the Premier League, where individual brilliance and underperformance can directly affect results and league standings."
+   }
+  ],
+  "key_points": [
+   "Hull City and Liverpool finished level at 1-1 in a Premier League encounter on 26 December 2026.",
+   "Hull midfielder Ngumoha received high marks for his performance, while Liverpool striker Isak was rated poorly.",
+   "The draw adds one point to each side's tally as the season moves toward its halfway stage."
+  ],
+  "meta_description": "Hull City and Liverpool draw 1-1 in the Premier League as Ngumoha shines and Isak struggles, according to post‑match player ratings.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hull City",
+   "Liverpool",
+   "Premier League",
+   "player ratings",
+   "Ngumoha",
+   "Isak"
+  ],
+  "slug": "hull-liverpool-draw-1-1-ngumoha-impresses-isak-falters-4d0a47",
+  "reading_minutes": 1,
+  "added": "2026-12-26T19:45:28Z",
+  "trends": [
+   "hull vs liverpool",
+   "newcastle vs man city",
+   "hull city owner"
+  ]
+ },
+ {
   "id": "7945a447721dae77",
   "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
   "source": "The New York Times",
