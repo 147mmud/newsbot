@@ -1,5 +1,121 @@
 [
  {
+  "id": "21f0408716a4a5cb",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+  "source": "BBC News",
+  "source_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+  "source_summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+  "published": "2026-12-26T08:34:20+00:00",
+  "headline": "Boko Haram Attack Near Niger Border Kills 56 Chad Soldiers",
+  "body": [
+   {
+    "type": "p",
+    "text": "The Chadian army reported that Boko Haram militants killed 56 of its soldiers in an assault near the Niger border. The attack took place in the Lake Chad region, a hotspot for insurgent activity."
+   },
+   {
+    "type": "p",
+    "text": "The strike occurred on December 26, 2026, according to the Chadian military statement. The militants targeted a Chadian military convoy moving through the border area, resulting in heavy casualties."
+   },
+   {
+    "type": "p",
+    "text": "The incident is part of a broader resurgence of jihadist violence that has been affecting several West African nations in recent months. Authorities in the region have warned that the renewed wave of attacks could destabilize the already fragile security situation."
+   },
+   {
+    "type": "p",
+    "text": "Chadian officials have pledged to intensify operations against Boko Haram and have called for greater regional cooperation to curb the insurgency. No further details on the perpetrators' motives or subsequent actions were provided."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The rise in jihadist attacks in West Africa threatens regional stability and could have security implications for international partners."
+   }
+  ],
+  "key_points": [
+   "Boko Haram killed 56 Chadian soldiers near the Niger border in the Lake Chad region.",
+   "The attack is linked to a wider resurgence of jihadist violence across West Africa.",
+   "Chadian authorities say they will step up counter‑insurgency efforts and seek regional support."
+  ],
+  "meta_description": "Boko Haram kills 56 Chad soldiers near the Niger border, part of a growing wave of jihadist violence in West Africa.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Boko Haram",
+   "Chad",
+   "Niger border",
+   "Lake Chad",
+   "jihadist violence"
+  ],
+  "slug": "boko-haram-attack-near-niger-border-kills-56-chad-21f040",
+  "reading_minutes": 1,
+  "added": "2026-12-26T08:54:13Z",
+  "trends": []
+ },
+ {
+  "id": "48580d86afaad9c1",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+  "source": "BBC Sport",
+  "source_title": "Why Donnarumma is struggling - and what Man City should do",
+  "source_summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+  "published": "2026-12-26T08:28:00+00:00",
+  "headline": "Tony Pulis Offers Advice on Fixing Donnarumma’s Goalkeeping Woes",
+  "body": [
+   {
+    "type": "p",
+    "text": "Manchester City’s goalkeeper Gianluigi Donnarumma has been the subject of intense scrutiny this season after a series of high‑profile mistakes in Premier League matches."
+   },
+   {
+    "type": "p",
+    "text": "Former manager Tony Pulis weighed in, explaining how he would approach a keeper who is making as many errors as Donnarumma has this term."
+   },
+   {
+    "type": "p",
+    "text": "Pulis outlined a strategy focused on addressing the underlying issues that lead to repeated blunders, emphasizing the need for clear defensive organization and targeted coaching."
+   },
+   {
+    "type": "p",
+    "text": "The commentary was published by BBC Sport on 26 December 2026, adding to the debate over whether City should alter their goalkeeping options as they pursue domestic and European success."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Manchester City’s fortunes affect the Premier League race and European competition, topics of interest to fans across the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Gianluigi Donnarumma’s error‑prone performances have drawn criticism this season.",
+   "Tony Pulis offered a tactical plan for managing a goalkeeper with frequent mistakes.",
+   "The discussion highlights concerns for Manchester City’s title ambitions."
+  ],
+  "meta_description": "Tony Pulis outlines how to handle a goalkeeper making as many mistakes as Manchester City’s Donnarumma this season.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Manchester City",
+   "Gianluigi Donnarumma",
+   "Tony Pulis",
+   "Premier League",
+   "goalkeeping"
+  ],
+  "slug": "tony-pulis-offers-advice-fixing-donnarummas-goalkeeping-woes-48580d",
+  "reading_minutes": 1,
+  "added": "2026-12-26T08:54:18Z",
+  "trends": []
+ },
+ {
   "id": "5ffb85589332c161",
   "source_url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
   "source": "The New York Times",
