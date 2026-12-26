@@ -1,5 +1,133 @@
 [
  {
+  "id": "28c784b0fdbae4eb",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+  "source": "BBC News",
+  "source_title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+  "source_summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+  "published": "2026-12-26T23:03:13+00:00",
+  "headline": "Beirut Halts All Flights as Renewed Protests Block Roads After Christmas",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 26, 2026, Lebanese authorities announced a complete suspension of all flights to and from Beirut's Rafik Hariri International Airport. The decision came after demonstrators once again blocked major roads in the capital, reviving a protest movement that had paused for the Christmas holidays."
+   },
+   {
+    "type": "p",
+    "text": "Travelers arriving at the airport were forced to carry their luggage on foot as security personnel struggled to navigate the congested streets. The road blockades, organized by groups opposing the government, have intensified the ongoing confrontation between Hezbollah and state officials, described by local observers as the worst showdown in years."
+   },
+   {
+    "type": "p",
+    "text": "Government spokespeople said the flight suspension would remain in effect until the streets are cleared and safety can be guaranteed for passengers and airline crews. Hezbollah has not issued a formal response, but the escalation underscores the deepening political rift that has disrupted daily life across Lebanon."
+   },
+   {
+    "type": "p",
+    "text": "Airlines operating out of Beirut have begun rerouting flights to neighboring airports, while tourists and business travelers face significant delays and additional costs. The unrest highlights the broader instability affecting Lebanon's infrastructure and its ability to maintain regular international connections."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The flight shutdown disrupts regional travel and signals escalating political instability in Lebanon, a factor that could affect investors and travelers in Europe and the U.S."
+   }
+  ],
+  "key_points": [
+   "Beirut airport suspended all flights on Dec. 26 after renewed road block protests.",
+   "Demonstrators forced travelers to carry luggage on foot amid heightened Hezbollah‑government tensions.",
+   "Airlines are rerouting flights, and the disruption underscores Lebanon's deepening political crisis."
+  ],
+  "meta_description": "Beirut suspends all flights as renewed protests block roads, forcing travelers to carry luggage on foot amid a worsening Hezbollah-government showdown.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Beirut",
+   "Lebanon",
+   "protests",
+   "flights",
+   "Hezbollah",
+   "government"
+  ],
+  "slug": "beirut-halts-all-flights-renewed-protests-block-roads-after-28c784",
+  "reading_minutes": 1,
+  "added": "2026-12-26T23:07:54Z",
+  "trends": []
+ },
+ {
+  "id": "2f99c0a4706e1c36",
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+  "source": "The Guardian",
+  "source_title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+  "source_summary": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties. The US has deployed hundreds of troops to Guantánamo Bay, a military base at the south-east end of Cuba. The Pentagon described the troop movements as routine, but the move has heightened concerns about another US military intervention, 12 months after the US raid on Venezuela and 10 months into its war on Iran.",
+  "source_tags": [
+   "US military",
+   "Cuba",
+   "Trump administration",
+   "US news",
+   "US politics",
+   "US foreign policy",
+   "Donald Trump",
+   "Americas",
+   "Caribbean",
+   "World news"
+  ],
+  "category_hint": "politics",
+  "image": "https://i.guim.co.uk/img/media/7d4bb749a36c3eadee8981e4f3fef19c58a7968e/610_0_3052_2441/master/3052.jpg?width=700&quality=85&auto=format&fit=max&s=bfca79f4e46f666815124669e0312765",
+  "published": "2026-12-26T22:47:40+00:00",
+  "headline": "US Lawmakers Warn Illegal Without Congress as Trump Hints Cuba Attack",
+  "body": [
+   {
+    "type": "p",
+    "text": "On Christmas Eve, former President Donald Trump suggested that a U.S. military strike against Cuba could be imminent, prompting immediate concern on Capitol Hill. The comment came as the Pentagon confirmed the presence of hundreds of troops at Guantánamo Bay, a U.S. base on the southeastern tip of the island, describing the deployment as routine."
+   },
+   {
+    "type": "p",
+    "text": "Republican and Democratic legislators quickly warned that any armed action without explicit congressional approval would violate the Constitution and be illegal. Both parties emphasized that Cuba poses no direct threat to the United States, underscoring the lack of a strategic justification for an attack."
+   },
+   {
+    "type": "p",
+    "text": "The remarks also revived memories of recent U.S. interventions: a raid on Venezuela twelve months earlier and an ongoing conflict with Iran now ten months in. Lawmakers cited these precedents to argue that the United States should avoid further entanglements that lack clear legal and strategic bases."
+   },
+   {
+    "type": "p",
+    "text": "Critics of the president’s suggestion called for restraint and urged the administration to seek congressional oversight before any further military moves. The debate highlights growing partisan unease over the prospect of another foreign conflict and the constitutional checks meant to govern the use of force."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "A potential U.S. strike on Cuba could destabilize the region and test constitutional limits on war powers, raising concerns for both American and European security observers."
+   }
+  ],
+  "key_points": [
+   "Trump hinted at a possible U.S. attack on Cuba on Christmas Eve.",
+   "Both Republican and Democratic lawmakers say any strike without congressional approval would be illegal.",
+   "The Pentagon says troop presence at Guantánamo Bay is routine, but the comment revives concerns after recent U.S. actions in Venezuela and Iran."
+  ],
+  "meta_description": "US lawmakers warn a Trump‑hinted attack on Cuba would be illegal without congressional approval, amid routine troop deployment at Guantánamo.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Cuba",
+   "Congress",
+   "Military",
+   "Foreign Policy"
+  ],
+  "slug": "us-lawmakers-warn-illegal-without-congress-trump-hints-cuba-2f99c0",
+  "reading_minutes": 1,
+  "added": "2026-12-26T23:07:58Z",
+  "trends": []
+ },
+ {
   "id": "1f3aea3eeed80157",
   "source_url": "https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html",
   "source": "The New York Times",
