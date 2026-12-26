@@ -1,5 +1,130 @@
 [
  {
+  "id": "5ffb85589332c161",
+  "source_url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+  "source": "The New York Times",
+  "source_title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+  "source_summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Law and Legislation",
+   "Christmas",
+   "Midterm Elections (2026)",
+   "US and Israeli Attack on Iran (2026)",
+   "Politics and Government",
+   "Farm Bill (US)",
+   "Mar-a-Lago (Palm Beach, Fla)",
+   "Trump, Donald J",
+   "Florida"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+  "published": "2026-12-26T01:21:41+00:00",
+  "headline": "Trump Turns Christmas at Mar-a-Lago into Festivus, Vows Two-Year Fight",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump spent the Christmas holiday at his Mar-a-Lago resort in Florida, converting what was billed as a working vacation into a self‑styled Festivus celebration. The event, held on December 25, 2026, marked a departure from traditional holiday observances in Washington, with the president using the occasion to address his supporters directly from the resort."
+   },
+   {
+    "type": "p",
+    "text": "During the gathering, Trump aired grievances about the praise he believes he is owed, framing the criticism as a personal affront. He emphasized that the accolades he receives are insufficient and that his accomplishments merit greater recognition. The tone of the remarks suggested a heightened sense of entitlement and a desire to reassert his political narrative."
+   },
+   {
+    "type": "p",
+    "text": "In addition to expressing dissatisfaction, Trump signaled his intention to spend the next two years engaged in a sustained political battle. He indicated that the forthcoming period would be marked by continued confrontation and advocacy for his agenda, positioning the holiday event as a launch point for this extended campaign."
+   },
+   {
+    "type": "p",
+    "text": "The Florida‑based Festivus underscored Trump’s preference for operating outside the conventional Washington setting, highlighting his reliance on Mar-a-Lago as a political base. Observers noted that the president’s choice to blend holiday festivities with political messaging reflected his ongoing strategy of direct communication with his base."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The president’s use of a holiday event to outline a two‑year political fight signals an aggressive stance that could shape U.S. political dynamics ahead of upcoming elections."
+   }
+  ],
+  "key_points": [
+   "President Trump turned his Christmas working vacation at Mar-a-Lago into a Festivus‑style event.",
+   "He voiced grievances about the praise he feels he deserves during the gathering.",
+   "Trump announced plans to spend the next two years fighting politically."
+  ],
+  "meta_description": "President Trump turned his Christmas at Mar-a-Lago into a Festivus, airing grievances and pledging a two‑year political fight.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Mar-a-Lago",
+   "Christmas",
+   "Festivus",
+   "US politics"
+  ],
+  "slug": "trump-turns-christmas-mar-lago-into-festivus-vows-two-5ffb85",
+  "reading_minutes": 1,
+  "added": "2026-12-26T02:16:02Z",
+  "trends": [
+   "president trump"
+  ]
+ },
+ {
+  "id": "c19c8191276f9658",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+  "source": "BBC News",
+  "source_title": "German voice actors who fear being dubbed out of existence by AI",
+  "source_summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+  "published": "2026-12-26T00:15:05+00:00",
+  "headline": "German Voice Actors Protest Contract Threatening AI Replacement",
+  "body": [
+   {
+    "type": "p",
+    "text": "Hundreds of German dubbing actors have been rallying for months against a proposed contract they say could lead to their jobs being taken over by artificial intelligence. The dispute centers on clauses that would allow studios to substitute human performers with AI-generated voices for film and television projects."
+   },
+   {
+    "type": "p",
+    "text": "The actors, who provide German-language dubbing for international productions, argue that the contract undermines their professional security and the artistic quality of dubbed content. They fear that widespread adoption of AI voices could render their specialized skills obsolete."
+   },
+   {
+    "type": "p",
+    "text": "The protest highlights growing tensions in the entertainment industry as technology advances, with the actors seeking to preserve traditional dubbing practices while urging regulators and producers to consider the long‑term impact of AI on employment."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The clash reflects broader concerns about AI displacing skilled workers in creative sectors across Europe and North America."
+   }
+  ],
+  "key_points": [
+   "German dubbing actors are opposing a contract that could enable AI voice replacement.",
+   "The dispute has lasted several months and involves hundreds of performers.",
+   "Actors warn that AI could eliminate jobs and lower the quality of dubbed media."
+  ],
+  "meta_description": "German dubbing actors protest a contract that may let AI replace them, raising concerns over job security and media quality.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "voice acting",
+   "German dubbing",
+   "labor dispute",
+   "entertainment industry"
+  ],
+  "slug": "german-voice-actors-protest-contract-threatening-ai-replacement-c19c81",
+  "reading_minutes": 1,
+  "added": "2026-12-26T02:16:05Z",
+  "trends": []
+ },
+ {
   "id": "99a62b64b2bddaa0",
   "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
   "source": "BBC News",
@@ -318,7 +443,15 @@
   "slug": "pope-calls-christmas-peace-ukrainerussia-ceasefire-holds-523aaf",
   "reading_minutes": 1,
   "added": "2026-12-25T09:34:25Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+   }
+  ],
+  "updated": "2026-12-26T02:16:00Z"
  },
  {
   "id": "ca81ebe9f55cf5bc",
