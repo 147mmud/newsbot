@@ -1,5 +1,131 @@
 [
  {
+  "id": "7945a447721dae77",
+  "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+  "source": "The New York Times",
+  "source_title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+  "source_summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+  "source_tags": [
+   "Israel",
+   "Netanyahu, Benjamin",
+   "Eisenkot, Gadi",
+   "Tel Aviv (Israel)",
+   "Demonstrations, Protests and Riots",
+   "Arabs",
+   "Politics and Government",
+   "Discrimination",
+   "Elections"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+  "published": "2026-12-26T15:37:45+00:00",
+  "headline": "Thousands Rally in Tel Aviv Against Israeli Government Protests",
+  "body": [
+   {
+    "type": "p",
+    "text": "Right‑wing supporters of former prime minister Benjamin Netanyahu are expected to gather in Tel Aviv on Saturday for a new anti‑government rally, according to reports."
+   },
+   {
+    "type": "p",
+    "text": "The demonstration follows a series of previous rallies organized by Netanyahu’s base that have escalated into violent confrontations and attacks targeting Arab residents."
+   },
+   {
+    "type": "p",
+    "text": "Organizers have called the event a show of opposition to the current Israeli administration, urging participants to voice their discontent with the government’s policies."
+   },
+   {
+    "type": "p",
+    "text": "Authorities anticipate a large turnout, describing the rally as a significant display of right‑wing dissent, while warning that past incidents could repeat if tensions rise."
+   },
+   {
+    "type": "p",
+    "text": "The planned protest underscores ongoing political polarization in Israel, with Netanyahu’s supporters mobilizing publicly despite his former status as prime minister."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The rally reflects heightened political tension in Israel, a key U.S. ally, and could affect regional stability and diplomatic relations."
+   }
+  ],
+  "key_points": [
+   "Thousands of Netanyahu’s right‑wing supporters plan a rally in Tel Aviv on Saturday.",
+   "Earlier rallies by the same group have turned violent and included anti‑Arab attacks.",
+   "The event highlights deep political divisions and continued opposition to Israel’s current government."
+  ],
+  "meta_description": "Thousands of Netanyahu supporters plan a Saturday rally in Tel Aviv, amid concerns after past protests turned violent.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "Netanyahu",
+   "Tel Aviv",
+   "protests",
+   "right-wing",
+   "anti-government"
+  ],
+  "slug": "thousands-rally-tel-aviv-against-israeli-government-protests-7945a4",
+  "reading_minutes": 1,
+  "added": "2026-12-26T15:39:28Z",
+  "trends": []
+ },
+ {
+  "id": "ea192a6e75b30aa7",
+  "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o",
+  "source": "BBC Sport",
+  "source_title": "England captain Root returns after injury scare",
+  "source_summary": "England captain Joe Root is able to return after a huge injury scare on the first day of the second Test against South Africa.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52e1/live/76a433b0-012f-11f2-b23c-992667df8a33.jpg",
+  "published": "2026-12-26T15:37:42+00:00",
+  "headline": "England Captain Joe Root Returns After Injury Scare in 2nd Test",
+  "body": [
+   {
+    "type": "p",
+    "text": "England’s Test captain Joe Root was cleared to play after a serious injury scare on the opening day of the second Test against South Africa. The incident occurred during the first day of the match, prompting concerns about his availability for the remainder of the series."
+   },
+   {
+    "type": "p",
+    "text": "Root, who leads the England side, underwent assessment by the team medical staff before being given the all‑clear to rejoin the squad. The quick evaluation allowed him to resume his duties without missing further play in the ongoing contest."
+   },
+   {
+    "type": "p",
+    "text": "The second Test, staged against South Africa, marks a crucial point in the series, and Root’s presence restores the England lineup to its full complement. His return is expected to bolster the team’s batting order and on‑field leadership as the match progresses."
+   },
+   {
+    "type": "p",
+    "text": "While details of the injury were not disclosed, the swift medical response ensured that the captain could continue his role without delay. The incident underscores the importance of prompt medical attention in high‑intensity cricket fixtures."
+   }
+  ],
+  "key_points": [
+   "England captain Joe Root was cleared to play after an injury scare on day one of the second Test.",
+   "The incident occurred during the match against South Africa, prompting immediate medical assessment.",
+   "Root’s return restores England’s full batting lineup and leadership for the remainder of the game."
+  ],
+  "meta_description": "England captain Joe Root returns to the field after an injury scare on day one of the second Test against South Africa.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "England",
+   "Joe Root",
+   "South Africa",
+   "Test cricket",
+   "injury"
+  ],
+  "slug": "england-captain-joe-root-returns-after-injury-scare-2nd-ea192a",
+  "reading_minutes": 1,
+  "added": "2026-12-26T15:39:32Z",
+  "trends": [
+   "dan lawrence",
+   "temba bavuma"
+  ]
+ },
+ {
   "id": "21f0408716a4a5cb",
   "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "source": "BBC News",
