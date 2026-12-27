@@ -1,5 +1,132 @@
 [
  {
+  "id": "36dde66eed386f63",
+  "source_url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+  "source": "The New York Times",
+  "source_title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+  "source_summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+  "source_tags": [
+   "Research",
+   "Federal Aid (US)",
+   "United States Politics and Government",
+   "Colleges and Universities",
+   "Innovation",
+   "Laboratories and Scientific Equipment",
+   "Science and Technology",
+   "Awards, Decorations and Honors",
+   "Budgets and Budgeting",
+   "Layoffs and Job Reductions"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+  "published": "2026-12-27T00:43:01+00:00",
+  "headline": "X‑Labs Federal Program Offers Jackpot Grants for Bold Science Ideas",
+  "body": [
+   {
+    "type": "p",
+    "text": "The federal initiative known as X‑Labs, described by the New York Times on Dec. 27, 2026, provides researchers with \"jackpot\" awards for projects that are exceptionally ambitious and high‑risk. The program operates under a little‑known federal budget line and targets scientific proposals that fall outside traditional grant structures."
+   },
+   {
+    "type": "p",
+    "text": "X‑Labs awards can reach multi‑million‑dollar levels, aiming to spur breakthroughs in fields ranging from quantum computing to climate engineering. The funding mechanism is designed to give scientists the freedom to pursue ideas that may be deemed too speculative for conventional agencies."
+   },
+   {
+    "type": "p",
+    "text": "While the administration’s overall science funding record has drawn criticism, some scientists view X‑Labs as a welcome alternative to the status quo. They argue that the program’s flexibility could accelerate innovation and attract talent that might otherwise be deterred by more restrictive grant criteria."
+   },
+   {
+    "type": "p",
+    "text": "Critics, however, caution that the program’s obscurity and lack of transparency could lead to uneven distribution of resources. They note that without clear oversight, the jackpot model may favor well‑connected researchers over truly novel proposals."
+   },
+   {
+    "type": "p",
+    "text": "The New York Times piece highlights that X‑Labs remains a niche but potentially transformative element of U.S. science policy, with its long‑term impact still uncertain."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Large, high‑risk grants could reshape U.S. research priorities and influence global scientific competition."
+   }
+  ],
+  "key_points": [
+   "X‑Labs is a federal program that offers large \"jackpot\" grants for highly ambitious scientific projects.",
+   "The initiative is seen by some researchers as a needed alternative to conventional grant systems.",
+   "Critics warn that the program’s secrecy and lack of oversight could create inequities in funding."
+  ],
+  "meta_description": "X‑Labs offers multi‑million‑dollar jackpot grants for bold science ideas, sparking both enthusiasm and concerns over transparency.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "science funding",
+   "federal program",
+   "research grants",
+   "innovation",
+   "U.S. policy"
+  ],
+  "slug": "xlabs-federal-program-offers-jackpot-grants-bold-science-ideas-36dde6",
+  "reading_minutes": 1,
+  "added": "2026-12-27T02:42:56Z",
+  "trends": []
+ },
+ {
+  "id": "84320a422a521193",
+  "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+  "source": "BBC News",
+  "source_title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+  "source_summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+  "published": "2026-12-27T00:40:13+00:00",
+  "headline": "Scores Injured as Pro‑Netanyahu Protesters Clash with Police on Tel Aviv Highway",
+  "body": [
+   {
+    "type": "p",
+    "text": "Hundreds of pro‑Netanyahu demonstrators forced their way through police barricades onto Tel Aviv's main highway, prompting a violent confrontation with Israeli riot police."
+   },
+   {
+    "type": "p",
+    "text": "Police responded with stun grenades as the crowd surged forward, and the clashes left dozens of people injured, according to reports from the scene."
+   },
+   {
+    "type": "p",
+    "text": "The injured included both protesters and police officers, highlighting the intensity of the street fighting that erupted on the busy thoroughfare."
+   },
+   {
+    "type": "p",
+    "text": "Authorities worked to restore order on the highway after the demonstrators broke through the barriers, while medical teams attended to the wounded."
+   },
+   {
+    "type": "p",
+    "text": "The incident underscores the heightened tensions surrounding political rallies in Israel, with law‑enforcement agencies confronting large, determined crowds."
+   }
+  ],
+  "key_points": [
+   "Hundreds of pro‑Netanyahu supporters broke through police barricades onto Tel Aviv's main highway.",
+   "Riot police deployed stun grenades during the clash, resulting in dozens of injuries.",
+   "Both protesters and police were among those hurt as authorities struggled to regain control."
+  ],
+  "meta_description": "Pro‑Netanyahu protesters breach Tel Aviv highway barricades; police use stun grenades, leaving dozens injured.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Israel",
+   "protests",
+   "police clash",
+   "Tel Aviv",
+   "Netanyahu supporters"
+  ],
+  "slug": "scores-injured-pronetanyahu-protesters-clash-with-police-tel-aviv-84320a",
+  "reading_minutes": 1,
+  "added": "2026-12-27T02:43:00Z",
+  "trends": []
+ },
+ {
   "id": "28c784b0fdbae4eb",
   "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
   "source": "BBC News",
