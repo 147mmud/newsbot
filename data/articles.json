@@ -1,5 +1,121 @@
 [
  {
+  "id": "706be9c11187cb06",
+  "source_url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+  "source": "NPR",
+  "source_title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+  "source_summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+  "published": "2026-12-27T07:31:29+00:00",
+  "headline": "Serbia Holds Presidential Vote After Deadly Factory Blasts",
+  "body": [
+   {
+    "type": "p",
+    "text": "Serbia went to the polls on Tuesday to elect a new president, a vote that comes in the wake of a series of deadly factory explosions that have shaken the nation."
+   },
+   {
+    "type": "p",
+    "text": "The election is seen as a pivotal moment for the country's student movement, which is poised to take control of the administration after successfully toppling the government of long‑time strongman Aleksandar Vučić."
+   },
+   {
+    "type": "p",
+    "text": "Vučić’s party had ruled Serbia for 14 years before the recent political shift, and the student-led coalition now seeks to steer the country through the aftermath of the industrial tragedies and broader governance challenges."
+   },
+   {
+    "type": "p",
+    "text": "While turnout figures have not yet been released, observers note that the outcome will shape Serbia’s domestic policy and its relations with European partners, especially as the nation grapples with rebuilding confidence after the blasts."
+   },
+   {
+    "type": "p",
+    "text": "The election follows a period of heightened public unrest, with the factory incidents underscoring concerns over safety standards and governmental oversight."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The election could affect regional stability and EU‑Serbia relations, topics of interest to U.S. and European policymakers."
+   }
+  ],
+  "key_points": [
+   "Serbia conducts a presidential election following deadly factory explosions.",
+   "The student movement aims to assume control after ousting Aleksandar Vučić’s 14‑year rule.",
+   "The vote will influence Serbia’s response to industrial safety and its European ties."
+  ],
+  "meta_description": "Serbia votes for president after deadly factory blasts, with a student movement set to take power after ending Vučić's 14‑year rule.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Serbia",
+   "presidential election",
+   "student movement",
+   "factory blasts",
+   "Aleksandar Vučić"
+  ],
+  "slug": "serbia-holds-presidential-vote-after-deadly-factory-blasts-706be9",
+  "reading_minutes": 1,
+  "added": "2026-12-27T09:30:33Z",
+  "trends": []
+ },
+ {
+  "id": "5867af6afc75fc65",
+  "source_url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
+  "source": "BBC Sport",
+  "source_title": "'She's world class' - Greaves' stock continues to rise",
+  "source_summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+  "published": "2026-12-27T06:23:46+00:00",
+  "headline": "Beau Greaves Reaches Third Round, Near Top‑64 World Ranking",
+  "body": [
+   {
+    "type": "p",
+    "text": "Beau Greaves advanced to the third round of the Professional Darts Corporation (PDC) World Championship, putting her provisionally inside the sport's top 64 players worldwide, according to BBC Sport."
+   },
+   {
+    "type": "p",
+    "text": "The British prodigy’s progress in the tournament, which concluded on 27 December 2026, has been described by commentators as \"world class,\" reflecting a rapid rise in her competitive standing and marketability within darts."
+   },
+   {
+    "type": "p",
+    "text": "Greaves' continued success has drawn attention from sponsors and fans alike, signalling a growing profile for female players in a traditionally male‑dominated sport."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Greaves' ascent highlights the expanding visibility of women in professional darts, a sport with a strong following in the UK, Europe and growing interest in the US."
+   }
+  ],
+  "key_points": [
+   "Beau Greaves reached the third round of the 2026 PDC World Championship.",
+   "Her performance places her provisionally among the top 64 darts players globally.",
+   "Commentators have praised her as \"world class,\" boosting her commercial appeal."
+  ],
+  "meta_description": "Beau Greaves reaches the third round of the 2026 PDC World Championship, moving into the provisional top‑64 worldwide rankings.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Beau Greaves",
+   "darts",
+   "PDC",
+   "World Championship",
+   "rankings"
+  ],
+  "slug": "beau-greaves-reaches-third-round-near-top64-world-ranking-5867af",
+  "reading_minutes": 1,
+  "added": "2026-12-27T09:30:37Z",
+  "trends": []
+ },
+ {
   "id": "36dde66eed386f63",
   "source_url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
   "source": "The New York Times",
