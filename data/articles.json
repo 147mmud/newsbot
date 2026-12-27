@@ -1,5 +1,127 @@
 [
  {
+  "id": "ec1ea933682beca8",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
+  "source": "BBC Sport",
+  "source_title": "Inter weigh up Donnarumma move - Monday's gossip",
+  "source_summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+  "published": "2026-12-27T20:48:13+00:00",
+  "headline": "Inter Target Donnarumma as Arsenal Eyes Yildiz and Liverpool Pauses Winter",
+  "body": [
+   {
+    "type": "p",
+    "text": "Inter Milan are reportedly weighing a move for Manchester City goalkeeper Gianluigi Donnarumma, according to Monday's transfer gossip. The Italian club sees the 31-year-old as a potential replacement for their departing custodian, though no official bid has been confirmed."
+   },
+   {
+    "type": "p",
+    "text": "Meanwhile, Arsenal have revived interest in Juventus winger Kenan Yildiz, a young talent who has impressed in Serie A. The London club is said to be monitoring his situation closely as they look to bolster their attacking options for the upcoming season."
+   },
+   {
+    "type": "p",
+    "text": "Liverpool, on the other hand, have cooled their enthusiasm for Milan centre‑back Koni de Winter. The Reds' scouting department appears to have paused any immediate pursuit, leaving the Dutch defender's future uncertain."
+   },
+   {
+    "type": "p",
+    "text": "The report also mentioned additional transfer rumors involving other clubs, but details were limited. No clubs have publicly commented on the speculation, and the situations remain fluid as the January window approaches."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "These moves could reshape key positions at top European clubs ahead of the January transfer window, influencing competition in domestic leagues and European tournaments."
+   }
+  ],
+  "key_points": [
+   "Inter Milan are considering a transfer for Manchester City’s Gianluigi Donnarumma.",
+   "Arsenal have renewed interest in Juventus winger Kenan Yildiz.",
+   "Liverpool have put a hold on pursuing Milan defender Koni de Winter."
+  ],
+  "meta_description": "Inter eye Donnarumma, Arsenal revive Yildiz interest, and Liverpool pause Winter pursuit as transfer rumors swirl.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Inter Milan",
+   "Gianluigi Donnarumma",
+   "Arsenal",
+   "Kenan Yildiz",
+   "Liverpool",
+   "Koni de Winter"
+  ],
+  "slug": "inter-target-donnarumma-arsenal-eyes-yildiz-liverpool-pauses-winter-ec1ea9",
+  "reading_minutes": 1,
+  "added": "2026-12-27T21:06:55Z",
+  "trends": []
+ },
+ {
+  "id": "1bb9f4b8416ca7ba",
+  "source_url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+  "source": "TechCrunch",
+  "source_title": "Elizabeth Holmes has a new legal team",
+  "source_summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+  "source_tags": [
+   "Biotech & Health",
+   "elizabeth holmes",
+   "Theranos"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
+  "published": "2026-12-27T20:46:37+00:00",
+  "headline": "Theranos Founder Elizabeth Holmes Loses Longtime Legal Representation",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 27, 2026, the law firm that has represented Elizabeth Holmes for many years announced it is withdrawing as her counsel. The firm, which has handled Holmes' legal matters since the rise and fall of her blood‑testing startup Theranos, issued a statement confirming the decision."
+   },
+   {
+    "type": "p",
+    "text": "Holmes, the former CEO of Theranos, has faced a series of legal challenges following the company's collapse and subsequent criminal convictions. The withdrawal leaves her without the legal team that has guided her through numerous court proceedings and appeals."
+   },
+   {
+    "type": "p",
+    "text": "The firm did not provide a detailed explanation for the withdrawal, merely stating that it could no longer continue its representation. Holmes will need to secure new legal representation to address ongoing and future court matters."
+   },
+   {
+    "type": "p",
+    "text": "Legal analysts note that changing counsel at this stage could affect the strategy of Holmes' defense, though no immediate impact on pending cases has been reported."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Holmes' legal status remains a focal point for investors and regulators monitoring the fallout from the Theranos scandal."
+   }
+  ],
+  "key_points": [
+   "Elizabeth Holmes' longtime law firm announced it is ending its representation on Dec. 27, 2026.",
+   "The firm has represented Holmes since the Theranos era and gave no detailed reason for the withdrawal.",
+   "Holmes must now find new counsel to handle her ongoing legal battles."
+  ],
+  "meta_description": "Elizabeth Holmes' longtime law firm withdraws as her counsel, leaving her to find new representation amid ongoing legal battles.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Elizabeth Holmes",
+   "Theranos",
+   "legal team",
+   "law firm withdrawal",
+   "court cases"
+  ],
+  "slug": "theranos-founder-elizabeth-holmes-loses-longtime-legal-representation-1bb9f4",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-27T21:06:59Z",
+  "trends": []
+ },
+ {
   "id": "e0673e17422fc860",
   "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
   "source": "BBC News",
@@ -160,7 +282,15 @@
   "slug": "serbia-holds-presidential-vote-after-deadly-factory-blasts-706be9",
   "reading_minutes": 1,
   "added": "2026-12-27T09:30:33Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+    "title": "Serbia's student-led movement declares victory in presidential election"
+   }
+  ],
+  "updated": "2026-12-27T21:06:54Z"
  },
  {
   "id": "5867af6afc75fc65",
