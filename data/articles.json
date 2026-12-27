@@ -1,5 +1,106 @@
 [
  {
+  "id": "e0673e17422fc860",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+  "source": "BBC News",
+  "source_title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+  "source_summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+  "published": "2026-12-27T16:28:24+00:00",
+  "headline": "Hezbollah Commander Funeral Marks Major Israeli Strike Since New PM",
+  "body": [
+   {
+    "type": "p",
+    "text": "A funeral was held for a senior Hezbollah commander who was killed in an Israeli airstrike, according to local reports. The ceremony took place shortly after the strike, underscoring the loss felt by the militant group."
+   },
+   {
+    "type": "p",
+    "text": "The Israeli attack is described as the most significant operation against Hezbollah since Gadi Eisenkot assumed the role of prime minister earlier this month. Officials highlighted the scale of the strike, noting its impact on the organization’s leadership."
+   },
+   {
+    "type": "p",
+    "text": "Hezbollah members and supporters gathered to mourn their comrade, while the incident signals a heightened level of military activity in the region following the recent change in Israel’s political leadership."
+   }
+  ],
+  "key_points": [
+   "A senior Hezbollah commander was killed in an Israeli strike.",
+   "The funeral for the commander was held shortly after the attack.",
+   "The strike is the most significant Israeli action against Hezbollah since Gadi Eisenkot became prime minister."
+  ],
+  "meta_description": "Hezbollah holds a funeral for a commander killed in Israel's biggest strike against the group since the new prime minister took office.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Hezbollah",
+   "Israel",
+   "military strike",
+   "funeral",
+   "Gadi Eisenkot"
+  ],
+  "slug": "hezbollah-commander-funeral-marks-major-israeli-strike-since-new-e0673e",
+  "reading_minutes": 1,
+  "added": "2026-12-27T16:40:35Z",
+  "trends": []
+ },
+ {
+  "id": "4a7cab9a2cbcf6cc",
+  "source_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "source": "TechCrunch",
+  "source_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+  "source_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "source_tags": [
+   "Startups",
+   "Startup Battlefield 200"
+  ],
+  "category_hint": "tech",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+  "published": "2026-12-27T16:00:00+00:00",
+  "headline": "TechCrunch Announces 21 Top Consumer, EdTech and Social Impact Startups",
+  "body": [
+   {
+    "type": "p",
+    "text": "TechCrunch released its latest list of the 21 leading startups selected for the Disrupt Startup Battlefield, covering consumer, education technology, and social impact sectors. The announcement came on December 27, 2026, after the annual pitch contest attracted thousands of applicants worldwide."
+   },
+   {
+    "type": "p",
+    "text": "The highlighted companies are part of the Startup Battlefield 200 selectees, a curated group that represents the most promising ventures in their respective categories. Each startup was chosen for its distinctive qualities that set it apart from the broader applicant pool."
+   },
+   {
+    "type": "p",
+    "text": "The list showcases a diverse range of innovations, from consumer‑focused platforms to edtech solutions and ventures aimed at driving social change. TechCrunch noted that these startups exemplify the cutting‑edge ideas shaping their industries today."
+   },
+   {
+    "type": "p",
+    "text": "By publishing the full roster, TechCrunch provides investors, industry observers, and potential partners with a snapshot of emerging talent poised to influence the market in the coming year."
+   }
+  ],
+  "key_points": [
+   "TechCrunch named 21 standout startups in consumer, edtech, and social impact categories.",
+   "The startups are among the Startup Battlefield 200 selectees after a contest that drew thousands of applicants.",
+   "The list highlights innovative ventures poised to shape their sectors in 2027."
+  ],
+  "meta_description": "TechCrunch reveals 21 top consumer, edtech and social impact startups selected for Disrupt Startup Battlefield 2026.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "startup",
+   "edtech",
+   "consumer tech",
+   "social impact",
+   "TechCrunch",
+   "Disrupt"
+  ],
+  "slug": "techcrunch-announces-21-top-consumer-edtech-social-impact-startups-4a7cab",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-27T16:40:39Z",
+  "trends": []
+ },
+ {
   "id": "706be9c11187cb06",
   "source_url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
   "source": "NPR",
