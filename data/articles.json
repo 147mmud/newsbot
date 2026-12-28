@@ -1,5 +1,127 @@
 [
  {
+  "id": "c7c565a87ce6fb77",
+  "source_url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+  "source": "The New York Times",
+  "source_title": "Trump Says He Will Not Sign A.I. Chip Bill",
+  "source_summary": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
+  "source_tags": [
+   "United States Politics and Government",
+   "Computer Chips",
+   "Law and Legislation",
+   "Nvidia Security Controversy",
+   "NVIDIA Corporation",
+   "Trump, Donald J",
+   "United States",
+   "China",
+   "Artificial Intelligence"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg",
+  "published": "2026-12-28T00:49:45+00:00",
+  "headline": "Trump Says He Won’t Sign Bipartisan AI Chip Bill Likely to Become Law",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump announced on Thursday that he will not sign the recently passed artificial‑intelligence chip legislation. The bill, which targets the development and deployment of advanced AI processors, cleared Congress with an overwhelming bipartisan majority."
+   },
+   {
+    "type": "p",
+    "text": "The legislation was approved by both the House and Senate earlier this week, reflecting broad support across party lines. Lawmakers framed the measure as a necessary step to maintain U.S. leadership in AI hardware while addressing security concerns."
+   },
+   {
+    "type": "p",
+    "text": "Despite the strong congressional backing, Trump said he has no intention of adding his signature, arguing that the bill is unnecessary. He did not provide detailed reasons for his refusal, but his stance leaves the bill on track to become law without presidential endorsement."
+   },
+   {
+    "type": "p",
+    "text": "Legal experts note that a bill can take effect without the president’s signature if Congress overrides a veto or if the president takes no action within ten days. The AI chip bill is expected to be enacted under those provisions, setting new regulatory standards for the tech industry."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The new AI chip rules could shape the competitive landscape for technology firms in the United States and abroad."
+   }
+  ],
+  "key_points": [
+   "President Trump says he will not sign the bipartisan AI chip bill.",
+   "The legislation passed Congress with overwhelming bipartisan support.",
+   "The bill is expected to become law without the president’s signature."
+  ],
+  "meta_description": "President Trump refuses to sign bipartisan AI chip bill that is set to become law without his signature.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "AI",
+   "chip legislation",
+   "Trump",
+   "bipartisan",
+   "technology policy"
+  ],
+  "slug": "trump-says-he-wont-sign-bipartisan-ai-chip-bill-c7c565",
+  "reading_minutes": 1,
+  "added": "2026-12-28T01:02:29Z",
+  "trends": []
+ },
+ {
+  "id": "054034d381fd0258",
+  "source_url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+  "source": "BBC News",
+  "source_title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "source_summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+  "published": "2026-12-28T00:20:31+00:00",
+  "headline": "India’s Courts Face 50 Million Backlog, AI Solutions Tested",
+  "body": [
+   {
+    "type": "p",
+    "text": "India’s judicial system is confronting a staggering backlog of more than 50 million pending cases, according to recent reports. The sheer volume of unresolved matters has prompted officials and technologists to explore innovative ways to accelerate case processing and improve access to justice."
+   },
+   {
+    "type": "p",
+    "text": "Two artificial‑intelligence initiatives, named Adalat AI and Nyaay AI, have been introduced as potential tools to help unclog the courts. Both projects aim to leverage machine‑learning algorithms to streamline case management, assist judges with research, and reduce the time required to reach verdicts."
+   },
+   {
+    "type": "p",
+    "text": "The proposals have sparked discussion about the role of technology in the legal arena, with proponents suggesting that AI could deliver quicker justice while critics caution that implementation must respect procedural safeguards and data privacy. The outcome of these trials could shape how other jurisdictions address similar judicial bottlenecks."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "A successful AI rollout in India could influence legal‑tech strategies in the US and Europe, where courts also seek efficiency gains."
+   }
+  ],
+  "key_points": [
+   "India’s courts are burdened with over 50 million pending cases.",
+   "Adalat AI and Nyaay AI are being trialed to speed up case handling.",
+   "The initiatives highlight both the promise and the challenges of AI in justice systems."
+  ],
+  "meta_description": "India’s courts face a 50 million case backlog; AI projects Adalat AI and Nyaay AI aim to speed up justice.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "courts",
+   "artificial intelligence",
+   "justice",
+   "legal technology"
+  ],
+  "slug": "indias-courts-face-50-million-backlog-ai-solutions-tested-054034",
+  "reading_minutes": 1,
+  "added": "2026-12-28T01:02:33Z",
+  "trends": []
+ },
+ {
   "id": "ec1ea933682beca8",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
   "source": "BBC Sport",
@@ -672,7 +794,15 @@
   "slug": "heavy-rain-snow-expected-across-northeast-storm-moves-sunday-1f3aea",
   "reading_minutes": 1,
   "added": "2026-12-26T19:45:23Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+    "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds"
+   }
+  ],
+  "updated": "2026-12-28T01:02:28Z"
  },
  {
   "id": "4d0a47bb51071516",
