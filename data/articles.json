@@ -1,5 +1,120 @@
 [
  {
+  "id": "f2196df835daa258",
+  "source_url": "https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "Germany news: Job market faces 'lackluster' 2027",
+  "source_summary": "Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/71758540_6.jpg",
+  "published": "2026-12-28T07:41:00+00:00",
+  "headline": "Germany Job Market Outlook 2027 Remains Grim, Youth Drink Less",
+  "body": [
+   {
+    "type": "p",
+    "text": "Germany's Federal Employment Agency has warned that the labour market will continue to be challenging for job seekers throughout 2027, signalling another year of limited opportunities across the country."
+   },
+   {
+    "type": "p",
+    "text": "The agency's forecast comes as the nation grapples with a slowdown in hiring, with employers expected to maintain cautious recruitment strategies amid broader economic uncertainty."
+   },
+   {
+    "type": "p",
+    "text": "In a separate trend, recent observations indicate that young Germans are consuming less alcohol than in previous years, suggesting a shift in social habits among the younger population."
+   },
+   {
+    "type": "p",
+    "text": "Despite the overall decline in drinking, researchers note that festive peer pressure still influences consumption patterns during celebrations, highlighting the persistence of cultural expectations around alcohol."
+   }
+  ],
+  "key_points": [
+   "Germany's employment agency predicts a tough job market for 2027.",
+   "Hiring is expected to stay cautious amid economic slowdown.",
+   "Young Germans are drinking less, though peer pressure remains during festivities."
+  ],
+  "meta_description": "Germany's employment agency forecasts a difficult 2027 job market while noting a drop in alcohol consumption among young adults.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Germany",
+   "employment",
+   "job market",
+   "2027",
+   "youth drinking",
+   "labor outlook"
+  ],
+  "slug": "germany-job-market-outlook-2027-remains-grim-youth-drink-f2196d",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-28T07:59:18Z",
+  "trends": []
+ },
+ {
+  "id": "1e5e5fc74eb245f5",
+  "source_url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+  "source": "NPR",
+  "source_title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+  "source_summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg",
+  "published": "2026-12-28T06:31:56+00:00",
+  "headline": "Singapore Charges Megaspeed International Over Alleged Nvidia Chip Transfers",
+  "body": [
+   {
+    "type": "p",
+    "text": "Singapore's Attorney-General's Chambers announced on Monday that Megaspeed International faces criminal charges for allegedly fraudulent purchases and transfers of server equipment containing Nvidia AI chips. The charges were filed in Singapore's courts, marking the latest development in a cross‑border probe."
+   },
+   {
+    "type": "p",
+    "text": "Megaspeed International has been identified as a focal point of a United States investigation that examines Nvidia‑related transactions. While U.S. authorities have not disclosed details of their case, the Singapore filing underscores concerns about the movement of advanced semiconductor technology."
+   },
+   {
+    "type": "p",
+    "text": "According to the Singapore indictment, the alleged scheme involved falsifying purchase documents and illegally moving the server hardware out of the country. Prosecutors say the actions violated Singapore's laws governing export controls and corporate fraud."
+   },
+   {
+    "type": "p",
+    "text": "Legal experts note that the case highlights the growing scrutiny of supply chains for high‑performance AI chips, which are subject to strict export regulations in many jurisdictions. The outcome could have implications for companies that handle similar technology across borders."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The charges reflect increasing global enforcement of export rules on AI chips, a sector critical to U.S. and European technology industries."
+   }
+  ],
+  "key_points": [
+   "Megaspeed International was charged in Singapore for alleged fraudulent purchases of Nvidia AI chip servers.",
+   "The company is also under investigation by U.S. authorities for related Nvidia transactions.",
+   "The case underscores heightened enforcement of export controls on advanced AI hardware."
+  ],
+  "meta_description": "Singapore charges Megaspeed International with fraud over Nvidia AI chip server transfers, amid a U.S. investigation.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Megaspeed International",
+   "Nvidia",
+   "AI chips",
+   "Singapore",
+   "fraud",
+   "US investigation"
+  ],
+  "slug": "singapore-charges-megaspeed-international-over-alleged-nvidia-chip-transfers-1e5e5f",
+  "reading_minutes": 1,
+  "added": "2026-12-28T07:59:22Z",
+  "trends": [
+   "cnn"
+  ]
+ },
+ {
   "id": "c7c565a87ce6fb77",
   "source_url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
   "source": "The New York Times",
@@ -65,7 +180,15 @@
   "slug": "trump-says-he-wont-sign-bipartisan-ai-chip-bill-c7c565",
   "reading_minutes": 1,
   "added": "2026-12-28T01:02:29Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+   }
+  ],
+  "updated": "2026-12-28T07:59:16Z"
  },
  {
   "id": "054034d381fd0258",
