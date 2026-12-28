@@ -1,5 +1,132 @@
 [
  {
+  "id": "00b3e1b238e36753",
+  "source_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+  "source": "The New York Times",
+  "source_title": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+  "source_summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo1215p-cvtl/28int-cuba-live-promo1215p-cvtl-mediumSquareAt3X.jpg",
+  "published": "2026-12-28T18:54:26+00:00",
+  "headline": "Trump Says Cuba Direct Threat as U.S. Hits Cuban Military Site",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump asserted on Tuesday that Cuba poses a \"direct\" threat to the United States, a claim he used to justify a recent American strike on a Cuban military installation. The attack marked a dramatic escalation in Trump’s campaign to undermine the island’s Communist government."
+   },
+   {
+    "type": "p",
+    "text": "The U.S. operation targeted a facility identified by Cuban officials as part of the nation’s armed forces. No casualties were reported in the initial statements, and the Pentagon has not released detailed damage assessments."
+   },
+   {
+    "type": "p",
+    "text": "Cuban authorities rejected Trump’s allegation, stating that Cuba does not threaten the United States and pledging to defend its sovereignty against any aggression. The Cuban foreign ministry called the strike an unlawful violation of international law."
+   },
+   {
+    "type": "p",
+    "text": "The incident has heightened tensions between Washington and Havana, raising concerns among regional allies about the potential for broader conflict in the Caribbean. Both governments have exchanged statements, but no further military actions have been announced."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The escalation could affect U.S. relations with Caribbean nations and influence European policy toward Cuba."
+   }
+  ],
+  "key_points": [
+   "President Trump labeled Cuba a \"direct\" threat to justify a U.S. strike on a Cuban military site.",
+   "Cuba denied any threat to the United States and vowed to protect its sovereignty.",
+   "The strike intensifies U.S.-Cuba tensions and draws international scrutiny."
+  ],
+  "meta_description": "Trump claims Cuba is a direct threat as the U.S. strikes a Cuban military installation, prompting a strong denial from Havana.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Cuba",
+   "U.S. strike",
+   "sovereignty",
+   "military"
+  ],
+  "slug": "trump-says-cuba-direct-threat-u-s-hits-cuban-00b3e1",
+  "reading_minutes": 1,
+  "added": "2026-12-28T18:56:24Z",
+  "trends": []
+ },
+ {
+  "id": "033354d36157caef",
+  "source_url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+  "source": "The New York Times",
+  "source_title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+  "source_summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
+  "source_tags": [
+   "Suits and Litigation (Civil)",
+   "Commerce Department",
+   "Interior Department",
+   "National Institute of Standards and Technology",
+   "National Park Service",
+   "Murray, Patty",
+   "Lutnick, Howard W",
+   "Schiff, Adam B",
+   "Washington (DC)",
+   "Senate"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg",
+  "published": "2026-12-28T18:52:58+00:00",
+  "headline": "Democratic Senators Claim TikTok Settlement Funds Routed to Trump Projects",
+  "body": [
+   {
+    "type": "p",
+    "text": "Democratic senators have alleged that TikTok disclosed details of a legal settlement that was transferred through a department overseen by Lutnick to finance projects linked to former President Donald Trump’s Washington redevelopment plans."
+   },
+   {
+    "type": "p",
+    "text": "The senators say the settlement money was moved without obtaining the required congressional approval, raising concerns about the legality of the transaction and the oversight of foreign‑owned tech companies operating in the United States."
+   },
+   {
+    "type": "p",
+    "text": "According to the senators, the funds were directed to initiatives associated with Trump’s efforts to reshape parts of the capital, though specific project names or amounts were not disclosed in the statement."
+   },
+   {
+    "type": "p",
+    "text": "The claim adds to ongoing scrutiny of TikTok’s compliance with U.S. regulations and highlights broader political tensions surrounding the platform’s ownership and its interactions with American political figures."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The case underscores the intersection of foreign tech firms, U.S. political financing rules, and bipartisan concerns over transparency and oversight."
+   }
+  ],
+  "key_points": [
+   "Democratic senators allege TikTok settlement funds were funneled to Trump‑related Washington projects.",
+   "The transfer reportedly occurred without congressional approval, prompting legal and oversight concerns.",
+   "The allegations intensify scrutiny of TikTok’s compliance with U.S. regulatory and political standards."
+  ],
+  "meta_description": "Democratic senators claim TikTok settlement money was moved to Trump projects without congressional approval, sparking oversight concerns.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "TikTok",
+   "Donald Trump",
+   "legal settlement",
+   "Congress",
+   "political financing"
+  ],
+  "slug": "democratic-senators-claim-tiktok-settlement-funds-routed-trump-projects-033354",
+  "reading_minutes": 1,
+  "added": "2026-12-28T18:56:27Z",
+  "trends": []
+ },
+ {
   "id": "f2196df835daa258",
   "source_url": "https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
