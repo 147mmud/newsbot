@@ -1,5 +1,128 @@
 [
  {
+  "id": "f8ab695301aeabe0",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+  "source": "BBC Sport",
+  "source_title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+  "source_summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
+  "published": "2026-12-29T23:23:18+00:00",
+  "headline": "Tottenham's Progress Under De Zerbi Hinges on January Striker Signing",
+  "body": [
+   {
+    "type": "p",
+    "text": "Tottenham Hotspur have shown a noticeable upturn in form since Roberto de Zerbi took charge, according to chief football writer Phil McNulty of the BBC. The improvement is evident in the team's recent performances, suggesting the new manager's tactics are beginning to take effect."
+   },
+   {
+    "type": "p",
+    "text": "Despite the positive trajectory, McNulty warns that the club's momentum could stall if they do not address a glaring weakness up front. The lack of a proven goal‑scorer has become increasingly apparent as Tottenham look to consolidate their position in the league."
+   },
+   {
+    "type": "p",
+    "text": "The writer stresses that the January transfer window offers the most realistic opportunity for Tottenham to acquire a capable striker. Securing such a player, he argues, would solidify the team's attacking options and help maintain the progress made under de Zerbi's guidance."
+   },
+   {
+    "type": "p",
+    "text": "Fans and analysts alike are now watching the club's activity in the upcoming market, aware that a successful signing could be the difference between a continued rise and a return to inconsistency. The pressure is on both the manager and the board to act before the window closes."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "A strong striker could keep Tottenham competitive in the Premier League, affecting European qualification and market dynamics."
+   }
+  ],
+  "key_points": [
+   "Tottenham have improved noticeably under manager Roberto de Zerbi.",
+   "Chief football writer Phil McNulty says the team lacks a quality striker.",
+   "A January signing is viewed as essential to sustain the club's progress."
+  ],
+  "meta_description": "Tottenham's rise under Roberto de Zerbi may stall without a January striker signing, says BBC's Phil McNulty.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Tottenham Hotspur",
+   "Roberto de Zerbi",
+   "Premier League",
+   "transfer window",
+   "football analysis"
+  ],
+  "slug": "tottenham-s-progress-under-de-zerbi-hinges-january-striker-f8ab69",
+  "reading_minutes": 1,
+  "added": "2026-12-29T23:29:05Z",
+  "trends": []
+ },
+ {
+  "id": "fbe342d9b6af6aff",
+  "source_url": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+  "source": "The New York Times",
+  "source_title": "A Houseboat Floated into Logan Airport in Boston",
+  "source_summary": "The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.",
+  "source_tags": [
+   "Airports",
+   "Houseboats",
+   "Boats and Boating",
+   "Floods",
+   "Rain"
+  ],
+  "category_hint": "world",
+  "image": null,
+  "published": "2026-12-29T23:12:59+00:00",
+  "headline": "Houseboat Drifts onto Logan Airport Runway Area During Storm In Boston",
+  "body": [
+   {
+    "type": "p",
+    "text": "A houseboat entered Logan International Airport in Boston early this week, coming to rest near the airport's active runways. The vessel was carried onto the airfield by unusually high water levels that accompanied a severe storm affecting the region."
+   },
+   {
+    "type": "p",
+    "text": "Airport officials confirmed that the boat is currently lodged in the runway vicinity but has not disrupted flight operations. Controllers have continued to manage arrivals and departures as usual while crews assess the situation and plan for removal of the watercraft."
+   },
+   {
+    "type": "p",
+    "text": "The incident occurred amid intense rainfall and flooding that prompted emergency responses across the city. Local authorities are investigating how the houseboat navigated the airport perimeter and whether additional safety measures are needed to prevent similar occurrences."
+   },
+   {
+    "type": "p",
+    "text": "Despite the unusual intrusion, passengers and airlines reported no delays or cancellations linked to the floating houseboat. Airport management is coordinating with municipal services to extract the vessel and restore the area to normal conditions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The event highlights how extreme weather can create unexpected hazards at major transportation hubs, a concern for travelers in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "A houseboat floated onto Logan Airport's runway area during a severe storm this week.",
+   "The boat has not interfered with flight operations, and no delays have been reported.",
+   "Airport and city officials are working to remove the vessel and review safety protocols."
+  ],
+  "meta_description": "A houseboat drifted onto Logan Airport's runway area during a storm but did not affect flights, officials say.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Logan Airport",
+   "houseboat",
+   "storm",
+   "Boston",
+   "aviation"
+  ],
+  "slug": "houseboat-drifts-onto-logan-airport-runway-area-during-storm-fbe342",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-29T23:29:09Z",
+  "trends": []
+ },
+ {
   "id": "0e13583fc097a3de",
   "source_url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
   "source": "The New York Times",
@@ -60,7 +183,15 @@
   "slug": "cuban-waters-tensions-threaten-major-u-s-oil-gas-0e1358",
   "reading_minutes": 1,
   "added": "2026-12-29T17:55:13Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk"
+   }
+  ],
+  "updated": "2026-12-29T23:29:03Z"
  },
  {
   "id": "db199ab633933991",
