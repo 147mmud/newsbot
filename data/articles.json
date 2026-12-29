@@ -1,5 +1,128 @@
 [
  {
+  "id": "5282262abcbde7e0",
+  "source_url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+  "source": "The New York Times",
+  "source_title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+  "source_summary": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+  "source_tags": [
+   "United States Politics and Government",
+   "United States International Relations",
+   "United States Defense and Military Forces",
+   "Monroe Doctrine",
+   "Trump, Donald J",
+   "Cuba"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg",
+  "published": "2026-12-29T01:52:30+00:00",
+  "headline": "Trump Cites Monroe Doctrine After Havana Drone Depot Bombing",
+  "body": [
+   {
+    "type": "p",
+    "text": "On December 29, 2026, the New York Times reported that U.S. forces bombed drone and missile storage facilities in Havana, Cuba. The operation targeted sites that the United States said housed weapons capable of threatening regional security."
+   },
+   {
+    "type": "p",
+    "text": "President Donald Trump framed the strike as an extension of his interpretation of the Monroe Doctrine, asserting that the United States will enforce its will in the Western Hemisphere. In a public statement, Trump declared, “The bottom line is, they will do as we say.”"
+   },
+   {
+    "type": "p",
+    "text": "The bombing was presented by the administration as a tactical necessity aimed at neutralizing what it described as a strategic threat. Cuban officials have not been quoted in the report, and the article does not detail any immediate retaliation or diplomatic response."
+   },
+   {
+    "type": "p",
+    "text": "Analysts referenced in the piece linked the action to Trump’s broader hemispheric vision, suggesting the strike serves both a practical security purpose and a symbolic demonstration of U.S. resolve in the region."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The strike underscores a renewed U.S. willingness to use force in the Western Hemisphere, affecting regional security dynamics."
+   }
+  ],
+  "key_points": [
+   "U.S. forces bombed drone and missile stores in Havana, Cuba.",
+   "President Trump framed the strike as a modern Monroe Doctrine.",
+   "The operation was described as both a tactical necessity and a strategic signal."
+  ],
+  "meta_description": "U.S. bombed Havana drone depots, with Trump invoking a modern Monroe Doctrine, signaling heightened hemispheric tension.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Cuba",
+   "United States",
+   "military strike",
+   "Monroe Doctrine",
+   "Trump administration"
+  ],
+  "slug": "trump-cites-monroe-doctrine-after-havana-drone-depot-bombing-528226",
+  "reading_minutes": 1,
+  "added": "2026-12-29T02:20:22Z",
+  "trends": []
+ },
+ {
+  "id": "7028087f2d36047f",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+  "source": "BBC News",
+  "source_title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+  "source_summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+  "source_tags": [],
+  "category_hint": "tech",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+  "published": "2026-12-29T01:44:59+00:00",
+  "headline": "Five Upcoming Gadgets Set to Launch in 2027, Says BBC Report",
+  "body": [
+   {
+    "type": "p",
+    "text": "BBC News has compiled a preview of five consumer gadgets slated for release in 2027, highlighting virtual reality glasses, a new generation of Xbox consoles and ultra‑large 116‑inch televisions among the lineup."
+   },
+   {
+    "type": "p",
+    "text": "The guide notes that each product is expected to debut early next year, though exact launch dates and pricing remain undisclosed. The selections reflect broader industry trends toward immersive experiences, high‑resolution displays and next‑gen gaming hardware."
+   },
+   {
+    "type": "p",
+    "text": "Alongside the five highlighted items, the report mentions that several major technology announcements are also anticipated later in 2026, setting the stage for the upcoming releases. Analysts cited by the BBC suggest these devices could shape market dynamics in the coming year."
+   },
+   {
+    "type": "p",
+    "text": "While the article does not provide detailed specifications, it emphasizes that the featured gadgets represent the next wave of consumer electronics, potentially influencing purchasing decisions for tech‑savvy audiences in the United States, United Kingdom, Canada, Germany and Switzerland."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The highlighted gadgets signal upcoming shifts in entertainment and home media that could affect consumer spending in the US and European markets."
+   }
+  ],
+  "key_points": [
+   "BBC outlines five consumer gadgets slated for 2027, including VR glasses, a new Xbox and 116‑inch TVs.",
+   "Exact launch dates and prices are not disclosed, but the products align with trends in immersive and high‑resolution tech.",
+   "Major tech announcements expected later in 2026 could amplify interest in these upcoming devices."
+  ],
+  "meta_description": "BBC previews five major gadgets set for 2027 launch, from VR glasses to a new Xbox and 116‑inch TVs.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "VR",
+   "Xbox",
+   "televisions",
+   "gadgets",
+   "2027"
+  ],
+  "slug": "five-upcoming-gadgets-set-launch-2027-says-bbc-report-702808",
+  "reading_minutes": 1,
+  "added": "2026-12-29T02:20:26Z",
+  "trends": []
+ },
+ {
   "id": "00b3e1b238e36753",
   "source_url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
   "source": "The New York Times",
