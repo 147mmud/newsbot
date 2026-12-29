@@ -1,5 +1,136 @@
 [
  {
+  "id": "0e13583fc097a3de",
+  "source_url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+  "source": "The New York Times",
+  "source_title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+  "source_summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+  "source_tags": [
+   "Oil (Petroleum) and Gasoline",
+   "Ships and Shipping",
+   "International Trade and World Market",
+   "Freight (Cargo)",
+   "Caribbean Area",
+   "Cuba",
+   "Gulf Coast (US)",
+   "Kpler SAS"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
+  "published": "2026-12-29T17:31:00+00:00",
+  "headline": "Cuban Waters Tensions Threaten Major U.S. Oil and Gas Shipping Lane",
+  "body": [
+   {
+    "type": "p",
+    "text": "Analysts warn that escalating tensions in the maritime corridors surrounding Cuba are creating uncertainty for a critical conduit used by U.S. oil and gas carriers. The waterway, which handles a substantial portion of American energy exports and imports, has become a focal point of geopolitical strain as regional actors confront each other."
+   },
+   {
+    "type": "p",
+    "text": "The heightened risk environment is expected to translate into higher insurance premiums and freight charges for vessels navigating the area. Shipping firms, insurers, and freight forwarders are closely monitoring the situation, as any disruption could ripple through supply chains that depend on timely delivery of petroleum products."
+   },
+   {
+    "type": "p",
+    "text": "While no specific incidents have been reported, the prospect of increased costs underscores the strategic importance of the Cuban passage for the United States and its trading partners. Stakeholders are urging diplomatic channels to de‑escalate the situation to preserve the stability of this essential energy route."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The corridor supplies a large share of U.S. energy, so cost increases could affect fuel prices for consumers in North America and Europe."
+   }
+  ],
+  "key_points": [
+   "Rising tensions around Cuba threaten a key U.S. oil and gas shipping route.",
+   "Analysts predict higher insurance and freight costs for vessels in the area.",
+   "The route carries a large share of U.S. energy shipments, making stability crucial."
+  ],
+  "meta_description": "Tensions in Cuban waters could raise insurance and freight costs for a vital U.S. oil and gas shipping route, analysts say.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Cuba",
+   "oil shipping",
+   "energy logistics",
+   "insurance costs",
+   "U.S. energy"
+  ],
+  "slug": "cuban-waters-tensions-threaten-major-u-s-oil-gas-0e1358",
+  "reading_minutes": 1,
+  "added": "2026-12-29T17:55:13Z",
+  "trends": []
+ },
+ {
+  "id": "db199ab633933991",
+  "source_url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+  "source": "The New York Times",
+  "source_title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+  "source_summary": "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.",
+  "source_tags": [
+   "Artificial Intelligence",
+   "Regulation and Deregulation of Industry",
+   "Computer Security",
+   "Computers and the Internet",
+   "Google Inc"
+  ],
+  "category_hint": "tech",
+  "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
+  "published": "2026-12-29T17:30:39+00:00",
+  "headline": "Google Confirms Theft of Code From Two Gemini AI Models",
+  "body": [
+   {
+    "type": "p",
+    "text": "Google announced on December 29, 2026 that an external attacker accessed and stole proprietary code from two of its Gemini artificial‑intelligence models. The breach marks the first public acknowledgment by a leading AI developer that its own source code has been compromised."
+   },
+   {
+    "type": "p",
+    "text": "The company did not disclose the identity of the attacker or the method used to gain access, but it confirmed that the stolen material pertained specifically to the Gemini models, which are central to Google’s AI offerings. The breach was detected internally before the public statement was issued."
+   },
+   {
+    "type": "p",
+    "text": "Google said it is working with security experts and law‑enforcement agencies to investigate the incident and to mitigate any potential misuse of the code. The firm also emphasized that the theft does not affect the operation of the Gemini services currently available to users."
+   },
+   {
+    "type": "p",
+    "text": "Industry analysts noted that the disclosure underscores growing concerns about the security of advanced AI systems and the value of proprietary model code. The incident may prompt other technology firms to reassess their own safeguards against similar attacks."
+   },
+   {
+    "type": "p",
+    "text": "No evidence has yet emerged that the stolen code has been deployed elsewhere, and Google has not reported any direct impact on its customers or partners."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The breach highlights the vulnerability of cutting‑edge AI technology, a concern for businesses and regulators in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Google confirmed that an attacker stole proprietary code from two Gemini AI models.",
+   "This is the first time a major AI developer has publicly acknowledged such a breach.",
+   "Google is cooperating with experts and authorities to investigate and contain the incident."
+  ],
+  "meta_description": "Google says an attacker stole code from two Gemini AI models, the first confirmed breach of proprietary AI code by a major developer.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Google",
+   "AI security",
+   "Gemini models",
+   "cyberattack",
+   "technology breach"
+  ],
+  "slug": "google-confirms-theft-code-from-two-gemini-ai-models-db199a",
+  "reading_minutes": 1,
+  "added": "2026-12-29T17:55:17Z",
+  "trends": []
+ },
+ {
   "id": "6c465c57b2a58d90",
   "source_url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
   "source": "NPR",
@@ -296,7 +427,15 @@
   "slug": "trump-says-cuba-direct-threat-u-s-hits-cuban-00b3e1",
   "reading_minutes": 1,
   "added": "2026-12-28T18:56:24Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack"
+   }
+  ],
+  "updated": "2026-12-29T17:55:12Z"
  },
  {
   "id": "033354d36157caef",
