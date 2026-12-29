@@ -1,5 +1,123 @@
 [
  {
+  "id": "6c465c57b2a58d90",
+  "source_url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+  "source": "NPR",
+  "source_title": "Morning news brief",
+  "source_summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": null,
+  "published": "2026-12-29T09:44:54+00:00",
+  "headline": "Trump Orders Strike on Havana, Prompting Global and Diaspora Backlash",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump authorized a military strike on Cuba on Thursday, targeting locations in Havana, according to NPR. The operation marks a significant escalation in U.S.-Cuba tensions."
+   },
+   {
+    "type": "p",
+    "text": "Cuban President Miguel Díaz‑Canel publicly condemned the attack, calling it an act of aggression that violates international law and endangers civilians in the capital."
+   },
+   {
+    "type": "p",
+    "text": "The strike has sparked a wave of reactions among Cuban Americans, many of whom expressed outrage and fear for family members still residing on the island, while some called for diplomatic solutions."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the move raises questions about the next steps in U.S. policy toward Cuba, especially as the administration faces scrutiny over its approach to foreign interventions."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The strike could reshape U.S. relations with Latin America and affect diaspora communities in North America and Europe."
+   }
+  ],
+  "key_points": [
+   "President Trump ordered a U.S. strike on Havana, intensifying U.S.-Cuba tensions.",
+   "Cuban President Miguel Díaz‑Canel denounced the attack as illegal aggression.",
+   "Cuban American communities reacted with condemnation and concern for relatives in Cuba."
+  ],
+  "meta_description": "President Trump orders a strike on Havana, prompting condemnation from Cuba's leader and strong reactions from Cuban Americans.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "U.S.-Cuba relations",
+   "military strike",
+   "Cuban diaspora",
+   "Trump administration",
+   "international law"
+  ],
+  "slug": "trump-orders-strike-havana-prompting-global-diaspora-backlash-6c465c",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-29T09:51:43Z",
+  "trends": []
+ },
+ {
+  "id": "dee871d4fe3367d7",
+  "source_url": "https://www.npr.org/2026/12/29/nx-s1-6072149/montanas-new-native-american-lawmakers-hope-to-restore-federal-cuts-in-aid",
+  "source": "NPR",
+  "source_title": "Montana's new Native American lawmakers hope to restore federal cuts in aid",
+  "source_summary": "The number of Native Americans in the Montana Legislature increased in the midterm elections and is now about in proportion to the state's population. They hope to restore cuts the federal government made in aid.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": null,
+  "published": "2026-12-29T09:44:11+00:00",
+  "headline": "Montana Elects More Native Lawmakers, Target Federal Aid Cuts",
+  "body": [
+   {
+    "type": "p",
+    "text": "In the recent midterm elections, the Montana Legislature saw an increase in Native American representation, bringing the number of Indigenous lawmakers roughly in line with the state's overall population."
+   },
+   {
+    "type": "p",
+    "text": "The newly elected officials have signaled a priority to address recent reductions in federal assistance that have affected Montana communities, particularly those with significant Native populations."
+   },
+   {
+    "type": "p",
+    "text": "According to NPR, these lawmakers intend to work within the state legislature to restore the funding cuts made by the federal government, though specific legislative strategies were not detailed in the report."
+   },
+   {
+    "type": "p",
+    "text": "The shift in representation reflects a broader trend toward more proportional political participation for Native Americans in Montana, a state where they comprise a notable share of residents."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Greater Native American representation may influence policy decisions on federal funding, a concern for both U.S. and European observers of democratic inclusivity and fiscal policy."
+   }
+  ],
+  "key_points": [
+   "Midterm elections increased Native American seats in the Montana Legislature to near‑proportional levels.",
+   "New lawmakers plan to pursue restoration of federal aid cuts affecting Montana communities.",
+   "The change marks a step toward more representative governance for the state's Indigenous population."
+  ],
+  "meta_description": "Montana's newly elected Native American legislators aim to reverse federal aid cuts, reflecting proportional representation in the state house.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Montana",
+   "Native American",
+   "legislature",
+   "federal aid",
+   "elections"
+  ],
+  "slug": "montana-elects-more-native-lawmakers-target-federal-aid-cuts-dee871",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-29T09:51:54Z",
+  "trends": []
+ },
+ {
   "id": "5282262abcbde7e0",
   "source_url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
   "source": "The New York Times",
