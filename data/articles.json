@@ -1,5 +1,126 @@
 [
  {
+  "id": "b0383381971fbc62",
+  "source_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source": "The Verge",
+  "source_title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "source_summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+  "source_tags": [
+   "AI",
+   "Google",
+   "Google Pixel",
+   "News",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": null,
+  "published": "2026-12-30T11:00:48+00:00",
+  "headline": "Google Removes Camera Coach Feature From Pixel 10 and 11",
+  "body": [
+   {
+    "type": "p",
+    "text": "Google announced that the Camera Coach tool, an AI‑driven assistant introduced with the Pixel 10 last year, will be discontinued. The company communicated the change via an email to owners of Pixel 10 and Pixel 11 smartphones, stating that the feature will be automatically removed from the Camera app."
+   },
+   {
+    "type": "p",
+    "text": "The removal is scheduled for January 31, when the software update will strip Camera Coach from the devices. The tool was originally marketed as a way to help users capture better photos by offering real‑time suggestions and adjustments."
+   },
+   {
+    "type": "p",
+    "text": "Google did not provide a reason for the withdrawal, and the email did not mention any replacement or compensation. Users of the affected models will no longer have access to the AI‑based guidance once the update is applied."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Pixel owners in the US and Europe lose an AI‑powered tool that promised to improve photo quality, highlighting the volatility of software‑based features in flagship smartphones."
+   }
+  ],
+  "key_points": [
+   "Google will delete the Camera Coach AI feature from Pixel 10 and Pixel 11 phones.",
+   "The change will take effect automatically on January 31 via a software update.",
+   "The company gave no explanation for the removal in its user email."
+  ],
+  "meta_description": "Google will automatically remove the Camera Coach AI feature from Pixel 10 and 11 devices on Jan. 31, ending support for the photo‑assistance tool.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Google",
+   "Pixel",
+   "Camera Coach",
+   "AI",
+   "smartphone"
+  ],
+  "slug": "google-removes-camera-coach-feature-from-pixel-10-11-b03833",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2026-12-30T11:21:52Z",
+  "trends": []
+ },
+ {
+  "id": "954ea34c542fc8c3",
+  "source_url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+  "source": "The Guardian",
+  "source_title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+  "source_summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died A state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the state government is facing calls for federal court intervention amid allegations that it is plagued with chronically poor conditions. The facility is accused of overseeing extreme medical neglect, severe understaffing, run-down accommodation and abuse by guards, according to hundreds of pages of court declarations from a recent lawsuit and interviews with five detained immigrants who spoke with the Guardian. Since ICE began sending immigrants to MCF, two detained immigrants there have died. The first was a man named Lorth Sim from Cambodia. The second was Tuan Van Bui from Vietnam. Three detainees submitted declarations saying they witnessed Bui’s death, even after warning prison officials of his declining health. The facility is severely understaffed when it comes to healthcare workers, leading to a backlog in medical requests, a shockingly slow response to emergency crises and a lack of medication for detainees with prior health problems, according to detainees’ testimony and a court declaration by a former nurse who worked there. The private company contracted by the state of Indiana, Centurion Health, has faced past allegations of mismanagement and neglect inside the MCF. “It hurt my heart to see the basic medical needs",
+  "source_tags": [
+   "US immigration",
+   "US news",
+   "US politics",
+   "World news",
+   "ICE (US Immigration and Customs Enforcement)"
+  ],
+  "category_hint": "politics",
+  "image": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=700&quality=85&auto=format&fit=max&s=4ac232f8d103088f34d03271622b12bf",
+  "published": "2026-12-30T11:00:19+00:00",
+  "headline": "ICE Detainees Claim Medical Neglect and Abuse at Indiana \"Speedway Slammer\" Prison",
+  "body": [
+   {
+    "type": "p",
+    "text": "A federal lawsuit and interviews with five detained immigrants allege that the Midwest Correctional Facility (MCF) in Indiana, dubbed the “Speedway Slammer” by the Trump administration, is plagued by severe understaffing, medical neglect, deteriorating conditions and guard abuse. The privately run prison, operated by Centurion Health under a contract with the state, houses immigrants transferred by U.S. Immigration and Customs Enforcement (ICE)."
+   },
+   {
+    "type": "p",
+    "text": "According to court declarations and testimony from a former nurse, the facility lacks sufficient healthcare staff, resulting in backlogs for medical requests, delayed emergency responses and shortages of medication for detainees with existing health issues. Three detainees reported witnessing the death of Vietnamese detainee Tuan Van Bui after warning officials about his worsening condition. The death follows the earlier passing of Cambodian detainee Lorth Sim, marking two deaths since ICE began sending immigrants to MCF."
+   },
+   {
+    "type": "p",
+    "text": "The allegations have prompted calls for federal court intervention to address the alleged violations. Centurion Health, the private company contracted to run the prison, has previously faced accusations of mismanagement and neglect. Detainees describe the accommodation as run‑down and report abusive treatment by guards, further intensifying scrutiny of the partnership between ICE and the Indiana state government."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The case highlights concerns over U.S. immigration detention practices and the role of private contractors, issues that resonate with European debates on human rights and prison standards."
+   }
+  ],
+  "key_points": [
+   "ICE detainees at Indiana's Midwest Correctional Facility allege chronic medical neglect and guard abuse.",
+   "Two detainee deaths—Lorth Sim and Tuan Van Bui—have occurred since ICE began using the prison.",
+   "Calls for federal court intervention have risen amid claims of severe understaffing and substandard conditions."
+  ],
+  "meta_description": "ICE detainees allege medical neglect, abuse and two deaths at Indiana's \"Speedway Slammer\" prison, prompting calls for federal court action.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "ICE",
+   "immigration detention",
+   "prison conditions",
+   "medical neglect",
+   "Centurion Health"
+  ],
+  "slug": "ice-detainees-claim-medical-neglect-abuse-indiana-speedway-slammer-954ea3",
+  "reading_minutes": 1,
+  "added": "2026-12-30T11:21:56Z",
+  "trends": []
+ },
+ {
   "id": "52db99f6fafa6dab",
   "source_url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
   "source": "The New York Times",
@@ -98392,57 +98513,17 @@
  },
  {
   "id": "16c5c6477bba56a5",
-  "source_url": "https://www.npr.org/2026/10/17/nx-s1-6004910/minn-us-senate-race",
-  "source": "NPR",
-  "source_title": "Fraud, affordability and Trump policies drive friction in Minnesota Senate debate",
-  "source_summary": "The major party candidates for Minnesota's U.S. Senate seat faced off in an hourlong debate Friday on MPR News with fraud, affordability and fallout from the Trump administration's policies as key points of friction.",
-  "source_tags": [],
-  "category_hint": "politics",
-  "image": null,
-  "published": "2026-10-17T11:43:14+00:00",
-  "headline": "Minnesota Senate Debate on Fraud, Affordability, Trump Fallout",
-  "body": [
-   {
-    "type": "p",
-    "text": "Major party candidates for Minnesota's U.S. Senate seat faced off in an hour‑long debate on MPR News Friday. The discussion centered on three contentious issues: alleged election fraud, rising costs of living, and the lingering impact of policies enacted during the Trump administration."
-   },
-   {
-    "type": "p",
-    "text": "Both candidates argued that fraud claims have eroded public confidence in elections, while also acknowledging the need for concrete evidence. On affordability, they highlighted concerns about housing, healthcare and energy prices that are straining voters across the state."
-   },
-   {
-    "type": "p",
-    "text": "The fallout from Trump‑era policies was another flashpoint, with each candidate attributing current challenges—such as regulatory rollbacks and trade decisions—to decisions made during that period. The debate underscored how national political legacies continue to shape local campaigns."
-   },
-   {
-    "type": "h2",
-    "text": "Why It Matters"
-   },
-   {
-    "type": "p",
-    "text": "The debate reflects how national political controversies influence Senate races, affecting policy directions that impact both U.S. and European partners."
-   }
-  ],
-  "key_points": [
-   "Senate candidates debated alleged election fraud and its effect on voter trust.",
-   "Affordability of housing, healthcare and energy was a central campaign issue.",
-   "Both candidates linked current state challenges to policies from the Trump administration."
-  ],
-  "meta_description": "Minnesota Senate candidates debated fraud claims, affordability pressures, and Trump policy fallout in a televised MPR News forum.",
-  "category": "politics",
-  "mode": "llm:groq",
-  "index": true,
-  "tags": [
-   "Minnesota",
-   "U.S. Senate",
-   "election fraud",
-   "cost of living",
-   "Trump policies"
-  ],
   "slug": "minnesota-senate-debate-fraud-affordability-trump-fallout-16c5c6",
-  "reading_minutes": 1,
+  "headline": "Minnesota Senate Debate on Fraud, Affordability, Trump Fallout",
+  "source_title": "Fraud, affordability and Trump policies drive friction in Minnesota Senate debate",
+  "source": "NPR",
+  "source_url": "https://www.npr.org/2026/10/17/nx-s1-6004910/minn-us-senate-race",
+  "published": "2026-10-17T11:43:14+00:00",
+  "category": "politics",
   "added": "2026-10-17T13:09:22Z",
-  "img_checked": 2
+  "dup_of": "2c35bc7a0d74fd73",
+  "dup_slug": "maine-senate-debate-centers-collins-independence-claim-2c35bc",
+  "index": false
  },
  {
   "id": "3fb9e3b581a5b007",
@@ -103109,7 +103190,15 @@
   ],
   "slug": "maine-senate-debate-centers-collins-independence-claim-2c35bc",
   "reading_minutes": 1,
-  "added": "2026-10-16T04:55:46Z"
+  "added": "2026-10-16T04:55:46Z",
+  "sources": [
+   {
+    "source": "NPR",
+    "url": "https://www.npr.org/2026/10/17/nx-s1-6004910/minn-us-senate-race",
+    "title": "Fraud, affordability and Trump policies drive friction in Minnesota Senate debate"
+   }
+  ],
+  "updated": "2026-10-17T13:09:22Z"
  },
  {
   "id": "5d26e18bd4d17bd0",
