@@ -1,5 +1,130 @@
 [
  {
+  "id": "40711d4d4a2e4824",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+  "source": "BBC News",
+  "source_title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+  "source_summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/00bb1510-041d-11f2-a84e-25f0ef83c790.jpg",
+  "published": "2026-12-30T18:35:33+00:00",
+  "headline": "Mother of Henry Nowak’s Killer Seeks Court Review of Deportation",
+  "body": [
+   {
+    "type": "p",
+    "text": "Kiran Kaur, the mother of the man convicted of killing Henry Nowak, is preparing to appear before a court to challenge a recent judicial ruling."
+   },
+   {
+    "type": "p",
+    "text": "The ruling in question barred Kaur from filing an appeal against a pending deportation order, effectively limiting her legal options."
+   },
+   {
+    "type": "p",
+    "text": "Kaur’s hearing is scheduled for early 2027, giving her an opportunity to contest the judge’s decision and seek a reversal of the deportation process."
+   },
+   {
+    "type": "p",
+    "text": "The case highlights the complexities of immigration law when it intersects with high‑profile criminal matters, though no further comment from officials or legal representatives was provided in the report."
+   },
+   {
+    "type": "p",
+    "text": "The outcome of the hearing could determine whether Kaur remains in the country or is removed, pending the court’s assessment of the earlier decision."
+   }
+  ],
+  "key_points": [
+   "Kiran Kaur, mother of Henry Nowak’s killer, is challenging a judge’s block on her deportation appeal.",
+   "A hearing is set for early 2027 to review the decision that prevented her from seeking an appeal.",
+   "The case underscores the legal hurdles faced by family members of convicted individuals in immigration proceedings."
+  ],
+  "meta_description": "Kiran Kaur, mother of Henry Nowak’s killer, will contest a judge's decision that stopped her from appealing a deportation order.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "deportation",
+   "legal challenge",
+   "immigration law",
+   "court hearing",
+   "family of convicted"
+  ],
+  "slug": "mother-henry-nowaks-killer-seeks-court-review-deportation-40711d",
+  "reading_minutes": 1,
+  "added": "2026-12-30T18:38:52Z",
+  "trends": []
+ },
+ {
+  "id": "e8489d1ec8dbeebb",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source": "The New York Times",
+  "source_title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+  "source_summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+  "source_tags": [
+   "Artificial Intelligence",
+   "Computers and the Internet",
+   "Anthropic AI LLC",
+   "Space Exploration Technologies Corp",
+   "Musk, Elon",
+   "Amodei, Dario",
+   "Innovation"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+  "published": "2026-12-30T18:35:08+00:00",
+  "headline": "SpaceX Engineers Misused Anthropic AI Models, Access Revoked",
+  "body": [
+   {
+    "type": "p",
+    "text": "Engineers at Elon Musk's aerospace firm SpaceX secretly employed artificial‑intelligence models developed by the startup Anthropic to train the company's Grok chatbot, according to a report published by The New York Times on December 30, 2026."
+   },
+   {
+    "type": "p",
+    "text": "The use of Anthropic's models was conducted without the consent of the model creator, allowing SpaceX to accelerate development of its own conversational AI system. The activity was described as covert, indicating that the engineers did not disclose the source of the training data to their organization or to Anthropic."
+   },
+   {
+    "type": "p",
+    "text": "Anthropic detected the unauthorized usage and responded by terminating SpaceX's access to its AI models. The cutoff halted further training of Grok with Anthropic's technology, forcing SpaceX to seek alternative resources for its chatbot program."
+   },
+   {
+    "type": "p",
+    "text": "The incident highlights ongoing tensions in the tech industry over the sharing and protection of advanced AI models. While the report does not detail any legal actions, the revocation of access underscores Anthropic's enforcement of its usage policies."
+   },
+   {
+    "type": "p",
+    "text": "Observers note that the episode may influence how companies approach collaborations and licensing agreements for AI tools, especially as large‑scale models become increasingly valuable across sectors."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The dispute illustrates the growing importance of clear AI licensing agreements for companies operating in the United States and Europe, where proprietary models are central to competitive advantage."
+   }
+  ],
+  "key_points": [
+   "SpaceX engineers used Anthropic's AI models to train the Grok chatbot without permission.",
+   "Anthropic discovered the unauthorized use and cut off SpaceX's access to its models.",
+   "The incident raises concerns about AI model ownership and licensing in the tech industry."
+  ],
+  "meta_description": "SpaceX engineers secretly used Anthropic's AI models for Grok, prompting Anthropic to block access and sparking debate over AI licensing.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "SpaceX",
+   "Anthropic",
+   "AI",
+   "Grok chatbot",
+   "model licensing",
+   "tech industry"
+  ],
+  "slug": "spacex-engineers-misused-anthropic-ai-models-access-revoked-e8489d",
+  "reading_minutes": 1,
+  "added": "2026-12-30T18:38:56Z",
+  "trends": []
+ },
+ {
   "id": "b0383381971fbc62",
   "source_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
   "source": "The Verge",
@@ -98523,7 +98648,9 @@
   "added": "2026-10-17T13:09:22Z",
   "dup_of": "2c35bc7a0d74fd73",
   "dup_slug": "maine-senate-debate-centers-collins-independence-claim-2c35bc",
-  "index": false
+  "index": false,
+  "image": null,
+  "img_checked": 2
  },
  {
   "id": "3fb9e3b581a5b007",
