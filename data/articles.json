@@ -1,5 +1,133 @@
 [
  {
+  "id": "52db99f6fafa6dab",
+  "source_url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+  "source": "The New York Times",
+  "source_title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+  "source_summary": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+  "source_tags": [
+   "US-Cuba Conflict (2026- )",
+   "United States International Relations",
+   "International Relations",
+   "Politics and Government",
+   "Cuban-Americans",
+   "Privatization",
+   "Defense and Military Forces",
+   "Economic Conditions and Trends",
+   "Castro, Fidel",
+   "Castro, Raul"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg",
+  "published": "2026-12-30T02:25:01+00:00",
+  "headline": "Rubio Calls Castro Grandson After U.S. Attack on Cuba, Warns of More Action",
+  "body": [
+   {
+    "type": "p",
+    "text": "U.S. Secretary of State Marco Rubio spoke by telephone with the grandson of former Cuban leader Fidel Castro on December 30, 2026, following a recent U.S. military strike on Cuba. The call took place after the attack, which has heightened tensions between Washington and Havana."
+   },
+   {
+    "type": "p",
+    "text": "During the conversation, Rubio told the Castro descendant that the United States remains committed to reaching a diplomatic agreement with Cuba. He emphasized that the U.S. is still seeking a deal that could resolve the current crisis and avoid further escalation."
+   },
+   {
+    "type": "p",
+    "text": "Rubio also warned that if progress toward a settlement does not materialize, the United States is prepared to consider additional military measures. The statement underscores the administration’s willingness to use force as a bargaining tool while still pursuing diplomatic channels."
+   },
+   {
+    "type": "p",
+    "text": "The phone call marks a rare direct communication between a senior U.S. official and a member of the Castro family since the island’s revolutionary government was established. It reflects the heightened diplomatic activity surrounding the recent attack and the broader U.S. strategy toward Cuba."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The exchange highlights escalating U.S.-Cuba tensions and the administration’s blend of diplomatic outreach and military pressure."
+   }
+  ],
+  "key_points": [
+   "Secretary of State Marco Rubio called Fidel Castro’s grandson after a U.S. strike on Cuba.",
+   "Rubio said the United States is still looking for a diplomatic deal with Cuba.",
+   "He warned that further military action could follow if no progress is made."
+  ],
+  "meta_description": "Secretary of State Marco Rubio phones Castro's grandson after a U.S. attack on Cuba, saying the U.S. seeks a deal but may take more military action.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Marco Rubio",
+   "Cuba",
+   "Castro family",
+   "U.S. foreign policy",
+   "military action"
+  ],
+  "slug": "rubio-calls-castro-grandson-after-u-s-attack-cuba-52db99",
+  "reading_minutes": 1,
+  "added": "2026-12-30T03:47:00Z",
+  "trends": []
+ },
+ {
+  "id": "404be993cede2585",
+  "source_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo",
+  "source": "BBC Sport",
+  "source_title": "Cross ends Greaves' dream run as Littler marches on",
+  "source_summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg",
+  "published": "2026-12-29T23:45:50+00:00",
+  "headline": "Rob Cross Halts Beau Greaves' Run as Luke Littler Advances",
+  "body": [
+   {
+    "type": "p",
+    "text": "Rob Cross delivered a stunning performance at the World Darts Championship on Thursday, eliminating defending champion Beau Greaves and ending her dream run in the tournament. The match, part of the championship's early rounds, saw Cross outplay Greaves with a series of high scores that secured his victory and sent the crowd into a lively reaction."
+   },
+   {
+    "type": "p",
+    "text": "Meanwhile, England's Luke Littler continued his impressive form by advancing to the quarter‑finals. Littler's win in his latest match ensured his place among the eight remaining competitors, highlighting his rising stature in the sport. The tournament, which draws top talent from around the globe, also witnessed a surprising early exit for Dutch star Michael van Gerwen, who was knocked out before reaching the later stages."
+   },
+   {
+    "type": "p",
+    "text": "The outcomes of these matches have reshaped the championship landscape, setting up new headline matchups and underscoring the unpredictable nature of elite darts competition. Fans and analysts alike are now focusing on how Cross and Littler will fare against the remaining field, while the early departure of van Gerwen adds an extra layer of intrigue to the unfolding event."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The World Darts Championship is a premier event in the sport, and the upsets involving top players like Greaves and van Gerwen signal a shift in competitive dynamics that will interest darts fans across Europe and North America."
+   }
+  ],
+  "key_points": [
+   "Rob Cross defeated Beau Greaves, ending her World Darts Championship run.",
+   "Luke Littler progressed to the quarter‑finals of the tournament.",
+   "Michael van Gerwen suffered an unexpected early exit from the championship."
+  ],
+  "meta_description": "Rob Cross ends Beau Greaves' run at the World Darts Championship as Luke Littler reaches the quarter‑finals and Michael van Gerwen exits early.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "darts",
+   "World Darts Championship",
+   "Rob Cross",
+   "Beau Greaves",
+   "Luke Littler",
+   "Michael van Gerwen"
+  ],
+  "slug": "rob-cross-halts-beau-greaves-run-luke-littler-advances-404be9",
+  "reading_minutes": 1,
+  "added": "2026-12-30T03:47:04Z",
+  "trends": [
+   "luke littler",
+   "luke littler net worth",
+   "cor dekker"
+  ]
+ },
+ {
   "id": "f8ab695301aeabe0",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
   "source": "BBC Sport",
@@ -259,7 +387,15 @@
   "slug": "google-confirms-theft-code-from-two-gemini-ai-models-db199a",
   "reading_minutes": 1,
   "added": "2026-12-29T17:55:17Z",
-  "trends": []
+  "trends": [],
+  "sources": [
+   {
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack"
+   }
+  ],
+  "updated": "2026-12-30T03:46:55Z"
  },
  {
   "id": "6c465c57b2a58d90",
