@@ -1,5 +1,140 @@
 [
  {
+  "id": "e117c9aacddc15ce",
+  "source_url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+  "source": "The New York Times",
+  "source_title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+  "source_summary": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+  "source_tags": [
+   "Floods",
+   "Global Warming",
+   "Weather",
+   "El Nino Southern Oscillation",
+   "Greenhouse Gas Emissions",
+   "Parades",
+   "Disasters and Emergencies",
+   "Lutnick, Howard W",
+   "California",
+   "Lake Tahoe (Nev)"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
+  "published": "2026-12-31T21:26:23+00:00",
+  "headline": "Scientists Warn California Storms Signal Start of More Extreme Weather",
+  "body": [
+   {
+    "type": "p",
+    "text": "In late December 2026, California experienced a series of relentless storms that have drawn the attention of climate researchers. The storms, linked to a strong El Niño pattern, have been described as a vivid preview of the type of extreme weather expected as the planet continues to warm."
+   },
+   {
+    "type": "p",
+    "text": "Scientists observing the California events say the intensity and frequency of the storms illustrate how a hotter climate can amplify natural weather systems. They emphasize that the current conditions are not isolated, but part of a broader trend toward more severe precipitation events in regions affected by El Niño."
+   },
+   {
+    "type": "p",
+    "text": "The researchers caution that the recent California storms are likely just the beginning of a new era of weather extremes. Their assessments suggest that as global temperatures rise, similar or even more intense storm patterns could become commonplace in other parts of the world."
+   },
+   {
+    "type": "p",
+    "text": "While the article does not provide specific policy responses, the scientists' warnings underscore the urgency of addressing climate change to mitigate future impacts. The observations serve as a real‑time example for policymakers and the public of the tangible effects of a warming planet."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The storms highlight how climate change can intensify weather events, a concern for both U.S. and European communities facing similar risks."
+   }
+  ],
+  "key_points": [
+   "California's recent relentless storms are tied to a strong El Niño event.",
+   "Scientists view the storms as an early illustration of climate‑driven extreme weather.",
+   "Researchers warn that such intense storm activity may become more common as the planet warms."
+  ],
+  "meta_description": "Scientists say California's relentless storms signal the start of more extreme weather as the planet warms.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "El Niño",
+   "California",
+   "climate change",
+   "extreme weather",
+   "scientists"
+  ],
+  "slug": "scientists-warn-california-storms-signal-start-more-extreme-weather-e117c9",
+  "reading_minutes": 1,
+  "added": "2026-12-31T21:29:20Z",
+  "trends": []
+ },
+ {
+  "id": "5ff84d2bedf2a519",
+  "source_url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+  "source": "The New York Times",
+  "source_title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+  "source_summary": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
+  "source_tags": [
+   "Cuba",
+   "United States Politics and Government",
+   "US-Cuba Conflict (2026- )",
+   "United States International Relations",
+   "Trump, Donald J",
+   "Kennedy, John Fitzgerald",
+   "Obama, Barack"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg",
+  "published": "2026-12-31T21:25:08+00:00",
+  "headline": "Presidents Cite Cuba’s 90‑Mile Proximity in Diplomacy Since Kennedy",
+  "body": [
+   {
+    "type": "p",
+    "text": "Since the era of President John F. Kennedy, U.S. leaders have repeatedly referenced the 90‑mile distance separating the United States and Cuba as a diplomatic touchstone. The measure of distance has been invoked to underscore the geographic closeness of the two nations in policy discussions and public statements."
+   },
+   {
+    "type": "p",
+    "text": "The 90‑mile figure serves as both a literal metric and a symbolic gauge of the relationship, appearing in speeches and remarks by successive presidents. It has been used to highlight the ease with which the two countries can engage—or confront—each other across the narrow Straits of Florida."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that some officials have interpreted the proximity as a justification for applying pressure on Cuban authorities, while others have framed it as an argument for increased outreach and dialogue. The duality of the metric reflects ongoing debates over how best to manage the island’s political and economic ties with the United States."
+   },
+   {
+    "type": "p",
+    "text": "The recurring invocation of the 90‑mile distance illustrates how a simple geographic fact can shape diplomatic narratives over decades, influencing both hard‑line and conciliatory approaches toward Cuba."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The 90‑mile proximity frames U.S. policy choices toward Cuba, affecting regional security and trade considerations for American and European audiences."
+   }
+  ],
+  "key_points": [
+   "U.S. presidents have referenced Cuba’s 90‑mile distance since Kennedy as a diplomatic symbol.",
+   "The metric is used both to justify pressure on Cuban leaders and to argue for engagement.",
+   "The recurring reference underscores how geography influences U.S.–Cuba policy debates."
+  ],
+  "meta_description": "U.S. presidents have used Cuba's 90‑mile closeness since Kennedy to shape diplomatic rhetoric, influencing both pressure and outreach strategies.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Cuba",
+   "U.S. foreign policy",
+   "presidential rhetoric",
+   "diplomacy",
+   "geopolitics"
+  ],
+  "slug": "presidents-cite-cubas-90mile-proximity-diplomacy-since-kennedy-5ff84d",
+  "reading_minutes": 1,
+  "added": "2026-12-31T21:29:23Z",
+  "trends": []
+ },
+ {
   "id": "dd53a94c9199aa2d",
   "source_url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
   "source": "The New York Times",
