@@ -1,5 +1,140 @@
 [
  {
+  "id": "dd53a94c9199aa2d",
+  "source_url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+  "source": "The New York Times",
+  "source_title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+  "source_summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+  "source_tags": [
+   "US and Israeli Attack on Iran (2026)",
+   "Araghchi, Abbas",
+   "Iran",
+   "Strait of Hormuz",
+   "United States Politics and Government",
+   "United States International Relations",
+   "Defense and Military Forces",
+   "Ships and Shipping",
+   "United States"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+  "published": "2026-12-31T15:08:31+00:00",
+  "headline": "Iranian Foreign Minister Says Iran Ready for War as Trump Mulls Strikes",
+  "body": [
+   {
+    "type": "p",
+    "text": "Iranian Foreign Minister Abbas Araghchi declared that Iran is \"ready for war\" in a statement released on December 31, 2026. The remarks were made in response to circulating reports that U.S. President Donald Trump was contemplating new military action against Iran."
+   },
+   {
+    "type": "p",
+    "text": "Araghchi's comments came amid heightened speculation in Washington about a possible renewal of strikes, a topic that has dominated recent diplomatic discussions. The Iranian official did not specify any particular scenario or timeline for potential conflict, focusing instead on the country's preparedness."
+   },
+   {
+    "type": "p",
+    "text": "The statements were reported by The New York Times, which noted that the timing of Araghchi's warning coincided with media coverage of Trump's considerations. No further details about the nature of the proposed U.S. strikes or Iran's specific defensive measures were provided in the article."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that such rhetoric could influence international perceptions of regional stability, especially as both sides appear to be weighing military options. The exchange underscores ongoing tensions between Tehran and Washington, with potential implications for allied nations in Europe and North America."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The exchange signals rising risk of direct conflict that could affect U.S. and European security interests in the Middle East."
+   }
+  ],
+  "key_points": [
+   "Iranian Foreign Minister Abbas Araghchi said Iran is ready for war.",
+   "His statement followed reports that President Trump is considering new strikes.",
+   "The remarks highlight escalating tensions between Iran and the United States."
+  ],
+  "meta_description": "Iran's foreign minister says the nation is ready for war as President Trump weighs new strikes, raising regional tension.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Iran",
+   "Trump",
+   "war readiness",
+   "foreign policy",
+   "US",
+   "Europe"
+  ],
+  "slug": "iranian-foreign-minister-says-iran-ready-war-trump-mulls-dd53a9",
+  "reading_minutes": 1,
+  "added": "2026-12-31T15:14:28Z",
+  "trends": [
+   "iran",
+   "trump iran news",
+   "iran war"
+  ]
+ },
+ {
+  "id": "0a889c47aa92190c",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo",
+  "source": "BBC News",
+  "source_title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+  "source_summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
+  "published": "2026-12-31T14:57:33+00:00",
+  "headline": "Reform Party Proposes Selling Channel 4 to Fund Reduced BBC",
+  "body": [
+   {
+    "type": "p",
+    "text": "On 31 December 2026, the Reform Party, led by Nigel Farage, announced a plan to sell the public‑service broadcaster Channel 4. The proceeds would be used to support a scaled‑back version of the BBC after the party moves to abolish the television licence fee."
+   },
+   {
+    "type": "p",
+    "text": "The Reform Party also wants to halt a government proposal that would charge every UK household an annual £150 fee to fund public broadcasting. By eliminating both the licence fee and the new household charge, the party says it will reshape how media is financed in Britain."
+   },
+   {
+    "type": "p",
+    "text": "According to the party’s statement, the sale of Channel 4 would generate sufficient revenue to keep essential BBC services operating while reducing overall public spending on media. The proposal comes as the UK debates the future of its broadcasting model amid declining viewership and digital competition."
+   },
+   {
+    "type": "p",
+    "text": "Critics have warned that selling a major public‑service channel could undermine media diversity and weaken the BBC’s editorial independence. Supporters argue that the move would modernise funding and relieve households from additional fees."
+   },
+   {
+    "type": "p",
+    "text": "The Reform Party’s plan is expected to be debated in Parliament in the coming weeks, with the outcome likely to influence the structure of British public broadcasting for years to come."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The proposal could reshape public‑service media financing in the UK, affecting the BBC’s role and the broader European broadcasting landscape."
+   }
+  ],
+  "key_points": [
+   "Reform Party proposes selling Channel 4 to finance a reduced‑budget BBC.",
+   "The party seeks to abolish the TV licence fee and stop a £150 household charge.",
+   "Supporters claim the plan modernises funding; critics fear loss of media diversity."
+  ],
+  "meta_description": "Reform Party says it will sell Channel 4 to fund a stripped‑back BBC while scrapping the licence fee and a £150 household charge.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "UK politics",
+   "Channel 4",
+   "BBC licence fee",
+   "Reform Party",
+   "media funding"
+  ],
+  "slug": "reform-party-proposes-selling-channel-4-fund-reduced-bbc-0a889c",
+  "reading_minutes": 1,
+  "added": "2026-12-31T15:14:32Z",
+  "trends": []
+ },
+ {
   "id": "3d7a537499796dae",
   "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
   "source": "BBC News",
