@@ -1,5 +1,97 @@
 [
  {
+  "id": "3d7a537499796dae",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+  "source": "BBC News",
+  "source_title": "New year ceasefire between Russia and Ukraine appears to hold",
+  "source_summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+  "source_tags": [],
+  "category_hint": "world",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+  "published": "2026-12-31T06:49:42+00:00",
+  "headline": "New Year Ceasefire Between Russia and Ukraine Holds Through Jan 1",
+  "body": [
+   {
+    "type": "p",
+    "text": "A ceasefire between Russia and Ukraine began on New Year's Eve and is expected to stay in effect until the evening of 1 January. The truce follows a series of deadly strikes carried out by both sides in the days leading up to the holiday."
+   },
+   {
+    "type": "p",
+    "text": "The agreement was announced as fighting intensified across the front lines, prompting both militaries to pause offensive operations for the brief holiday period. Observers note that the pause appears to be holding, with no reported violations so far."
+   },
+   {
+    "type": "p",
+    "text": "The temporary halt provides a rare moment of reduced hostilities in a conflict that has persisted for years, offering civilians in affected areas a brief respite from the violence."
+   }
+  ],
+  "key_points": [
+   "A New Year ceasefire between Russia and Ukraine is set to last until the evening of 1 January.",
+   "The truce follows recent deadly strikes by both sides.",
+   "Early reports indicate the ceasefire is holding without reported violations."
+  ],
+  "meta_description": "A New Year ceasefire between Russia and Ukraine is in place until the evening of Jan 1, following recent deadly strikes.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Russia",
+   "Ukraine",
+   "Ceasefire",
+   "New Year",
+   "Conflict"
+  ],
+  "slug": "new-year-ceasefire-between-russia-ukraine-holds-through-jan-3d7a53",
+  "reading_minutes": 1,
+  "added": "2026-12-31T07:02:02Z",
+  "trends": []
+ },
+ {
+  "id": "f78f739ac9335f28",
+  "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
+  "source": "BBC Sport",
+  "source_title": "Tribe could have lost some sight in right eye without Christmas operation",
+  "source_summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
+  "published": "2026-12-31T06:23:35+00:00",
+  "headline": "England Batter Asa Tribe Says Emergency Surgery Saved His Vision",
+  "body": [
+   {
+    "type": "p",
+    "text": "England cricketer Asa Tribe disclosed that he narrowly avoided permanent vision loss in his right eye thanks to emergency surgery performed on Christmas Eve."
+   },
+   {
+    "type": "p",
+    "text": "Tribe explained that without the operation, he could have lost some sight in the affected eye, highlighting the seriousness of the condition he faced."
+   },
+   {
+    "type": "p",
+    "text": "The revelation comes as the batter reflects on the critical timing of the procedure, which took place on the night before Christmas."
+   }
+  ],
+  "key_points": [
+   "England batter Asa Tribe faced potential loss of sight in his right eye.",
+   "Emergency surgery on Christmas Eve prevented the vision impairment.",
+   "Tribe publicly shared the experience, emphasizing the operation's importance."
+  ],
+  "meta_description": "England cricketer Asa Tribe reveals emergency Christmas Eve surgery saved his right eye from potential sight loss.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Asa Tribe",
+   "cricket",
+   "eye surgery",
+   "health",
+   "England"
+  ],
+  "slug": "england-batter-asa-tribe-says-emergency-surgery-saved-his-f78f73",
+  "reading_minutes": 1,
+  "added": "2026-12-31T07:02:05Z",
+  "trends": []
+ },
+ {
   "id": "680376aacef99d96",
   "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
   "source": "BBC Sport",
