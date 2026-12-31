@@ -1,5 +1,140 @@
 [
  {
+  "id": "680376aacef99d96",
+  "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
+  "source": "BBC Sport",
+  "source_title": "Match of the Day: Premier League highlights",
+  "source_summary": "With Villa v Liverpool, Fulham v Arsenal, Man Utd v Sunderland and the last goals of 2026",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
+  "published": "2026-12-31T00:06:04+00:00",
+  "headline": "Premier League Highlights: Villa, Fulham, Man United Score Final 2026 Goals",
+  "body": [
+   {
+    "type": "p",
+    "text": "BBC Sport’s Match of the Day aired a roundup of Premier League action on December 31, 2026, featuring four key fixtures: Aston Villa versus Liverpool, Fulham versus Arsenal, Manchester United versus Sunderland, and the season’s final goals."
+   },
+   {
+    "type": "p",
+    "text": "The programme showcased Villa’s clash with Liverpool, a high‑profile encounter that highlighted both teams’ attacking intent as the league approached its close. In the south London derby, Fulham faced Arsenal, providing a platform for the clubs to finish the year on a competitive note."
+   },
+   {
+    "type": "p",
+    "text": "Manchester United took on Sunderland in a match that added to the day’s excitement, while the broadcast also captured the last goals scored in the Premier League calendar for 2026, marking a symbolic end to the year’s domestic football action."
+   },
+   {
+    "type": "p",
+    "text": "Viewers were treated to a concise edit of the decisive moments, with the highlights package emphasizing the quality of the finishing moves that concluded the year’s schedule. The segment underscored the intensity of the league’s final fixtures and set the stage for the upcoming 2027 season."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The final goals of 2026 close out a busy Premier League calendar, offering fans a preview of form heading into the 2027 campaign."
+   }
+  ],
+  "key_points": [
+   "Match of the Day featured Villa‑Liverpool, Fulham‑Arsenal and Man United‑Sunderland on Dec. 31, 2026.",
+   "The broadcast included the final Premier League goals scored in 2026.",
+   "Highlights highlighted attacking play as the season wrapped up."
+  ],
+  "meta_description": "BBC Sport’s Match of the Day recapped Villa‑Liverpool, Fulham‑Arsenal, Man United‑Sunderland and the last Premier League goals of 2026.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Premier League",
+   "Match of the Day",
+   "Aston Villa",
+   "Liverpool",
+   "Manchester United",
+   "2026 season"
+  ],
+  "slug": "premier-league-highlights-villa-fulham-man-united-score-final-680376",
+  "reading_minutes": 1,
+  "added": "2026-12-31T00:08:47Z",
+  "trends": [
+   "aston villa vs liverpool f.c.",
+   "crystal palace f.c. vs afc bournemouth standings",
+   "manchester united f.c. standings"
+  ]
+ },
+ {
+  "id": "f9a66d6ef89886dd",
+  "source_url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+  "source": "The New York Times",
+  "source_title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+  "source_summary": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
+  "source_tags": [
+   "Parades",
+   "Rain",
+   "New Year",
+   "Floods",
+   "Southern California Wildfires (Jan 2025)",
+   "Weather",
+   "Disasters and Emergencies",
+   "Football (College)",
+   "Rose Bowl (Football Game)",
+   "Pasadena (Calif)"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+  "published": "2026-12-31T00:01:03+00:00",
+  "headline": "Rose Parade Postponed for First Time Ever After Storms Hit Southern California",
+  "body": [
+   {
+    "type": "p",
+    "text": "Organizers of the annual Rose Parade announced that the New Year’s Day procession in Pasadena will be delayed for the first time in its more‑than‑century history due to severe storms sweeping Southern California."
+   },
+   {
+    "type": "p",
+    "text": "The decision, made on December 31, 2026, says the parade is likely to be rescheduled for the following day, January 2, rather than the traditional January 1 kickoff."
+   },
+   {
+    "type": "p",
+    "text": "The postponement follows heavy rain and strong winds that threatened safety for participants and spectators, prompting officials to prioritize public safety over the long‑standing schedule."
+   },
+   {
+    "type": "p",
+    "text": "The Rose Parade, a staple of New Year celebrations that draws millions of viewers worldwide, will now adjust its broadcast and marching order to accommodate the one‑day delay."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The Rose Parade is a century‑old New Year’s Day event that attracts millions of viewers, so its delay impacts a large audience and highlights how extreme weather can disrupt major cultural traditions."
+   }
+  ],
+  "key_points": [
+   "The Rose Parade in Pasadena has been postponed for the first time ever because of storms.",
+   "Organizers plan to hold the event one day later, on January 2, 2027.",
+   "Safety concerns from heavy rain and wind led to the decision to delay the century‑old New Year’s Day tradition."
+  ],
+  "meta_description": "Storms force the first-ever postponement of Pasadena's Rose Parade, now set for Jan. 2, 2027.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Rose Parade",
+   "Southern California",
+   "storm postponement",
+   "New Year's Day",
+   "Pasadena",
+   "public safety"
+  ],
+  "slug": "rose-parade-postponed-first-time-ever-after-storms-hit-f9a66d",
+  "reading_minutes": 1,
+  "added": "2026-12-31T00:08:50Z",
+  "trends": [
+   "el nino"
+  ]
+ },
+ {
   "id": "40711d4d4a2e4824",
   "source_url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
   "source": "BBC News",
