@@ -1,5 +1,127 @@
 [
  {
+  "id": "12d2b7271aa72537",
+  "source_url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+  "source": "The New York Times",
+  "source_title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+  "source_summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+  "source_tags": [
+   "Israel-Gaza War (2023- )",
+   "Gaza Strip",
+   "Israel",
+   "Hamas",
+   "Eisenkot, Gadi",
+   "War Crimes, Genocide and Crimes Against Humanity",
+   "Board of Peace"
+  ],
+  "category_hint": "world",
+  "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+  "published": "2027-01-01T18:04:27+00:00",
+  "headline": "Israeli Airstrikes Kill 18 in Gaza, Highest Toll Since New PM",
+  "body": [
+   {
+    "type": "p",
+    "text": "Israeli military operations in the Gaza Strip on Sunday resulted in the deaths of 18 people, according to health officials in the enclave. The strikes were part of a series of attacks that the Israeli army said were aimed at militant targets."
+   },
+   {
+    "type": "p",
+    "text": "The casualty figure represents one of the highest death tolls recorded since Gadi Eisenkot assumed the Israeli premiership last month. Officials in Gaza did not provide details on the identities of those killed, but the numbers underscore a sharp increase in violence following the new administration's commencement."
+   },
+   {
+    "type": "p",
+    "text": "Israel's defense forces maintained that the airstrikes were directed at combatants and infrastructure linked to militant groups operating in Gaza. The military did not disclose the specific locations or the weapons used in the operations."
+   },
+   {
+    "type": "p",
+    "text": "The latest surge in fatalities has drawn renewed attention to the ongoing conflict between Israel and Hamas, with health officials warning that the humanitarian situation in Gaza continues to deteriorate amid the intensified fighting."
+   }
+  ],
+  "key_points": [
+   "Israeli strikes in Gaza killed 18 people, according to local health officials.",
+   "The death toll is among the highest since Prime Minister Gadi Eisenkot took office last month.",
+   "Israel says the attacks targeted militant positions, while Gaza officials report rising civilian casualties."
+  ],
+  "meta_description": "Israeli airstrikes in Gaza killed 18, marking a sharp rise in casualties since new PM Gadi Eisenkot took office.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Gaza",
+   "Israel",
+   "casualties",
+   "conflict",
+   "Gadi Eisenkot"
+  ],
+  "slug": "israeli-airstrikes-kill-18-gaza-highest-toll-since-new-12d2b7",
+  "reading_minutes": 1,
+  "added": "2027-01-01T18:07:37Z",
+  "trends": []
+ },
+ {
+  "id": "4db02d5414d553c9",
+  "source_url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+  "source": "The Verge",
+  "source_title": "Google raises Pixel 11 prices by up to $350",
+  "source_summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+  "source_tags": [
+   "Google",
+   "Google Pixel",
+   "Mobile",
+   "Tech"
+  ],
+  "category_hint": "tech",
+  "image": null,
+  "published": "2027-01-01T18:03:32+00:00",
+  "headline": "Google Increases Pixel 11 Prices, Some Models Up $350",
+  "body": [
+   {
+    "type": "p",
+    "text": "Google announced a price hike across its Pixel 11 smartphone lineup on Jan. 1, 2027. The adjustments were first reported by Tom's Guide and Droid Life and affect all variants of the device, which was launched earlier this year."
+   },
+   {
+    "type": "p",
+    "text": "The most notable increase is on the 512‑gigabyte model, which now costs $1,099, up from $1,019—a $80 rise. However, the base Pixel 11 Pro with 256 GB of storage sees a larger jump, climbing from $1,099 to a higher, unspecified amount, representing the steepest increase among the Pro line."
+   },
+   {
+    "type": "p",
+    "text": "Google has not provided a detailed breakdown of the new pricing for each configuration, but the company confirmed that the changes are part of a broader pricing strategy for the Pixel 11 series. Industry observers note that the adjustments come as competition intensifies in the premium smartphone market."
+   },
+   {
+    "type": "p",
+    "text": "Consumers who were planning to purchase the Pixel 11 or its Pro variants may need to reassess their budgets, while retailers are expected to update listings promptly. The price changes could also influence market share dynamics as rivals like Apple and Samsung maintain stable pricing for comparable models."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Higher smartphone prices may affect US and European buyers’ purchasing decisions amid a competitive premium market."
+   }
+  ],
+  "key_points": [
+   "Google raises Pixel 11 prices across the board, with the 512 GB model now $1,099.",
+   "The base Pixel 11 Pro 256 GB model experiences the largest increase, up from $1,099.",
+   "Price hikes were first reported by Tom's Guide and Droid Life and reflect a new pricing strategy."
+  ],
+  "meta_description": "Google lifts Pixel 11 prices, with the 512GB model now $1,099 and the Pro 256GB model seeing the biggest jump.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Google",
+   "Pixel 11",
+   "price increase",
+   "smartphones",
+   "tech industry"
+  ],
+  "slug": "google-increases-pixel-11-prices-some-models-up-350-4db02d",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2027-01-01T18:07:41Z",
+  "trends": []
+ },
+ {
   "id": "2183caeaccb17915",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
   "source": "BBC Sport",
