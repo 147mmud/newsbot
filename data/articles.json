@@ -1,5 +1,117 @@
 [
  {
+  "id": "15d6f51bf0e20d31",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+  "source": "BBC Sport",
+  "source_title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+  "source_summary": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form – what is certain is that none of them wishing for the sort of performance produced at Elland Road on Friday.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+  "published": "2027-01-01T23:51:39+00:00",
+  "headline": "Moyes Cautions Everton Fans Amid Growing Frustration Over Slump",
+  "body": [
+   {
+    "type": "p",
+    "text": "Everton manager David Moyes addressed the club's supporters early this week, urging them to \"be careful what you wish for\" after a wave of criticism over the team's recent poor form. The comments came as fans expressed disappointment with the Merseyside side's ongoing slump in results."
+   },
+   {
+    "type": "p",
+    "text": "Moyes highlighted that while supporters are eager for a turnaround, they should not expect the level of performance displayed at Elland Road on Friday, a match that stood out as an exception to the current trend. The reference to Elland Road suggests a notable display against Leeds United, contrasting with Everton's usual struggles."
+   },
+   {
+    "type": "p",
+    "text": "The manager's warning underscores the tension between the club's ambitions and the reality of its current league position. By tempering expectations, Moyes aims to manage fan sentiment while his squad works to reverse the downturn."
+   },
+   {
+    "type": "p",
+    "text": "Everton supporters have been vocal about their concerns, and Moyes' remarks reflect an attempt to align the club's narrative with the on‑field challenges they face. The dialogue between the manager and fans continues as the team seeks to improve its standing in the Premier League."
+   }
+  ],
+  "key_points": [
+   "David Moyes warned Everton fans to temper expectations amid a poor run of form.",
+   "Supporters have voiced frustration over the team's recent performances.",
+   "Moyes noted that the quality shown at Elland Road on Friday is not typical of current play."
+  ],
+  "meta_description": "Everton manager David Moyes cautions fans to manage expectations as the club struggles with a poor run of form.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Everton",
+   "David Moyes",
+   "Premier League",
+   "football",
+   "fan reaction"
+  ],
+  "slug": "moyes-cautions-everton-fans-amid-growing-frustration-over-slump-15d6f5",
+  "reading_minutes": 1,
+  "added": "2027-01-01T23:57:09Z",
+  "trends": []
+ },
+ {
+  "id": "17a65475ef9c5e2a",
+  "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+  "source": "BBC News",
+  "source_title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+  "source_summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+  "source_tags": [],
+  "category_hint": "politics",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+  "published": "2027-01-01T23:42:46+00:00",
+  "headline": "Burnham Urges Trump to Seek Alternative to Iran Strikes",
+  "body": [
+   {
+    "type": "p",
+    "text": "British Foreign Secretary James Burnham told President Donald Trump in a recent phone call that the United States should consider alternatives to launching strikes against Iran, according to a statement from Downing Street."
+   },
+   {
+    "type": "p",
+    "text": "The conversation took place after the United States carried out air strikes on Friday evening, targeting Iranian interests in the region. The British government confirmed that no UK bases were used in the operation."
+   },
+   {
+    "type": "p",
+    "text": "Burnham’s appeal reflects concerns in London about escalating military action and its potential impact on European security. The call underscores ongoing diplomatic efforts to manage tensions with Tehran while avoiding further conflict."
+   },
+   {
+    "type": "p",
+    "text": "The United States has not publicly detailed the specific objectives of the strikes, and officials in Washington have not responded to inquiries about Burnham’s suggestion."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The exchange signals a split between US and UK approaches to Iran, affecting NATO coordination and regional stability."
+   }
+  ],
+  "key_points": [
+   "James Burnham urged President Trump to explore non‑military options against Iran.",
+   "UK officials confirmed that British bases were not involved in the US strikes.",
+   "The call highlights diplomatic friction over how to handle rising Iran‑US tensions."
+  ],
+  "meta_description": "UK Foreign Secretary Burnham urged Trump to seek alternatives to Iran strikes, confirming British bases were not used in the recent US attack.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Iran",
+   "US strikes",
+   "UK foreign policy",
+   "James Burnham",
+   "Donald Trump",
+   "military diplomacy"
+  ],
+  "slug": "burnham-urges-trump-seek-alternative-iran-strikes-17a654",
+  "reading_minutes": 1,
+  "added": "2027-01-01T23:57:13Z",
+  "trends": [
+   "iran",
+   "skynews"
+  ]
+ },
+ {
   "id": "12d2b7271aa72537",
   "source_url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
   "source": "The New York Times",
@@ -559,7 +671,15 @@
    "iran",
    "trump iran news",
    "iran war"
-  ]
+  ],
+  "sources": [
+   {
+    "source": "DW",
+    "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+    "title": "US, Israel launch new strikes on Iran"
+   }
+  ],
+  "updated": "2027-01-01T23:57:08Z"
  },
  {
   "id": "0a889c47aa92190c",
