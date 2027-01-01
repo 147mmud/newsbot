@@ -1,5 +1,131 @@
 [
  {
+  "id": "fd0e580a44abdbdd",
+  "source_url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+  "source": "The New York Times",
+  "source_title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+  "source_summary": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
+  "source_tags": [
+   "US and Israeli Attack on Iran (2026)",
+   "United States Politics and Government",
+   "Republican Party",
+   "Trump, Donald J",
+   "Vance, J D"
+  ],
+  "category_hint": "politics",
+  "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
+  "published": "2027-01-01T02:10:06+00:00",
+  "headline": "Trump Mulls Iran Escalation as GOP Divided Over War Risks",
+  "body": [
+   {
+    "type": "p",
+    "text": "President Donald Trump is reportedly weighing a further military response to Iran, reigniting a debate within the Republican Party about the wisdom of escalating the conflict."
+   },
+   {
+    "type": "p",
+    "text": "The prospect of additional action comes as the war with Iran has already split GOP leaders, with some senior Republicans warning the president that further escalation could prove politically damaging."
+   },
+   {
+    "type": "p",
+    "text": "Analysts note that the ongoing conflict has been portrayed as a major liability for Republicans in the upcoming midterm elections, suggesting that any new moves could deepen the party’s electoral challenges."
+   },
+   {
+    "type": "p",
+    "text": "Tensions in the region are rising again amid uncertainty about the president’s next steps, prompting a chorus of caution from within the party and raising concerns about the broader implications for U.S. foreign policy."
+   },
+   {
+    "type": "p",
+    "text": "The internal dissent highlights a growing rift between Trump’s hard‑line stance and Republican lawmakers who fear the political fallout of an expanded war with Iran."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The debate reflects how U.S. foreign policy decisions can influence domestic political fortunes, especially ahead of critical elections in the United States and Europe."
+   }
+  ],
+  "key_points": [
+   "President Trump is considering escalating the conflict with Iran.",
+   "Some Republican leaders warn that further action could hurt the party in the midterms.",
+   "The war has already divided GOP officials and heightened regional tensions."
+  ],
+  "meta_description": "Trump's possible Iran escalation sparks GOP warnings amid a war seen as a midterm liability and rising regional tensions.",
+  "category": "politics",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Trump",
+   "Iran",
+   "Republican Party",
+   "midterm elections",
+   "foreign policy"
+  ],
+  "slug": "trump-mulls-iran-escalation-gop-divided-over-war-risks-fd0e58",
+  "reading_minutes": 1,
+  "added": "2027-01-01T02:13:20Z",
+  "trends": []
+ },
+ {
+  "id": "0a9e2a8d53c54773",
+  "source_url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+  "source": "The New York Times",
+  "source_title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+  "source_summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+  "source_tags": [
+   "Wang, Alexandr (Technology Executive)",
+   "Artificial Intelligence",
+   "Meta Platforms Inc"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
+  "published": "2027-01-01T01:39:05+00:00",
+  "headline": "Meta AI Chief Apologizes for Summer Remarks Predicting AI Replaces Workers",
+  "body": [
+   {
+    "type": "p",
+    "text": "Meta's head of artificial intelligence, Alexandr Wang, issued an apology to his colleagues after remarks made at a private retreat this summer sparked controversy. Wang had used harsh language, including a slur, while forecasting that AI would eventually supplant human labor."
+   },
+   {
+    "type": "p",
+    "text": "The comments were delivered during an off‑site gathering of Meta employees, where Wang described the future of work in stark terms. His prediction that artificial intelligence would replace human workers was accompanied by language that colleagues found offensive and unsettling."
+   },
+   {
+    "type": "p",
+    "text": "Following internal backlash, Wang publicly expressed regret, stating that his choice of words was inappropriate and that he respects the contributions of Meta's workforce. He emphasized that his intent was to discuss technological trends, not to demean employees."
+   },
+   {
+    "type": "p",
+    "text": "Meta has not disclosed any disciplinary action, but the incident underscores ongoing tensions within tech firms over the impact of AI on employment. Wang's apology aims to restore morale among staff who felt the remarks undermined their role at the company."
+   },
+   {
+    "type": "p",
+    "text": "The episode highlights the sensitivity surrounding AI discourse in corporate settings, especially as companies navigate the balance between innovation and workforce concerns."
+   }
+  ],
+  "key_points": [
+   "Alexandr Wang, Meta's AI chief, used a slur and harsh language predicting AI would replace human workers at a private retreat.",
+   "He later apologized to colleagues, acknowledging the inappropriateness of his remarks.",
+   "The incident reflects broader concerns about AI's impact on employment within the tech industry."
+  ],
+  "meta_description": "Meta AI chief Alexandr Wang apologizes after using a slur and predicting AI will replace human workers at a private retreat.",
+  "category": "tech",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Meta",
+   "Artificial Intelligence",
+   "Workplace",
+   "Apology",
+   "Leadership"
+  ],
+  "slug": "meta-ai-chief-apologizes-summer-remarks-predicting-ai-replaces-0a9e2a",
+  "reading_minutes": 1,
+  "added": "2027-01-01T02:13:28Z",
+  "trends": []
+ },
+ {
   "id": "e117c9aacddc15ce",
   "source_url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
   "source": "The New York Times",
@@ -494,7 +620,15 @@
   "added": "2026-12-31T00:08:50Z",
   "trends": [
    "el nino"
-  ]
+  ],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+    "title": "California Faces Flooding as Storm Disrupts New Years Plans"
+   }
+  ],
+  "updated": "2027-01-01T02:13:19Z"
  },
  {
   "id": "40711d4d4a2e4824",
