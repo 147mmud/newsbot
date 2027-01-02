@@ -1,5 +1,121 @@
 [
  {
+  "id": "b6f806b8c352017a",
+  "source_url": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+  "source": "The New York Times",
+  "source_title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+  "source_summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+  "source_tags": [
+   "Bars and Nightclubs",
+   "Millennial Generation",
+   "Gentrification",
+   "Seoul (South Korea)",
+   "Generation Z",
+   "Music",
+   "South Korea"
+  ],
+  "category_hint": "business",
+  "image": null,
+  "published": "2027-01-02T13:06:19+00:00",
+  "headline": "Seoul Nightclubs Bar Millennials Over 29 Amid Gen Z Push Policy",
+  "body": [
+   {
+    "type": "p",
+    "text": "In Seoul, a number of popular nightclubs have begun to enforce unofficial age limits that exclude patrons older than 29. The practice targets millennials, effectively reserving dance floors for younger, Generation Z customers. Club owners say the policy aligns with their branding and the preferences of a younger clientele."
+   },
+   {
+    "type": "p",
+    "text": "The age restrictions are not posted on doors but are enforced by staff who turn away anyone who appears to be in their thirties. This trend has emerged as part of a broader shift in the city’s nightlife scene, where venues are rebranding to appeal to a more youthful, trend‑focused crowd."
+   },
+   {
+    "type": "p",
+    "text": "Observers link the policy to gentrification pressures in Seoul’s entertainment districts, noting that rising rents and changing consumer habits are reshaping who can access certain social spaces. The move also reflects South Korean social norms that place a premium on youth culture and the image of perpetual adolescence."
+   },
+   {
+    "type": "p",
+    "text": "Critics argue that the practice discriminates against older adults and reinforces ageist attitudes, while supporters claim it is a legitimate business decision. The phenomenon highlights how cultural expectations and economic forces intersect in South Korea’s vibrant club scene."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "The shift illustrates how youth‑centric marketing and rising urban costs can marginalize older consumers, a pattern seen in major cities worldwide."
+   }
+  ],
+  "key_points": [
+   "Seoul nightclubs are quietly refusing entry to anyone over 29, focusing on Gen Z patrons.",
+   "The age bans are part of a broader gentrification trend reshaping the city’s nightlife.",
+   "The policy sparks debate over age discrimination versus business branding choices."
+  ],
+  "meta_description": "Seoul clubs are quietly barring patrons over 29, favoring Gen Z amid gentrification and shifting social norms.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Seoul",
+   "nightlife",
+   "age discrimination",
+   "gentrification",
+   "Gen Z",
+   "South Korea"
+  ],
+  "slug": "seoul-nightclubs-bar-millennials-over-29-amid-gen-z-b6f806",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2027-01-02T13:30:37Z",
+  "trends": []
+ },
+ {
+  "id": "c0a8e87350886d2e",
+  "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o",
+  "source": "BBC Sport",
+  "source_title": "Benitez appointed as Ipswich boss",
+  "source_summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+  "source_tags": [],
+  "category_hint": "sports",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
+  "published": "2027-01-02T12:48:39+00:00",
+  "headline": "Rafael Benitez Named Ipswich Town Manager on Two‑Year Deal",
+  "body": [
+   {
+    "type": "p",
+    "text": "Rafael Benitez has been appointed as the new manager of Ipswich Town, the English club announced on Monday. The appointment was confirmed by the club ahead of the upcoming season, marking a high‑profile addition to the team's coaching staff."
+   },
+   {
+    "type": "p",
+    "text": "Benitez signed a contract that runs until the summer of 2029, giving the club a clear managerial plan for the next two years. The deal provides Ipswich Town with the experience of a manager who has previously led teams in top‑flight competitions."
+   },
+   {
+    "type": "p",
+    "text": "The club’s statement highlighted Benitez’s reputation and expressed confidence that his leadership will help the team achieve its objectives. No further details about the terms of the agreement or immediate next steps were disclosed."
+   }
+  ],
+  "key_points": [
+   "Rafael Benitez has become Ipswich Town’s manager.",
+   "His contract extends through the summer of 2029.",
+   "Ipswich announced the appointment in a club statement on Monday."
+  ],
+  "meta_description": "Rafael Benitez appointed Ipswich Town manager on a contract lasting until summer 2029, the club announced Monday.",
+  "category": "sports",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Rafael Benitez",
+   "Ipswich Town",
+   "football",
+   "manager appointment",
+   "English Championship"
+  ],
+  "slug": "rafael-benitez-named-ipswich-town-manager-twoyear-deal-c0a8e8",
+  "reading_minutes": 1,
+  "added": "2027-01-02T13:30:41Z",
+  "trends": [
+   "rafa benitez"
+  ]
+ },
+ {
   "id": "d212ed60e82a047f",
   "source_url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
   "source": "DW",
@@ -61,7 +177,15 @@
   "added": "2027-01-02T05:56:13Z",
   "trends": [
    "iran"
-  ]
+  ],
+  "sources": [
+   {
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+    "title": "Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say"
+   }
+  ],
+  "updated": "2027-01-02T13:30:36Z"
  },
  {
   "id": "68cd46abbdf2edf4",
@@ -812,9 +936,14 @@
     "source": "DW",
     "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
     "title": "US, Israel launch new strikes on Iran"
+   },
+   {
+    "source": "NPR",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "title": "Trump to hold news conference on renewed attacks on Iran"
    }
   ],
-  "updated": "2027-01-01T23:57:08Z"
+  "updated": "2027-01-02T13:30:36Z"
  },
  {
   "id": "0a889c47aa92190c",
