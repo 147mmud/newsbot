@@ -1,5 +1,140 @@
 [
  {
+  "id": "d212ed60e82a047f",
+  "source_url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
+  "source": "DW",
+  "source_title": "India news: US-Israel strikes on Iran raise concerns for India",
+  "source_summary": "A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
+  "source_tags": [
+   "News"
+  ],
+  "category_hint": "world",
+  "image": "https://static.dw.com/image/80333370_6.jpg",
+  "published": "2027-01-02T05:35:00+00:00",
+  "headline": "US and Israel Strikes on Iran Prompt Economic Fears in India",
+  "body": [
+   {
+    "type": "p",
+    "text": "The United States and Israel have carried out strikes against Iran, intensifying a Middle‑East conflict that analysts say could have far‑reaching economic repercussions for India, one of the world’s largest economies."
+   },
+   {
+    "type": "p",
+    "text": "Indian officials warn that the escalation may drive up global energy prices, a development that would raise costs for industry and households across the subcontinent."
+   },
+   {
+    "type": "p",
+    "text": "The strikes also raise concerns for the millions of Indian migrant workers employed in the Gulf region, whose jobs could be jeopardised if the conflict disrupts regional economies."
+   },
+   {
+    "type": "p",
+    "text": "In addition, key Indian export sectors such as textiles, pharmaceuticals and engineering could face reduced demand and supply‑chain disruptions as the war’s fallout spreads."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Higher oil prices and labor disruptions in the Gulf could affect energy bills and trade flows that are important to US and European markets."
+   }
+  ],
+  "key_points": [
+   "US and Israeli attacks on Iran have sparked worries in India about higher energy costs.",
+   "The conflict threatens the livelihoods of millions of Indian migrant workers in the Gulf.",
+   "Export‑driven Indian industries could suffer from supply‑chain and demand shocks."
+  ],
+  "meta_description": "US‑Israel strikes on Iran raise concerns in India over energy costs, migrant workers and export industries.",
+  "category": "world",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "India",
+   "US",
+   "Israel",
+   "Iran",
+   "energy",
+   "migrant workers"
+  ],
+  "slug": "us-israel-strikes-iran-prompt-economic-fears-india-d212ed",
+  "reading_minutes": 1,
+  "img_checked": 2,
+  "added": "2027-01-02T05:56:13Z",
+  "trends": [
+   "iran"
+  ]
+ },
+ {
+  "id": "68cd46abbdf2edf4",
+  "source_url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+  "source": "The New York Times",
+  "source_title": "Iran has upended oil markets for months with attacks on ships.",
+  "source_summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+  "source_tags": [
+   "Oil (Petroleum) and Gasoline",
+   "US and Israeli Attack on Iran (2026)",
+   "Ships and Shipping",
+   "International Trade and World Market",
+   "International Maritime Organization",
+   "Kpler SAS",
+   "Iran",
+   "Persian Gulf",
+   "Strait of Hormuz",
+   "War and Armed Conflicts"
+  ],
+  "category_hint": "business",
+  "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X.jpg",
+  "published": "2027-01-02T05:34:12+00:00",
+  "headline": "Iran's Ship Attacks Disrupt Oil Flow Through Strait of Hormuz",
+  "body": [
+   {
+    "type": "p",
+    "text": "Iranian attacks on commercial vessels have unsettled global oil markets for several months, according to recent reporting. The hostilities initially halted the export of crude oil through the strategically vital Strait of Hormuz, a narrow waterway that handles a large share of the world’s petroleum shipments."
+   },
+   {
+    "type": "p",
+    "text": "Following the early shutdown, the flow of oil gradually resumed as vessels found alternative routes and security measures were heightened. Despite the restoration of some shipments, the pattern of energy trade in the region has been fundamentally altered, with traders and shippers adapting to new risks and logistical challenges."
+   },
+   {
+    "type": "p",
+    "text": "The sustained disruption has forced oil producers and consumers to reassess supply chains, prompting a shift toward different transit points and increased reliance on stockpiles. Market analysts note that the volatility has contributed to fluctuating prices and heightened uncertainty for downstream industries worldwide."
+   },
+   {
+    "type": "p",
+    "text": "While the immediate impact on crude volumes appears to be easing, the longer‑term effects on shipping routes, insurance costs, and regional geopolitical dynamics remain a concern for governments and businesses that depend on steady energy flows from the Middle East."
+   },
+   {
+    "type": "h2",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Disruptions in the Strait of Hormuz affect global oil prices and supply security, influencing energy costs for consumers and industries in the US and Europe."
+   }
+  ],
+  "key_points": [
+   "Iranian attacks halted oil exports through the Strait of Hormuz, shaking markets.",
+   "Crude shipments have resumed, but the region’s energy trade has been permanently reshaped.",
+   "Traders are adapting to new routes and higher risk premiums amid ongoing uncertainty."
+  ],
+  "meta_description": "Iran's attacks on ships have disrupted oil flow through the Strait of Hormuz, reshaping regional energy trade and impacting global markets.",
+  "category": "business",
+  "mode": "llm:groq",
+  "index": true,
+  "tags": [
+   "Iran",
+   "oil markets",
+   "Strait of Hormuz",
+   "energy trade",
+   "global oil supply"
+  ],
+  "slug": "iran-s-ship-attacks-disrupt-oil-flow-through-strait-68cd46",
+  "reading_minutes": 1,
+  "added": "2027-01-02T05:56:14Z",
+  "trends": [
+   "iran"
+  ]
+ },
+ {
   "id": "15d6f51bf0e20d31",
   "source_url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
   "source": "BBC Sport",
